@@ -8,12 +8,23 @@ let flipped = false;
 let deckSubject = "all";
 let deckBlock = "all";
 let deckTipo = "all";   // (29-09) «conceptos» | «frases» (barajas con tipo:"frases")
-const known = store.get("aula-known", {});
+let deckTema = "all";   // (12-10) 1.º: desplegable por tema (ámbito)
+const known = store.get("aula-known", {});   // (v205) restaurada: la borró c88748f5 y «Ya la sé»/progreso dejaron de funcionar
 
 const cardEl = document.getElementById("card");
 
-const DECK_SUBJECTS = { fil: "Filosofía 1.º", hf: "Historia de la Filosofía", ipc: "Pensamiento crítico" };
-const DECK_BLOCKS = { A: "Bloque A · Antigua", B: "Bloque B · Medieval-Moderna", C: "Bloque C · Contemporánea" };
+const DECK_SUBJECTS = { fil: "Filosofía 1.º", hf: "Historia de la Filosofía", ipc: "Pensamiento crítico", mat: "Matemáticas I", bio: "Biología" };   // (01-11) mat y bio: Refuerzos
+const DECK_EPOCAS = { ant: "Antigua", med: "Medieval", mod: "Moderna", ilu: "Ilustración", con: "Contemporánea" };
+/* (12-10) criterio del profesor: en 1.º Tarjetas se elige PRIMERO el tema en un desplegable (no una fila de
+   veinte barajas); cada tema del curso es su ámbito. En HF y en la web local no hay desplegable (27 temas: demasiados).
+   EDITABLE: una baraja nueva de 1.º se apunta aquí con su ámbito. */
+const DECK_AMBS = { int: "Introducción", ant: "Antropología", con: "Conocimiento", met: "Metafísica", log: "Lógica", eti: "Ética", pol: "Política", est: "Estética" };
+const DECK_AMB_ORDEN = ["int", "ant", "con", "met", "log", "eti", "pol", "est"];
+const DECK_AMB = { "fil-que-es": "int", "fil-ramas": "int", "fil-caracteristicas": "int", "fil-metodo": "int", "fil-saberes": "int", "fil-presocraticos": "int",
+  "fil-ser-humano": "ant", "fil-mente": "ant", "fil-concepciones": "ant", "fil-identidad": "ant",
+  "fil-conocer": "con", "fil-verdad": "con", "fil-ciencia": "con", "fil-posverdad": "con",
+  "fil-metafisica": "met", "fil-logica": "log", "fil-etica": "eti", "fil-helenismo": "eti", "fil-politica": "pol", "fil-arte": "est", "fil-argumentacion": "log", "fil-etica-teorias": "eti", "fil-poder": "pol", "fil-arte-sociedad": "est" };
+function deckEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil && !SUBJECTS.hf; }
 
 const DECK_TIPOS = { conceptos: "Conceptos", frases: "Frases" };
 const deckEsFrases = d => d.tipo === "frases";
@@ -21,7 +32,7 @@ const deckOk = d => deckTipo === "all" || (deckTipo === "frases") === deckEsFras
 /* primera baraja que cumple materia, bloque y tipo (la usa también navctx.js) */
 function deckFirstKey(sub, block){
   return Object.keys(DECKS).find(k => { const d = DECKS[k];
-    return (sub === "all" || d.subject === sub) && (!block || block === "all" || (d.block === block && !(window.Epocas && window.Epocas.soloTodos("tarjetas", k)))) && deckOk(d); });
+    return (sub === "all" || d.subject === sub) && (!block || block === "all" || (window.Epocas && window.Epocas.epocaDe("tarjetas", k, d) === block)) && deckOk(d); });
 }
 function setDeckTipo(t){
   deckTipo = DECK_TIPOS[t] ? t : "all";
@@ -35,20 +46,36 @@ function renderDeckFilter(){
   const tipoBtns = hayFrases ? ["all", "conceptos", "frases"].map(t =>
     '<button class="fbtn" data-tipo="' + t + '" aria-pressed="' + (t === deckTipo) + '">' +
     (t === "all" ? "Todas" : DECK_TIPOS[t]) + '</button>').join("") : "";
-  const subjBtns = ["all", "fil", "hf", "ipc"].map(s =>
+  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["mat", "bio"].filter(s => Object.values(DECKS).some(x => x && x.subject === s))).map(s =>   // (01-11) mat y bio: solo si hay (maestra y Refuerzos)
     '<button class="fbtn" data-subj="' + s + '" aria-pressed="' + (s === deckSubject) + '">' +
     (s === "all" ? "Todas" : DECK_SUBJECTS[s]) + '</button>'
   ).join("");
   let blockBtns = "";
   if (deckSubject === "hf"){
-    blockBtns = ["all", "A", "B", "C"].map(b =>
-      '<button class="fbtn" data-block="' + b + '" aria-pressed="' + (b === deckBlock) + '">' +
-      (b === "all" ? "Todos los bloques" : DECK_BLOCKS[b]) + '</button>'
+    blockBtns = ["all", "ant", "med", "mod", "ilu", "con"].map(b =>
+      '<button class="fbtn" data-era="' + b + '" aria-pressed="' + (b === deckBlock) + '">' +
+      (b === "all" ? "Todos" : DECK_EPOCAS[b]) + '</button>'
     ).join("");
   }
-  box.innerHTML = (tipoBtns ? '<div class="fgroup"><span class="flabel">Tipo</span>' + tipoBtns + '</div>' : '') +
+  let temaSel = "";   // (12-10) 1.º: el tema (ámbito) primero, en un desplegable
+  if (deckEsFil()){
+    const temas = DECK_AMB_ORDEN.filter(r => Object.keys(DECKS).some(k => DECKS[k].subject === "fil" && DECK_AMB[k] === r));
+    if (deckTema !== "all" && !temas.includes(deckTema)) deckTema = "all";
+    temaSel = '<div class="fgroup"><span class="flabel">Tema</span><select id="decktema" aria-label="Filtrar por tema">' +
+      '<option value="all">Todos</option>' + temas.map(r => '<option value="' + r + '"' + (r === deckTema ? " selected" : "") + '>' + DECK_AMBS[r] + '</option>').join("") + '</select></div>';
+  }
+  box.innerHTML = temaSel +
+    (tipoBtns ? '<div class="fgroup"><span class="flabel">Tipo</span>' + tipoBtns + '</div>' : '') +
     '<div class="fgroup"><span class="flabel">Materia</span>' + subjBtns + '</div>' +
-    (blockBtns ? '<div class="fgroup"><span class="flabel">Bloque</span>' + blockBtns + '</div>' : '');
+    (blockBtns ? '<div class="fgroup"><span class="flabel">Época</span>' + blockBtns + '</div>' : '');
+  const sel = document.getElementById("decktema");
+  if (sel) sel.addEventListener("change", () => {
+    deckTema = sel.value;
+    renderDeckChips();
+    /* si la baraja abierta no es del tema elegido, abrir la primera de ese tema (si solo hay una, directo) */
+    const ks = Object.keys(DECKS).filter(k => DECKS[k].subject === "fil" && deckOk(DECKS[k]) && DECK_AMB[k] === deckTema);
+    if (deckTema !== "all" && ks.length && !ks.includes(deckKey)) loadDeck(ks[0]);
+  });
   box.querySelectorAll("[data-subj]").forEach(b => b.addEventListener("click", () => {
     deckSubject = b.dataset.subj;
     if (deckSubject !== "hf") deckBlock = "all";
@@ -56,30 +83,34 @@ function renderDeckFilter(){
     renderDeckChips();
   }));
   box.querySelectorAll("[data-tipo]").forEach(b => b.addEventListener("click", () => setDeckTipo(b.dataset.tipo)));
-  box.querySelectorAll("[data-block]").forEach(b => b.addEventListener("click", () => {
-    deckBlock = b.dataset.block;
+  box.querySelectorAll("[data-era]").forEach(b => b.addEventListener("click", () => {
+    deckBlock = b.dataset.era;
     renderDeckFilter();
     renderDeckChips();
   }));
 }
 
+/* (02-11, P-001) etiqueta corta de materia dentro de una etiqueta de lista; la usan también los cuestionarios */
+function chipMateria(s){ return SUBJECTS[s] ? `<span class="chip-materia" style="color:var(--${s})">${SUBJECTS[s].name}</span> ` : ""; }
 function renderDeckChips(){
   const box = document.getElementById("deckchips");
   const entries = Object.entries(DECKS).filter(([k, d]) => {
     if (deckSubject !== "all" && d.subject !== deckSubject) return false;
-    if (deckSubject === "hf" && deckBlock !== "all" && d.block !== deckBlock) return false;
-    if (deckBlock !== "all" && window.Epocas && window.Epocas.soloTodos("tarjetas", k)) return false;   // (30-09) temas 1-2 de HF: solo con «Todos los bloques» (epocas.js)
+    if (deckSubject === "hf" && deckBlock !== "all" && window.Epocas && window.Epocas.epocaDe("tarjetas", k, d) !== deckBlock) return false;
+    if (deckEsFil() && deckTema !== "all" && DECK_AMB[k] !== deckTema) return false;   // (12-10) 1.º: por tema
     if (!deckOk(d)) return false;
     return true;
   });
+  /* (02-11, P-001) los nombres ya no llevan la materia: si la lista mezcla materias (la maestra con «Todas»), la etiqueta la dice aparte */
+  const mezcla = new Set(entries.map(([, d]) => d.subject)).size > 1;
   box.innerHTML = entries
-    .map(([k, d]) => `<button class="chip" data-deck="${k}" aria-pressed="${k === deckKey}">${d.name}</button>`).join("");
+    .map(([k, d]) => `<button class="chip" data-deck="${k}" aria-pressed="${k === deckKey}">${mezcla ? chipMateria(d.subject) : ""}${d.name}</button>`).join("");
   box.querySelectorAll("[data-deck]").forEach(b => b.addEventListener("click", () => loadDeck(b.dataset.deck)));
 }
 
 function loadDeck(k){
   deckKey = k;
-  if (deckBlock !== "all" && window.Epocas && window.Epocas.soloTodos("tarjetas", k)){ deckBlock = "all"; if (document.getElementById("deckfilter")) renderDeckFilter(); }
+  if (deckBlock !== "all" && window.Epocas && window.Epocas.epocaDe("tarjetas", k, DECKS[k]) !== deckBlock){ deckBlock = "all"; if (document.getElementById("deckfilter")) renderDeckFilter(); }
   order = DECKS[k].cards.map((_, i) => i);
   pos = 0; flipped = false;
   renderDeckChips();
@@ -90,7 +121,9 @@ function drawCard(){
   const deck = DECKS[deckKey], idx = order[pos], c = deck.cards[idx];
   document.getElementById("deckname").textContent = deck.name;
   document.getElementById("fccount").textContent = (pos + 1) + " / " + deck.cards.length;
-  const em = document.getElementById("fcemoji"), img = typeof TARJETAS_IMG !== "undefined" && TARJETAS_IMG[deckKey + "|" + c[1]];
+  // si el anverso lleva el asterisco de las notas de #fuentes («Ekintza*»), se busca también sin él
+  const em = document.getElementById("fcemoji"), img = typeof TARJETAS_IMG !== "undefined" &&
+    (TARJETAS_IMG[deckKey + "|" + c[1]] || TARJETAS_IMG[deckKey + "|" + c[1].replace(/\*/g, "")]);
   em.classList.toggle("has-img", !!img);
   if (img) em.innerHTML = '<img src="media/tarjetas/' + img + '.webp" alt="" decoding="async">';
   else em.textContent = c[0];
@@ -118,6 +151,8 @@ document.getElementById("fcknown").addEventListener("click", () => {
   const kk = deckKey + ":" + order[pos];
   known[kk] = !known[kk]; if (!known[kk]) delete known[kk];
   store.set("aula-known", known); drawCard();
+  /* (18-10, P-062) registro de uso por grupo: cuántas tarjetas de esta baraja tiene marcadas como sabidas */
+  if (window.Uso) Uso.ev("tarjetas", { clave: deckKey, marcadas: order.filter(i => known[deckKey + ":" + i]).length, total: order.length });
 });
 document.addEventListener("keydown", e => {
   if (!document.getElementById("tarjetas").classList.contains("active")) return;

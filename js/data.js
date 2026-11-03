@@ -98,7 +98,7 @@ const SUBJECTS = {
 };
 const DECKS = {
  "ipc-conceptos": {
-  "name": "批判性思维 · 基本概念",
+  "name": "基本概念",
   "subject": "ipc",
   "cards": [
    [
@@ -159,7 +159,7 @@ const DECKS = {
   ]
  },
  "ipc-falacias": {
-  "name": "批判性思维 · 谬误",
+  "name": "谬误",
   "subject": "ipc",
   "cards": [
    [
@@ -215,7 +215,7 @@ const DECKS = {
   ]
  },
  "ipc-sesgos": {
-  "name": "批判性思维 · 认知偏见",
+  "name": "认知偏见",
   "subject": "ipc",
   "cards": [
    [
@@ -256,7 +256,7 @@ const DECKS = {
   ]
  },
  "ipc-publicidad": {
-  "name": "批判性思维 · 广告与媒体",
+  "name": "广告与媒体",
   "subject": "ipc",
   "cards": [
    [
@@ -302,7 +302,7 @@ const DECKS = {
   ]
  },
  "ipc-huella": {
-  "name": "批判性思维 · 我在地球上的足迹",
+  "name": "我在地球上的足迹",
   "subject": "ipc",
   "cards": [
    [
@@ -348,7 +348,7 @@ const DECKS = {
   ]
  },
  "ipc-prejuicios": {
-  "name": "批判性思维 · 偏见与刻板印象",
+  "name": "偏见与刻板印象",
   "subject": "ipc",
   "cards": [
    [
@@ -414,7 +414,7 @@ const DECKS = {
   ]
  },
  "ipc-moda": {
-  "name": "批判性思维 · 快时尚（纪录片）",
+  "name": "快时尚（纪录片）",
   "subject": "ipc",
   "cards": [
    [
@@ -1503,7 +1503,7 @@ const QUIZZES = {
   ]
  },
  "ipc-pensar-banco": {
-  "name": "自己思考（扩充题库）",
+  "name": "自己思考",
   "subject": "ipc",
   "items": [
    {
@@ -1784,7 +1784,7 @@ const QUIZZES = {
   ]
  },
  "ipc-argumentar-banco": {
-  "name": "把论证做好（扩充题库）",
+  "name": "好好论证",
   "subject": "ipc",
   "items": [
    {
@@ -2098,7 +2098,7 @@ const QUIZZES = {
   ]
  },
  "ipc-falacias-banco": {
-  "name": "谬误：错误推理的小把戏（扩充题库）",
+  "name": "谬误：错误推理的小把戏",
   "subject": "ipc",
   "items": [
    {
@@ -2434,7 +2434,7 @@ const QUIZZES = {
   ]
  },
  "ipc-sesgos-banco": {
-  "name": "思维的陷阱：认知偏见（扩充题库）",
+  "name": "思维的陷阱：认知偏见",
   "subject": "ipc",
   "items": [
    {
@@ -2770,7 +2770,7 @@ const QUIZZES = {
   ]
  },
  "ipc-dialogo-banco": {
-  "name": "对话的艺术（扩充题库）",
+  "name": "对话的艺术",
   "subject": "ipc",
   "items": [
    {
@@ -2985,7 +2985,7 @@ const QUIZZES = {
   ]
  },
  "ipc-medios-banco": {
-  "name": "用放大镜看媒体（扩充题库）",
+  "name": "用放大镜看媒体",
   "subject": "ipc",
   "items": [
    {
@@ -3299,7 +3299,7 @@ const QUIZZES = {
   ]
  },
  "ipc-grupo-banco": {
-  "name": "我们是一个群体，还是一堆人？凝聚力（扩充题库）",
+  "name": "我们是一个群体，还是一堆人？凝聚力",
   "subject": "ipc",
   "items": [
    {

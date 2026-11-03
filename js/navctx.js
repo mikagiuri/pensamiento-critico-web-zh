@@ -21,7 +21,7 @@
    (comparten el ámbito léxico global entre <script> clásicos). */
 
 (function(){
-  var CONCRETE = { fil: 1, hf: 1, ipc: 1 };   // materias válidas como contexto (nunca «all»)
+  var CONCRETE = { fil: 1, hf: 1, ipc: 1, mat: 1, bio: 1 };   // (01-11) mat y bio: Refuerzos   // materias válidas como contexto (nunca «all»)
   var DEFAULT_SUBJECT = "fil";                 // materia por defecto la primera vez (se recuerda la última usada)
   var LS_KEY = "aula.ctxSubject";
 
@@ -118,10 +118,14 @@
     }
   };
   /* Vistas que son «landing» de una materia → registran contexto (id == materia). */
-  var LANDING = { fil: 1, hf: 1, ipc: 1 };
+  var LANDING = { fil: 1, hf: 1, ipc: 1, mat: 1, bio: 1 };
 
   function onShown(id){
     if (LANDING[id]){ ctx.subject = id; save(id); return; }
+    /* (02-11, P-117) si la dirección ya pide algo de esta vista (#teoria/hf-aa, también desde …/teoria/hf-aa/), no se abre
+       el primero de la materia: se veía un segundo otro tema y su clave pasaba a la barra. El enrutado abre el pedido
+       justo después, y su cargador pone los filtros de ese tema */
+    if ((location.hash || "").indexOf("#" + id + "/") === 0) return;
     var fn = APPLY[id];
     if (fn){ try { fn(ctx.subject); } catch (e){} }
   }

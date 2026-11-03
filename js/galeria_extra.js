@@ -47,8 +47,8 @@
     var bar = document.createElement("div");
     bar.className = "galtools";
     bar.innerHTML =
-      '<input id="galsearchbox" class="galsearch" type="search" placeholder="Buscar por nombre, autor o tema…" aria-label="Buscar en la galería">' +
-      '<label class="galia" title="Los dibujos del libro están generados con IA; actívalo para verlos"><input type="checkbox" id="galiatoggle"> 显示 AI 绘制的插图</label>';
+      '<input id="galsearchbox" class="galsearch" type="search" placeholder="按名称、作者或主题搜索……" aria-label="在图库中搜索">' +
+      '<label class="galia" title="书中的图画由人工智能生成；请激活以查看"><input type="checkbox" id="galiatoggle"> 显示 AI 图画</label>';
     filt.parentNode.insertBefore(bar, filt.nextSibling);
     document.getElementById("galsearchbox").addEventListener("input", function(e){ galQuery = e.target.value; renderGalGrid(); });
     document.getElementById("galiatoggle").addEventListener("change", function(e){ galShowIA = e.target.checked; renderGalGrid(); });
@@ -58,5 +58,5 @@
     var iv = setInterval(function(){ if (mount()) clearInterval(iv); }, 200);
     setTimeout(function(){ clearInterval(iv); }, 4000);
   }
-  renderGalGrid();   // re-render inicial: IA oculta por defecto
+  (window.pintarAlAbrir || function(id, f){ f(); })("galeria", function(){ renderGalGrid(); });   // re-render inicial: IA oculta por defecto (02-11, P-040: al abrir la Galería)
 })();

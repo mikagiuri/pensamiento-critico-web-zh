@@ -7,7 +7,7 @@
    Todo se guarda en localStorage con claves «aula-…»; se excluyen las preferencias
    («aula-theme» y «aula.ctxSubject»). */
 (function () {
-  var EXCLUDE = { "aula-theme": true };            // preferencias, no progreso
+  var EXCLUDE = { "aula-theme": true, "aula-a11y": true };   // preferencias (tema y panel «Aa»), no progreso
   function isProgressKey(k) { return /^aula-/.test(k) && !EXCLUDE[k]; }
 
   function collect() {
@@ -44,7 +44,7 @@
     if (!file) return;
     var rd = new FileReader();
     rd.onload = function () {
-      var data; try { data = JSON.parse(rd.result); } catch (e) { alert("这个文件不是有效的 JSON。"); return; }
+      var data; try { data = JSON.parse(rd.result); } catch (e) { alert("文件不是有效的 JSON。"); return; }
       var datos = (data && data.datos && typeof data.datos === "object") ? data.datos : null;
       if (!datos) { alert("这个文件不是“哲学课堂”的进度文件。"); return; }
       var keys = Object.keys(datos).filter(isProgressKey);

@@ -9,7 +9,9 @@ const DISERT_TIPOS = { guia: "Cómo se hace", modelo: "Modelos", comparativa: "C
 function renderDisertFilter(){
   const box = document.getElementById("disertfilter");
   if (!box) return;
-  const btns = ["all", "guia", "modelo", "comparativa", "temas"].map(t =>
+  /* (08-10) solo los tipos que existen en esta web (en 1.º no hay comparativas) */
+  const hay = t => t === "all" || Object.values(DISERTACIONES).some(d => d.tipo === t);
+  const btns = ["all", "guia", "modelo", "comparativa", "temas"].filter(hay).map(t =>
     '<button class="fbtn" data-tipo="' + t + '" aria-pressed="' + (t === disertTipo) + '">' +
     (t === "all" ? "Todas" : DISERT_TIPOS[t]) + '</button>'
   ).join("");
@@ -37,7 +39,7 @@ function loadDisert(k){
   renderDisertChips();
   const d = DISERTACIONES[k], body = document.getElementById("disertbody");
   if (!d || !body) return;
-  body.innerHTML = '<div class="theory-head"><span class="kick" style="color:var(--' + d.subject + ')">' + d.kick + '</span><h1>' + d.title + '</h1></div>' + d.html;
+  body.innerHTML = '<div class="theory-head"><span class="kick" style="color:var(--' + (d.subject || "accent") + ')">' + d.kick + '</span><h1>' + d.title + '</h1></div>' + d.html;
   const hs = [...body.querySelectorAll("h2")];
   hs.forEach((h, i) => { h.id = "dh-" + i; });
   const toc = document.getElementById("diserttoc");

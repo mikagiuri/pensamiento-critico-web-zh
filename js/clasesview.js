@@ -105,7 +105,7 @@ function clUnidadCard(u, ultima){
       '<span class="cl-n">' + s.n + '</span><span class="cl-t">' + clMd(s.titulo) +
       (s.examen ? ' <span class="cl-badge">' + clEsc(CLASES_TXT.examenBadge) + '</span>' : '') + '</span></button>' +
       '<a class="cl-play" href="' + clEsc(clUrl("diapositivas/" + key + ".html")) + '" target="_blank" rel="noopener" aria-label="' + clEsc(clTxt("ariaProyectar", { n: s.n })) + '" title="' + clEsc(CLASES_TXT.proyectarT) + '">▶</a>' +
-      '<a class="cl-play cl-pdf" href="' + clEsc(clUrl("fotocopias/" + key + ".pdf")) + '" target="_blank" rel="noopener" aria-label="' + clEsc(CLASES_TXT.fotocopiasT) + '" title="' + clEsc(CLASES_TXT.fotocopiasT) + '">PDF</a></li>';
+      '<a class="cl-play cl-pdf" href="' + clEsc(clUrl("fotocopias/" + key + ".pdf")) + '" target="_blank" rel="noopener" aria-label="PDF · ' + clEsc(CLASES_TXT.fotocopiasT) + '" title="' + clEsc(CLASES_TXT.fotocopiasT) + '">PDF</a></li>';
   }).join("");
   return '<article class="course cl-unidad" style="--c:var(--ipc)">' +
     '<span class="kick">' + clEsc(CLASES_TXT.unidad + " " + u.unidad) + '</span><h3>' + clMd(u.titulo) + '</h3>' +
@@ -267,6 +267,7 @@ function loadClase(k){
     '<div class="cl-pager">' + card(prev, CLASES_TXT.anterior, CLASES_TXT.primera, "") + card(next, CLASES_TXT.siguiente, CLASES_TXT.fin, " cl-next") + '</div>' +
     '<div class="toolrow"><button class="btn ghost" type="button" data-back>' + clEsc(CLASES_TXT.todas) + '</button></div>';
 
+  if (window.DiccEnLinea) window.DiccEnLinea.marcar(document.getElementById("clbody"), "ipc", () => window.Itinerario.claseTema(u.unidad));   // DUA D1.3 (P3, P7)
   clasesKey = key;
   clSave(key);
   window.scrollTo(0, 0);

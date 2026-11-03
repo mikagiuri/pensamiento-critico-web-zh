@@ -17,22 +17,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&display=swap">
-<link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/mobile.css">
-<link rel="stylesheet" href="css/reto.css">
-<link rel="stylesheet" href="css/parejas.css">
-<link rel="stylesheet" href="css/dilemas.css">
-<link rel="stylesheet" href="css/mundo.css">
-<link rel="stylesheet" href="css/camino.css">
-<link rel="stylesheet" href="css/pistas.css">
-<link rel="stylesheet" href="css/retratos.css">
-<link rel="stylesheet" href="css/clases.css">
+<link rel="stylesheet" href="css/bundle.css">
+   <!-- (25-10) maquetación de la teoría, piloto (js/maqueta.js) -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="批判性思维 · 初中二年级 (2.º ESO)">
 <meta property="og:description" content="批判性思维入门（初中二年级，2.º de ESO）：理论、练习单、卡片，以及帮助你思考得更好的工具：提问、论证、对话，以及识别谬误和偏见。">
-<meta property="og:image" content="media/icons/icon-512.png">
+<meta property="og:image" content="https://mikagiuri.github.io/pensamiento-critico-web-zh/media/icons/icon-512.png">
+<!-- (07-10) og:url, canonical, og:image y twitter:* absolutos: el build (tools/seo_lib.js) los reescribe con la URL de cada web publicada -->
+<meta property="og:url" content="https://mikagiuri.github.io/pensamiento-critico-web-zh/">
+<meta property="og:site_name" content="批判性思维 · 初中二年级 (2.º ESO)">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="批判性思维 · 初中二年级 (2.º ESO)">
+<meta name="twitter:description" content="批判性思维入门（初中二年级，2.º de ESO）：理论、练习单、卡片，以及帮助你思考得更好的工具：提问、论证、对话，以及识别谬误和偏见。">
+<meta name="twitter:image" content="https://mikagiuri.github.io/pensamiento-critico-web-zh/media/icons/icon-512.png">
+<link rel="canonical" href="https://mikagiuri.github.io/pensamiento-critico-web-zh/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..500&family=Nunito+Sans:ital,wght@0,400..800;1,400..600&display=swap">
-<link rel="stylesheet" href="css/eso_ironia.css">
   <link rel="stylesheet" href="css/tarjetas_rapidas.css">
 </head>
 <body>
@@ -50,17 +50,19 @@
           <button data-view="clases">课程</button>
           <button data-view="cuentos">故事</button>
           <button data-view="tarjetas">卡片</button>
-          <button data-view="glosario">词汇表</button>
+          <button data-view="retos">挑战</button>
+          <button data-view="parejas">配对</button>
+          <button data-view="diccionario">词典</button>
         </div>
       </div>
+      
       <div class="navsec">
         <span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">游戏</span>
         <div class="navmenu">
-          <button data-view="reto">挑战</button>
-          <a class="gamelink" href="media/juego_duelo_de_razones_zh.html#eso" target="_blank" rel="noopener">说理对决 ↗</a>
-          <button data-view="parejas">配对</button>
+          <button data-view="duelo">理由的较量</button>
           <button data-view="mundo">如果班级就是世界</button>
           <button data-view="camino">选择你的路</button>
+          <button data-view="dilemas">道德两难</button>
         </div>
       </div>
       <div class="navsec">
@@ -74,16 +76,74 @@
       <div class="navsec">
         <span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">练习</span>
         <div class="navmenu">
-          <button data-view="dilemas">道德两难</button>
-          <button data-view="pistas">Pistas</button>
+          <button data-view="pistas">提示</button>
           <button data-view="cuestionarios">测验</button>
+          <button data-view="logica_pca">逻辑角</button>
         </div>
       </div>
+      
+      
     </nav>
     <button class="navtoggle" id="navtoggle" aria-label="打开栏目菜单" aria-expanded="false">☰</button>
+    <details class="langmenu" id="langmenu"><summary class="theme langbtn" title="语言" aria-label="语言">🌐</summary><div class="langlist"><a href="https://mikagiuri.github.io/pensamiento-critico-web/" hreflang="es" lang="es" onclick="this.href=this.href.split('#')[0]+location.hash">Castellano</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-eu/" hreflang="eu" lang="eu" onclick="this.href=this.href.split('#')[0]+location.hash">Euskara</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-fr/" hreflang="fr" lang="fr" onclick="this.href=this.href.split('#')[0]+location.hash">Français</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-en/" hreflang="en" lang="en" onclick="this.href=this.href.split('#')[0]+location.hash">English</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-zh/" hreflang="zh" lang="zh" aria-current="true" onclick="this.href=this.href.split('#')[0]+location.hash">中文</a></div></details>
     <button class="theme" id="theme" title="切换主题" aria-label="切换主题">◐</button>
+    <button class="theme" id="a11ybtn" title="阅读：听、字体和间距" aria-label="阅读：听、字体和间距" aria-expanded="false" aria-controls="a11ypanel">Aa</button>
   </div>
 </header>
+<!-- DUA (P1, P2 y P7, 24-10): panel «Aa» (js/accesibilidad.js, js/escuchar.js, css/accesibilidad.css). Flota: no desplaza nada. -->
+<div class="a11y-panel" id="a11ypanel" role="dialog" aria-labelledby="a11ytit" hidden>
+  <p class="a11y-tit" id="a11ytit">阅读设置</p>
+  <button type="button" class="a11y-escuchar" id="a11yescuchar">▶ 听这一页</button>
+  <p class="a11y-aviso" id="a11yaviso" role="status" hidden></p>
+  <fieldset>
+    <legend>字体大小</legend>
+    <div class="a11y-seg" data-a11y="tam">
+      <button type="button" data-v="90" aria-label="更小的字体">A−</button>
+      <button type="button" data-v="100" aria-label="正常字体">A</button>
+      <button type="button" data-v="125" aria-label="更大的字体">A+</button>
+      <button type="button" data-v="150" aria-label="大得多的字体">A++</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>行距</legend>
+    <div class="a11y-seg" data-a11y="lh">
+      <button type="button" data-v="normal">正常</button>
+      <button type="button" data-v="amplio">宽</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>字母和单词之间的间距</legend>
+    <div class="a11y-seg" data-a11y="esp">
+      <button type="button" data-v="normal">正常</button>
+      <button type="button" data-v="amplio">宽</button>
+    </div>
+  </fieldset>
+  <label class="a11y-fila"><span>字体类型</span>
+    <select id="a11yfuente">
+      <option value="web">网页的</option>
+      <option value="atkinson">Atkinson Hyperlegible</option>
+      <option value="sistema">系统的</option>
+      <option value="opendyslexic">OpenDyslexic（个人偏好）</option>
+    </select>
+  </label>
+  <p class="a11y-nota" id="a11ynotaod" hidden>对一些人来说，OpenDyslexic 更舒适，但没有证据表明它能帮助更好地阅读。</p>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="izq"> <span>文本左对齐</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="contraste"> <span>更高对比度</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="mov"> <span>减少动态效果</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="dicc"> <span>文中的词典定义</span></label>
+  <button type="button" class="a11y-reset" id="a11yreset">重置</button>
+  <p class="a11y-pie">设置只保存在这台设备上。</p>
+</div>
+<div class="a11y-bar" id="a11ybar" role="region" aria-label="朗读" hidden>
+  <button type="button" id="a11ypausa" aria-label="暂停">⏸</button>
+  <button type="button" id="a11ysig" aria-label="下一段">⏭</button>
+  <select id="a11yvel" aria-label="速度">
+    <option value="0.8">0,8×</option>
+    <option value="1" selected>1×</option>
+    <option value="1.25">1,25×</option>
+  </select>
+  <button type="button" id="a11yparar" aria-label="停止">■</button>
+</div>
 
 <main class="wrap" id="contenido">
 
@@ -92,13 +152,16 @@
 
   <!-- MATERIAS (se rellenan desde js/app.js) -->
   
-  
   <section class="view" id="ipc"></section>
 
   <!-- SESIONES -->
   
 
   <!-- CALENDARIO -->
+  
+
+  
+
   
 
   
@@ -126,7 +189,7 @@
     <!-- CLASES:INICIO (tools/build_ipc_curso.py) -->
     <p class="eyebrow">批判性思维 · 初中二年级 (2.º ESO)</p>
     <h1 class="title">课程</h1>
-    <p class="lead">整门课程的 89 节课，一个单元一个单元地排列。打开一节课，复习课堂上学过的内容：开场、观点和案例、三句话总结，以及今天练习单上的问题。每节课都有 PDF 讲义（每个单元也有全部讲义合在一起的版本）。</p>
+    <p class="lead">整门课程的 92 节课，一个单元一个单元地排列。打开一节课，复习课堂上学过的内容：开场、观点和案例、三句话总结，以及今天练习单上的问题。每节课都有 PDF 讲义（每个单元也有全部讲义合在一起的版本）。</p>
     <div id="clases-root"></div>
     <!-- CLASES:FIN -->
   </section>
@@ -165,6 +228,24 @@
   <!-- RÚBRICAS -->
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
   <!-- MAPAS -->
   <section class="view" id="mapas">
     <p class="eyebrow">工具</p>
@@ -178,7 +259,13 @@
     </div>
   </section>
 
+  <!-- MI MAPA (DUA D3.2, decisión del profesor P5, 24-10): esquema propio con Markmap; solo FIL y HF (build_eso lo quita); se guarda en el dispositivo; js/mimapa.js -->
+  
+
   <!-- ESQUEMAS -->
+  
+
+  <!-- RESÚMENES (antes «Esquemas de autor») -->
   
 
   <!-- GALERÍA -->
@@ -191,20 +278,42 @@
     <div class="galgrid" id="galgrid"></div>
   </section>
 
-  <!-- GLOSARIO -->
-  <section class="view" id="glosario">
+  <!-- DICCIONARIO -->
+  <section class="view" id="diccionario">
     <p class="eyebrow">参考</p>
-    <h1 class="title">词汇表</h1>
-    <p class="lead">学科词典：收录哲学史的 <strong>301 个术语</strong>及其定义，摘自教研组的教材。可以按词语搜索，也可以按<strong>板块</strong>和<strong>领域</strong>筛选。</p>
-    <div class="filterbar" id="glofilter" role="group" aria-label="筛选词汇表"></div>
-    <div class="glocount" id="glocount"></div>
-    <div class="glolist" id="glolist"></div>
+    <h1 class="title">词典</h1>
+    <p class="lead">课程词典：<strong>批判性思维</strong>的术语及其定义，取自本课程的各节课。可以按词搜索，也可以按<strong>领域</strong>筛选。</p>
+    <div class="filterbar" id="dicfilter" role="group" aria-label="筛选词典"></div>
+    <div class="diccount" id="diccount"></div>
+    <div class="diclist" id="diclist"></div>
   </section>
 
-  <!-- ILUSTRES -->
+  <!-- ÉTIMOS -->
+  
+
+  <!-- BIOGRAFIAS -->
   
 
   <!-- CITAS -->
+  <!-- (12-10) las Frases viven dentro de Adagios, con un interruptor «Adagios | Frases» -->
+
+  <section class="view" id="duelo">
+    <!-- (11-10) Duelo de razones: antes juego aparte (media/juego_duelo_de_razones*.html, cinco copias); ahora sección (duelo.js + dueloview.js).
+         En todas las webs: cada una muestra los debates de su nivel (eso | fil | hf). -->
+    <p class="eyebrow">游戏</p>
+    <h1 class="title">理由的较量</h1>
+    <div class="due-top"><button type="button" class="due-proybtn" id="dueproy">投影模式</button></div>
+    <div id="duelobox"></div>
+  </section>
+
+  
+
+  
+
+  
+
+  
+
   
 
   <!-- TARJETAS -->
@@ -252,11 +361,11 @@
     <div id="itin-quiz"></div>
   </section>
 
-  <section class="view" id="reto">
+  <section class="view" id="retos">
     <p class="eyebrow">工具</p>
-    <h1 class="title">游戏 · 挑战</h1>
+    <h1 class="title">挑战</h1>
     <p class="lead">边玩边复习：和时间赛跑，速度和连击都能得分。你的最好成绩保存在这个浏览器里。</p>
-    <div id="retobox"></div>
+    <div id="retosbox"></div>
   </section>
 
   
@@ -266,7 +375,7 @@
   <section class="view" id="parejas">
     <p class="eyebrow">工具</p>
     <h1 class="title">配对</h1>
-    <p class="lead">和时间赛跑，把词汇表里的每个术语和它的定义配对。累积分数和连击；你的最好成绩保存在这个浏览器里。</p>
+    <p class="lead">和时间赛跑，把词典里的每个术语和它的定义配对。累积分数和连击；你的最好成绩保存在这个浏览器里。</p>
     <div id="parbox"></div>
   </section>
 
@@ -296,83 +405,224 @@
   
 
   <section class="view" id="pistas">
-    <p class="eyebrow">Ejercicio</p>
-    <h1 class="title">Pistas progresivas</h1>
-    <p class="lead">Preguntas clave del temario para responder por tu cuenta, con pistas que se revelan de una en una: de la más vaga a la que casi te da la respuesta. Si se acaban, un texto y una explicación te ayudan a llegar.</p>
+    <p class="eyebrow">练习</p>
+    <h1 class="title">渐进式提示</h1>
+    <p class="lead">课程中的关键问题，供你自行回答，提示会一个一个显示：从最模糊的到几乎给出答案的。如果提示用完了，一段文字和解释会帮助你找到答案。</p>
     <div id="pistasbox"></div>
+  </section>
+
+  <section class="view" id="logica_pca">
+    <!-- (08-10) Rincón de lógica de 2.º ESO: el juego sucio de Schopenhauer (logica_pca.js + logica_pcaview.js). En la web de ESO
+         el botón se llama «Rincón de lógica» (build_eso.js); las webs de Bachillerato no la llevan (build_subject.js). -->
+    <p class="eyebrow">练习</p>
+    <h1 class="title">逻辑角：肮脏的游戏</h1>
+    <p class="lead">赢得争论却没有道理的伎俩，配有漫画和博物馆画作。学会识别它们，以免别人对你使用这些伎俩。</p>
+    <div id="logica_pcabox"></div>
   </section>
 
   
 
   
-</main>
 
-<script src="js/store.js"></script>
-<script src="js/data.js"></script>
-<script src="js/tarjetas_img.js"></script>
-<script src="js/flashcards.js"></script>
-<script src="js/quiz.js"></script>
-<script src="js/retoview.js"></script>
-<script src="js/theory.js"></script>
-<script src="js/retratos_museo.js"></script>
-<script src="js/retratosview.js"></script>
-<script src="js/ilustracionesview.js"></script>
-<script src="js/cine_arte.js"></script>
-<script src="js/cineview.js"></script>
-<script src="js/materials.js"></script>
-<script src="js/materialsview.js"></script>
-<script src="js/cuentosview.js"></script>
-<script src="js/curso.js"></script>
-<script src="js/clasesview.js"></script>
-<script src="js/lecturas.js"></script>
-<script src="js/lecturasview.js"></script>
-<script src="js/disertaciones.js"></script>
-<script src="js/disertacionesview.js"></script>
-<script src="js/pau.js"></script>
-<script src="js/pauview.js"></script>
-<script src="js/comentario.js"></script>
-<script src="js/comentarioview.js"></script>
-<script src="js/diapositivas.js"></script>
-<script src="js/diapositivasview.js"></script>
-<script src="js/media.js"></script>
-<script src="js/mediaview.js"></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <!-- FUENTES Y AVISO (07-10): en todas las webs, enlazada desde el pie. data-web = webs publicadas que
+       llevan esa fuente (student_lib.filterFuentes quita las demás); la web maestra las muestra todas. -->
+  <!-- (11-10) MAPA DE LA WEB: se rellena desde js/mapaview.js con el menú de cada build -->
+  <section class="view" id="mapa">
+    <p class="eyebrow">指导</p>
+    <h1 class="title">网站地图</h1>
+    <p class="lead">本网站的所有内容，按菜单顺序排列，以及每门科目的主题。点击任何名称即可前往。</p>
+    <div id="mapabox"></div>
+  </section>
+
+  <!-- (18-10) P-058: dirección que no lleva a ninguna sección (#loquesea). La muestra routeUnknown() de app.js sin cambiar la dirección. -->
+  <section class="view" id="noencontrada">
+    <p class="eyebrow">说明</p>
+    <h1 class="title">未找到部分</h1>
+    <p class="lead">你打开的地址没有指向本网站的任何部分。可能是链接复制错误，或者该部分已更名。</p>
+    <p>地址：<code id="nfdir"></code></p>
+    <p class="nf-go"><a class="btn" id="nfhome" href="#inicio">返回首页</a> <button class="btn ghost" type="button" id="nfsearch">在课堂中搜索</button> <a class="btn ghost" id="nfmapa" href="#mapa">查看网站地图</a></p>
+  </section>
+
+  <section class="view" id="fuentes">
+    <p class="eyebrow">说明</p>
+    <h1 class="title">资料来源与说明</h1>
+    <p class="lead">所有材料均为自行编写，经典著作的引文和片段除外：这些内容按原文转载，并注明作者和作品。它们不以营利为目的，仅用于教学和普及。</p>
+    <article class="theory">
+      <!-- (18-10, P-062) aviso del registro de uso por grupo: oculto; js/uso.js lo muestra solo si el registro existe en esta web -->
+      <div class="uso-aviso" hidden>
+      <h2>本网站记录什么</h2>
+      <p>如果你在理论页面底部点击“分享使用数据”，本网站会统计使用情况，但不知道你是谁：打开了哪些部分和主题，测验、卡片和挑战的结果，语言，日期和一天中的时段（上午、下午或晚上），以及如果你选择的话，你的班级小组。这有助于了解哪些有效，哪些需要改进。</p>
+      <p>它不记录你的名字、IP地址或你写的任何内容，也不使用cookie。老师只能看到小组的总数，永远看不到某个人的行为，而且不会显示少于五次访问的数据。</p>
+      <p>在你激活之前，不会发送任何内容。你可以随时在同一位置停止分享。详细数据在学期结束时删除。</p>
+      </div>
+      <h2>经典文本与译本</h2>
+      <ul>
+        <li>逻辑角：阿图尔·叔本华38条策略中的25条，<em>论证的艺术</em>（约1830年），用本人语言和中学例子解释。</li>
+      </ul>
+      <h2>官方文件</h2>
+      <ul>
+        <li>巴斯克地区义务中等教育课程大纲。</li>
+      </ul>
+      <h2>教材与参考资料</h2>
+      <ul>
+        <li>Martín de Bertendona 中学哲学教研组的讲义和材料。</li>
+        <li>“如果班级就是世界”：部门Hedatze活动的一个想法；数据来自联合国、世界银行、粮农组织、教科文组织、世卫组织、儿童基金会和国际电联（2022-2024年数据，取整）。</li>
+        <li>提示：自行设计的路线；渐进式提示的格式，从最模糊到最具体，源自电子游戏指南的<em>Universal Hint System</em>（UHS）。</li>
+        <li>米歇尔·皮克马尔，<em>哲学寓言</em>，以及豪尔赫·布卡伊：用其他语言重新讲述的故事。《狐假虎威》出自<em>战国策</em>（<em>战国策</em>），为本人版本。</li>
+      </ul>
+      <h2>翻译术语</h2>
+      <ul>
+        <li>巴斯克语：术语决定依据<em>Euskaltzaindiaren Hiztegia</em>（巴斯克皇家学院词典），每次查询都链接到这里。2026年10月11日：「época」作为历史时期，是「aro」（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=aro" target="_blank" rel="noopener">aro</a>，第4义项：划分历史时间的每个部分），不是「garai」（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=garai" target="_blank" rel="noopener">garai</a>，一般时间段）；「falacia」是「falazia」（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=falazia" target="_blank" rel="noopener">falazia</a>），不是「faltsukeria」，后者意思是「虚假」。</li>
+        <li>巴斯克语，2026年10月12日：「自由意志」是「borondate askea」（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=borondate" target="_blank" rel="noopener">borondate</a>，第1义项：想要、做或不做某事或自由选择的能力），网站已经使用的形式。</li>
+        <li>巴斯克语，2026年10月12日（逻辑）：“量词”是“kuantifikatzaile”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=kuantifikatzaile" target="_blank" rel="noopener">kuantifikatzaile</a>，义项2），“形式化”是“formalizatu”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=formalizatu" target="_blank" rel="noopener">formalizatu</a>），“前件”是“aurrekari”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=aurrekari" target="_blank" rel="noopener">aurrekari</a>，义项10，哲学：“表示条件的esakune”），“后件”是“atzekari”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=atzekari" target="_blank" rel="noopener">atzekari</a>，义项1，哲学），而不是“ondorengo”，因为词典只把它收录为“继任者”或“后裔”；已在全网站更正。</li>
+        <li>巴斯克语，2026年10月12日（维恩图）：集合的阴影线用“marra”表示（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=marra" target="_blank" rel="noopener">marra</a>，义项1：“细而直的记号或标记”；“marrak egin”），因为词典没有收录“marradura”。</li>
+        <li>巴斯克语，2026年10月12日（逻辑）：“合取项”（合取式的每个成员）是“konjuntu”，就像网站已经在用的“disjuntu”；Hiztegia没有收录它，而“<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=konjuntzio" target="_blank" rel="noopener">konjuntzio</a>”只有语法和天文学的意义。</li>
+        <li>巴斯克语，2026年10月12日（逻辑）：“换位”（命题的）是“konbertsio”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=konbertsio" target="_blank" rel="noopener">konbertsio</a>：“konbertitzea, bihurrera”），“歧义”是“ekiboko”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ekiboko" target="_blank" rel="noopener">ekiboko</a>，哲学：“era askotara uler daitekeena”），就像网站已经说过的。</li>
+        <li>巴斯克语，2026年10月12日（理由的较量）：“木偶”是“txotxongilo”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=txotxongilo" target="_blank" rel="noopener">txotxongilo</a>，义项2：“edonork bere gogara erabil dezakeen pertsona”）；“保惠师”是“Paraklito”，网站已经在用的形式，因为Hiztegia没有收录它（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=paraklito" target="_blank" rel="noopener">paraklito</a>）。</li>
+        <li>巴斯克语，2026年10月12日（传记）：“焦虑”（克尔凯郭尔）是“larritasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=larritasun" target="_blank" rel="noopener">larritasun</a>）；“散文家”是“saiakeragile”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=saiakeragile" target="_blank" rel="noopener">saiakeragile</a>：“saiakera idazlea”）；“格言”是“goiburu”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=goiburu" target="_blank" rel="noopener">goiburu</a>）；“笔名”是“ezizen”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezizen" target="_blank" rel="noopener">ezizen</a>），以及帕斯卡的“思考的芦苇”是“ihi pentsalaria”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ihi" target="_blank" rel="noopener">ihi</a>）。</li>
+        <li>巴斯克语，2026年10月12日（传记，第二批）：“绵延”（柏格森）是“iraupen”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=iraupen" target="_blank" rel="noopener">iraupen</a>，义项2：“zerbaitek bere hartan dirauen denbora”）；“无常”是“iragankortasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=iragankortasun" target="_blank" rel="noopener">iragankortasun</a>）；“左撇子”是“ezkerti”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezkerti" target="_blank" rel="noopener">ezkerti</a>）；“压抑性宽容”是“tolerantzia errepresibo”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=errepresibo" target="_blank" rel="noopener">errepresibo</a>），以及（雅斯贝尔斯的）“极限境遇”是“muga-egoerak”，由“muga”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=muga" target="_blank" rel="noopener">muga</a>）构成，没有独立词条。</li>
+        <li>巴斯克语，2026年10月17日（哲学一年级，希腊化时代和塞麦尔维斯）：“伊壁鸠鲁主义”是“epikureismo”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=epikureismo" target="_blank" rel="noopener">epikureismo</a>），而不是“epikurismo”，Hiztegia没有收录后者；方法中的“对照”步骤用动词“kontrastatu”表示（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=kontrastatu" target="_blank" rel="noopener">kontrastatu</a>：“teoria edo hipotesi bat esperientziarekin erkatu”），如“Kontrastatzea”。</li>
+        <li>巴斯克语，2026年10月18日（传记：杰斐逊和马尔萨斯；霍尔巴赫沙龙团体；传记排序）：“人口”是“biztanleria”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=biztanleria" target="_blank" rel="noopener">biztanleria</a>）；“自然选择”是“hautespen naturala”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hautespen" target="_blank" rel="noopener">hautespen</a>）；“宗教自由”是“erlijio-askatasuna”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=erlijio-askatasun" target="_blank" rel="noopener">erlijio-askatasun</a>）；“几何级数/算术级数”是“progresio geometrikoa / aritmetikoa”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=progresio" target="_blank" rel="noopener">progresio</a>）；“沙龙”是“tertulia”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tertulia" target="_blank" rel="noopener">tertulia</a>）；“激进启蒙”是“Ilustrazio erradikala”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=erradikal" target="_blank" rel="noopener">erradikal</a>）；以及“字母顺序”是“alfabetikoa”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=alfabetiko" target="_blank" rel="noopener">alfabetiko</a>，义项2：“alfabetikoki ordenatua dena”）。</li>
+        <li>巴斯克语，2026年10月18日（探索“女性的城市”和“贝尔的词典”；传记，第三批）：“乌托邦”“反乌托邦”和“架空历史”是“utopia”“distopia”和“ukronia”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=utopia" target="_blank" rel="noopener">utopia</a>，<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=distopia" target="_blank" rel="noopener">distopia</a>，<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ukronia" target="_blank" rel="noopener">ukronia</a>）；“优托邦”Hiztegia没有收录，按平行构词形成“eutopia”；“宽容”是“tolerantzia”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tolerantzia" target="_blank" rel="noopener">tolerantzia</a>）；“霸权”（葛兰西）是“hegemonia”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hegemonia" target="_blank" rel="noopener">hegemonia</a>）；“实用主义”（杜威，罗蒂）是“pragmatismo”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=pragmatismo" target="_blank" rel="noopener">pragmatismo</a>）；“方法论无政府主义”（费耶阿本德）是“anarkismo metodologikoa”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=anarkismo" target="_blank" rel="noopener">anarkismo</a>）；以及“根茎”（德勒兹）是“errizoma”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=errizoma" target="_blank" rel="noopener">errizoma</a>，来自植物学，正如德勒兹本人的隐喻），而不是“erriza”，Hiztegia没有收录后者。</li>
+        <li class="uso-aviso" hidden>巴斯克语，2026年10月18日（按小组的使用记录）：“cookie”是“cookie”（<a href="https://www.ivap.euskadi.eus/webivap00-a5app3/eu/ac36aEuskaltermWar/publiko/erakutsiBilaketa" target="_blank" rel="noopener">Euskalterm</a>，信息学：“cookie; kuki”）；“匿名的”是“anonimo”（Euskalterm）；“一天中的时间段”是“eguneko tartea”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tarte" target="_blank" rel="noopener">tarte</a>，时间间隔义项）；“班级小组”是“ikastaldea”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ikastalde" target="_blank" rel="noopener">ikastalde</a>：“Gela bereko ikasle taldea”）。</li>
+        <li>巴斯克语，2026年10月18日（逻辑，“逻辑定律”）：“交换律”是“trukatze-lege”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=trukakortasun" target="_blank" rel="noopener">trukakortasun</a>，数学：参见“trukatze lege”）；“结合律”是“elkarkor”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=elkarkor" target="_blank" rel="noopener">elkarkor</a>，数学）；“分配律”是“banatze-lege”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=banakor" target="_blank" rel="noopener">banakor</a>，数学）；“蕴含”是“inplikazio”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=inplikazio" target="_blank" rel="noopener">inplikazio</a>，逻辑）；“否定”是“ezeztapen”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezeztapen" target="_blank" rel="noopener">ezeztapen</a>），以及“导出”是“esportazio”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=esportazio" target="_blank" rel="noopener">esportazio</a>，一般意义）。Hiztegia没有收录“idenpotentzia”和“kontrapositzio”：使用这些国际形式，就像“inplikazio”一样。</li>
+        <li>巴斯克语，2026年10月18日（探索“通往第一原则的五条道路”，传记和谱系）：“因自身”序列和“因偶性”序列是“berezko seriea”和“akzidentezko seriea”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=berez" target="_blank" rel="noopener">berez</a>：“bere izate edo funtsari dagokionez”；<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=akzidente" target="_blank" rel="noopener">akzidente</a>，哲学义项；“akzidentezko”没有词条，按照“berezko”的方式构词）；“愚蠢的”是“zentzugabe”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=zentzugabe" target="_blank" rel="noopener">zentzugabe</a>）；“弓箭手”是“gezilari”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=gezilari" target="_blank" rel="noopener">gezilari</a>；“arkulari”没有词条）；“领会”是“atzemate”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=atzemate" target="_blank" rel="noopener">atzemate</a>）；“塔勒”是“taler”，改编自德语形式，因为Hiztegia既没有收录“taler”也没有收录“talero”；以及“反例”是“kontraadibide”，规则复合词，没有词条。</li>
+        <li>巴斯克语，2026年10月18日（老师的指示：词语疑问，参考Euskaltzaindia或Euskalterm）：“不动的推动者”是“motor ibilge”，“第一推动者”是“lehen motor”，“第一不动的推动者”是“lehen motor ibilge”（<a href="https://www.euskadi.eus/euskalterm/" target="_blank" rel="noopener">Euskalterm</a>，哲学）；Hiztegia只把<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=mugiezin" target="_blank" rel="noopener">mugiezin</a>和<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=higiezin" target="_blank" rel="noopener">higiezin</a>作为一般形容词收录。《神学大全》（<em>Suma teológica</em>）的标题保留拉丁文<em>Summa Theologiae</em>：在Hiztegia和Euskalterm中都没有词条，是网站上最常用的形式。</li>
+        <li>巴斯克语，2026年10月20日（斯宾诺莎的探索）：“平静”是“baretasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=baretasun" target="_blank" rel="noopener">baretasun</a>；“ekuanimitate”不在Hiztegia中）；斯宾诺莎的<em>animositas</em>（“坚定”）是“irmotasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=irmotasun" target="_blank" rel="noopener">irmotasun</a>），他的<em>generositas</em>是“eskuzabaltasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=eskuzabaltasun" target="_blank" rel="noopener">eskuzabaltasun</a>），而<em>fortitudo</em>（“心灵的坚强”）是“gogo-sendotasun”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=sendotasun" target="_blank" rel="noopener">sendotasun</a>）；“叛乱”是“sedizio”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=sedizio" target="_blank" rel="noopener">sedizio</a>），“消极抵抗”是“erresistentzia pasibo”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=pasibo" target="_blank" rel="noopener">pasibo</a>，义项1）。“毒芹”保持为“zikuta”，网站已经在用的形式，因为Hiztegia没有收录“zikuta”和“ziraba”。</li>
+        <li>巴斯克语，2026年10月20日（尼采与斯宾诺莎）：“痨病的”（tísico）是“hetiko”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hetiko" target="_blank" rel="noopener">hetiko</a>：“hetikak joa”），“失血的”（exangüe）是“odolgabe”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=odolgabe" target="_blank" rel="noopener">odolgabe</a>：“odolik ez duena”）。</li>
+        <li>巴斯克语，2026年10月23日（栏目名称）：术语栏目叫“词典”，在巴斯克语中叫“Hiztegia”（<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hiztegi" target="_blank" rel="noopener">hiztegi</a>，义项1：按定义分类的词汇集合；是常用词）。法语中叫“Dictionnaire”；英语中叫“Dictionary”；阿拉伯语中叫“القاموس”。</li>
+        <li>Euskera, 31-10-2026 (批判性思维, 《停电：什么是真相？》): “apagón” 是 “itzalaldia” (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=itzalaldi" target="_blank" rel="noopener">itzalaldi</a>, 义项3：电力供应的突然意外中断). “Ciberataque” 在 Hiztegia 中没有条目 (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=zibereraso" target="_blank" rel="noopener">zibereraso</a>)：使用 “zibererasoa”，即常用形式，由 “eraso” 构成 (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=eraso" target="_blank" rel="noopener">eraso</a>).</li>
+        <li>Euskera, 01-11-2026 (批判性思维, 《媒体与网络》词典): “基本需求” (我们生活得好所需要的东西) 是 “oinarrizko beharra” (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=oinarrizko" target="_blank" rel="noopener">oinarrizko</a>: «Besteren oinarri gertatzen dena», 如 «oinarrizko eskubideak»; <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=behar" target="_blank" rel="noopener">behar</a>, 名词义项1：需要，必要的东西); “多余的欲望” 是 “desio alferrikakoa” (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=alferrikako" target="_blank" rel="noopener">alferrikako</a>: «alferra, alferrekoa», 例句 «Liburuak ez du alferrikako orrialderik»; <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=desio" target="_blank" rel="noopener">desio</a> 是 «desira» 的南部形式，也是网站已经在使用的形式); “狄德罗效应” 是 “Diderot efektua” (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=efektu" target="_blank" rel="noopener">efektu</a>: 由原因产生的结果; 如同词典中的 «Doppler efektu» 或 «domino efektu»).</li>
+        <li>Euskera, 01-11-2026 (哲学 1.º, 哲学史, 4.º ESO 和知识前测问卷): “posverdad” 是 “egia-ostea”。<em>Euskaltzaindiaren Hiztegia</em> 既没有收录 “postegia” 也没有收录 “posegia” (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=postegia" target="_blank" rel="noopener">postegia</a> 和 <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=posegia" target="_blank" rel="noopener">posegia</a>：无结果)，网站曾同时使用；现采用巴斯克语学术文献中的形式：Agustín Arrieta, “<a href="https://www.ehu.eus/eu/web/campusa/-/la-posverdad-es-m%C3%A1s-peligrosa-que-la-mentira" target="_blank" rel="noopener">Egia-ostea gezurra baino arriskutsuagoa da</a>” (<em>Campusa</em>, EHU, 5-10-2020)。</li>
+        <li>Euskera, 02-11-2026 (所有网站): PAU 是 “Unibertsitatera Sartzeko Proba (USaP)”，而 “Lectura PAU” 是 “USaPeko irakurgaia”。<em>Euskaltzaindiaren Hiztegia</em> 不收录缩写 (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=USaP" target="_blank" rel="noopener">USaP</a>：无结果)；自 2025 年起以 EHU 的官方名称为准：“<a href="https://www.ehu.eus/eu/web/campusa/-/ehuk-zehaztu-du-usapen-antolaketa-ez-dagokiola-unibertsitateari-bakarrik-eta-gogorarazi-du-prozesu-osoa-eusko-jaurlaritzarekin-batera-garatzen-dela" target="_blank" rel="noopener">EHUk zehaztu du USaPen antolaketa ez dagokiola unibertsitateari bakarrik</a>” (<em>Campusa</em>, EHU, 16-06-2026) 和 “<a href="https://www.ehu.eus/eu/web/campusa/-/unibertsitatera-sartzeko-ebaluazioaren-ezohiko-proba-usap-egin-zutenen-71-4k-gainditu-du" target="_blank" rel="noopener">Unibertsitatera Sartzeko Ebaluazioaren ezohiko Proba (USaP) egin zutenen % 71,4k gainditu du</a>” (<em>Campusa</em>, EHU, 8-07-2026)。网站曾同时使用 “USE” (Unibertsitatera Sartzeko Ebaluazioa，2017-2024 年的名称，仅为那些年份的考试保留) 和 “PAU”。</li>
+      </ul>
+      <!-- NOTAS-ARETE-INICIO -->
+      <!-- NOTAS-ARETE-FIN -->
+      <h2>图片</h2>
+      <ul>
+        <li>来自维基共享资源以及各博物馆和图书馆（大都会艺术博物馆、荷兰国家博物馆、洛杉矶郡艺术博物馆、惠康收藏馆、纽约公共图书馆、美国国会图书馆、沃尔特斯艺术博物馆）的艺术作品和肖像，属于公有领域或采用 CC0、CC BY、CC BY-SA 许可。每张图片都注明了出处。</li>
+        <li>逻辑角：奥诺雷·杜米埃的石版画（也藏于美国国家美术馆），弗朗西斯科·戈雅的版画（普拉多博物馆），威廉·霍加斯（美国国家美术馆）和詹姆斯·吉尔雷（国会图书馆）的作品，约翰·詹姆斯·奥杜邦和约翰·杰拉德·库勒曼斯的鸟类图版，以及约翰·谢弗于1859年为阿图尔·叔本华拍摄的照片，均为公共领域，来自维基共享资源。</li>
+        <li>由人工智能生成的插图（谷歌的 Gemini 和 Nano Banana，以及 FLUX）。</li>
+        <li>信息图由本人制作，借助人工智能工具完成，并由教师审阅。</li>
+      </ul>
+      <h2>电影、剧集与视频</h2>
+      <ul>
+        <li>电影、剧集和艺术作品只列出标题、作者和年份。</li>
+        <li>YouTube 视频仅提供链接，不做复制。</li>
+      </ul>
+      <h2>软件与字体</h2>
+      <ul>
+        <li>Mermaid 和 Markmap（MIT 许可），用于图示和导图。</li>
+        <li>Spectral、IBM Plex 和 Fraunces 字体（SIL 开放字体许可）。</li>
+        <li>Fredoka 和 Nunito Sans 字体（SIL 开放字体许可）。</li>
+      </ul>
+      <h2>许可证</h2>
+      <ul>
+        <li>本网站自行制作的材料（文本、活动、测验、提纲和信息图）根据<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license">知识共享署名-非商业性使用-相同方式共享 4.0 国际许可证（CC BY-NC-SA 4.0）</a>发布：可以复制和改编，注明出处，不得用于商业目的，并以相同许可证共享。</li>
+        <li>大学入学考试文本、出版社发布的翻译以及第三方图像和文本不在此许可证范围内，它们保留各自的许可证，并在本页和每个署名中注明。</li>
+      </ul>
+    </article>
+  </section>
+</main>
+<footer class="wrap sitefoot"><a href="#mapa">网站地图</a> · <a href="#fuentes">资料来源与说明</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a><span class="sitefoot-ver" translate="否"></span></footer>
+<script>/* Versión publicada en el pie, leída de sw.js (VERSION), para no tener que cambiarla a mano (17-10-2026) */
+(function(){var s=document.querySelector(".sitefoot-ver");if(!s||!window.fetch)return;fetch("sw.js",{cache:"no-cache"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var m=/VERSION\s*=\s*"(v\d+)/.exec(t);if(m)s.textContent=" · "+m[1];}).catch(function(){});})();</script>
+
+<script defer src="js/carga_diferida.js"></script><!-- (02-11, P-040) textos largos bajo demanda en las webs del alumnado; en la maestra no hace nada -->
+<script defer src="js/store.js"></script>
+<script defer src="js/accesibilidad.js"></script><!-- DUA D1.2: panel «Aa» (P1, P2, P7) -->
+<script defer src="js/escuchar.js"></script><!-- DUA D1.1: «Escuchar esta página» -->
+<script defer src="js/lang_fragmentos.js"></script><!-- DUA D0.6: marca el griego con lang="grc" tras pintar la vista -->
+<script defer src="js/diccionario_enlinea.js"></script><!-- DUA D1.3: el Diccionario dentro del texto (P3) -->
+<script defer src="js/data.js"></script>
+<script defer src="js/tarjetas_img.js"></script>
+<script defer src="js/flashcards.js"></script>
+<script defer src="js/quiz.js"></script>
+<script defer src="js/retosview.js"></script>
+<script defer src="js/theory.js"></script>
+<script defer src="js/maqueta.js"></script>
+<script defer src="js/maquetaview.js"></script>   <!-- (25-10) maquetación de la teoría: antes de theoryview.js, que pinta el primer tema al cargar -->
+<script defer src="js/retratos_museo.js"></script>
+<script defer src="js/cine_arte.js"></script>
+<script defer src="js/cineview.js"></script>
+<script defer src="js/materials.js"></script>
+<script defer src="js/materialsview.js"></script>
+<script defer src="js/cuentosview.js"></script>
+<script defer src="js/curso.js"></script>
+<script defer src="js/clasesview.js"></script>
+<script defer src="js/lecturas.js"></script>
+<script defer src="js/lecturasview.js"></script>
+<script defer src="js/disertaciones.js"></script>
+<script defer src="js/disertacionesview.js"></script>
+<script defer src="js/prepara_PAU.js"></script>
+<script defer src="js/prepara_PAUview.js"></script>
+<script defer src="js/comentario.js"></script>
+<script defer src="js/comentarioview.js"></script>
+<script defer src="js/diapositivas.js"></script>
+<script defer src="js/media.js"></script>
+<script defer src="js/mediaview.js"></script>
 <script>window.markmap = { autoLoader: { manual: true } };</script>
 <!-- markmap-autoloader se carga bajo demanda al abrir Mapas (js/lazy_libs.js) -->
-<script src="js/maps.js"></script>
-<script src="js/mapsview.js"></script>
-<script src="js/infografias.js"></script>
-<script src="js/infografiasview.js"></script>
-<script src="js/glosario.js"></script>
-<script src="js/glosarioview.js"></script>
-<script src="js/parejasview.js"></script>
-<script src="js/dilemas.js"></script>
-<script src="js/dilemasview.js"></script>
-<script src="js/mundo.js"></script>
-<script src="js/mundoview.js"></script>
-<script src="js/camino.js"></script>
-<script src="js/caminoview.js"></script>
-<script src="js/pistas_uhs.js"></script>
-<script src="js/pistasview.js"></script>
+<script defer src="js/maps.js"></script>
+<script defer src="js/mapsview.js"></script><!-- DUA D3.2: «Mi mapa» -->
+<script defer src="js/infografias.js"></script>
+<script defer src="js/infografiasview.js"></script>
+<script defer src="js/diccionario.js"></script>
+<script defer src="js/diccionarioview.js"></script>
+<script defer src="js/parejasview.js"></script>
+<script defer src="js/dilemas.js"></script>
+<script defer src="js/dilemasview.js"></script>
+<script defer src="js/mundo.js"></script>
+<script defer src="js/mundoview.js"></script>
+<script defer src="js/camino.js"></script>
+<script defer src="js/caminoview.js"></script>
+<script defer src="js/pistas_uhs.js"></script>
+<script defer src="js/pistasview.js"></script>
+<script defer src="js/logica_pca.js"></script>
+<script defer src="js/logica_pcaview.js"></script>
+<script defer src="js/cruces_tesis.js"></script>
+<script defer src="js/duelo.js"></script>
+<script defer src="js/dueloview.js"></script>
 <!-- mermaid se carga bajo demanda al abrir Esquemas (js/lazy_libs.js) -->
-<script src="js/esquemas.js"></script>
-<script src="js/esquemasview.js"></script>
-<script src="js/sesiones.js"></script>
-<script src="js/sesionesview.js"></script>
-<script src="js/calendarioview.js"></script>
-<script src="js/galeria.js"></script>
-<script src="js/galeriaview.js"></script>
-<script src="js/galeria_extra.js"></script>
-<script src="js/mobile.js"></script>
-<script src="js/app.js"></script>
-<script src="js/navctx.js"></script>
-<script src="js/progreso.js"></script>
-<script src="js/search.js"></script>
-<script src="js/resume.js"></script>
-<script src="js/itinerario.js"></script>
-<script src="js/epocas.js"></script>
-<script src="js/compacto.js"></script>
-<script src="js/nav_toc.js"></script>
-<script src="js/lazy_libs.js"></script>
+<script defer src="js/esquemas.js"></script>
+<script defer src="js/esq_grid.js"></script>
+<script defer src="js/esquemasview.js"></script>
+<script defer src="js/sesiones.js"></script>
+<script defer src="js/sesionesview.js"></script>
+<script defer src="js/calendarioview.js"></script>
+<script defer src="js/galeria.js"></script>
+<script defer src="js/galeria_retratos_museo.js"></script>
+<script defer src="js/galeriaview.js"></script>
+<script defer src="js/galeria_extra.js"></script>
+<script defer src="js/mobile.js"></script>
+<script defer src="js/app.js"></script>
+<script defer src="js/navctx.js"></script>
+<script defer src="js/progreso.js"></script>
+<script defer src="js/search.js"></script>
+<script defer src="js/resume.js"></script>
+<script defer src="js/itinerario.js"></script>   <!-- (25-10) propuesta 4.º ESO, sin fusionar -->   <!-- (01-11, sesión 110) muestra de cuestionarios de conocimientos previos: solo web local -->   <!-- (01-11, s. 110) generado por tools/build_previos.js -->
+<script defer src="js/mapaview.js"></script>
+<script defer src="js/epocas.js"></script>
+<script defer src="js/compacto.js"></script>
+<script defer src="js/nav_toc.js"></script>
+<script defer src="js/lazy_libs.js"></script>
+<script defer src="js/uso.js"></script>
 <script>
   /* PWA: registra el service worker (offline + instalable). Falla en silencio
      en contextos sin SW (p. ej. la copia descargable de un solo archivo). */
@@ -382,7 +632,7 @@
     });
   }
 </script>
-<script src="js/tarjetas_rapidas.js"></script>
-<script src="js/idioma.js" data-lang="zh" data-other="index_es.html"></script>
+<script defer src="js/tarjetas_rapidas.js"></script>
+<script defer src="js/idioma.js" data-lang="zh" data-other="index_es.html"></script>
 </body>
 </html>

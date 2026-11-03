@@ -1,25 +1,31 @@
 "use strict";
-/* ===== Parejas ===== depende de: data glosario.js (GLOSARIO) =====
-   Juego de emparejar término ↔ definición: rondas de 6 parejas del glosario,
+/* ===== Parejas ===== depende de: data diccionario.js (DICCIONARIO) =====
+   Juego de emparejar término ↔ definición: rondas de 6 parejas del diccionario,
    por bloque, con puntos, racha, errores, tiempo y mejor marca (localStorage). */
 
 const PAR_N = 6;                 // parejas por ronda
 /* «Cómo se juega» (29-09): una línea al abrir el juego; cadena entera para que la traduzca ui/<lang>.json */
 const PAR_HOWTO = { como: "Cómo se juega:", txt: "Pulsa un término y luego su definición (o al revés). Seis parejas por ronda, contrarreloj: acierta seguido para sumar racha." };
-const PAR_BLOCK_NAME = { A: "Bloque A · Antigua-medieval", B: "Bloque B · Moderna", C: "Bloque C · Contemporánea" };
-/* Grupo de un término: el bloque (glosario de HF, A/B/C) o, si no lo tiene, el tema (glosario de
-   Filosofía 1.º: "Filosofía · Tema 1", "Taller de argumentación"…). Así el juego funciona en las
-   dos webs con el glosario de cada una. */
-function parGroupOf(g){ return g.bloque || g.tema || ""; }
-function parGroupName(b){ return PAR_BLOCK_NAME[b] || String(b).replace(/^Pensamiento crítico · /, ""); }
-function parGroupShort(b){ return PAR_BLOCK_NAME[b] ? PAR_BLOCK_NAME[b].split(" · ")[0] : String(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
+const PAR_EPOCAS = { ant: "Antigua", med: "Medieval", mod: "Moderna", ilu: "Ilustración", con: "Contemporánea" };
+/* (12-10) grupo de un término de HF = su época (vía gloTema, como el Diccionario); en 1.º/ESO, el tema. */
+function parEpocaOf(g){
+  if (g.subject !== "hf") return null;
+  if (window.Itinerario && window.Itinerario.gloTema && window.Epocas && window.Epocas.epocaDeTema){
+    var n = window.Itinerario.gloTema(g);
+    if (typeof n === "number") return window.Epocas.epocaDeTema(n);
+  }
+  return ({ A: "ant", B: "medmod", C: "con" })[g.bloque] || null;
+}
+function parGroupOf(g){ return (g.subject === "hf" ? parEpocaOf(g) : (g.tema || "")) || ""; }
+function parGroupName(b){ return PAR_EPOCAS[b] || String(b).replace(/^Pensamiento crítico · /, ""); }
+function parGroupShort(b){ return PAR_EPOCAS[b] || String(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
 
 const par = { block: null, pairs: [], sel: null, matched: null, errors: 0, score: 0, streak: 0, t0: 0, tick: null };
 
 function parBox(){ return document.getElementById("parbox"); }
 function parShuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function parBlocksPresent(){ return [...new Set(GLOSARIO.map(parGroupOf))].filter(b => b && parPoolOf(b).length >= PAR_N).sort(); }
-function parPoolOf(b){ return GLOSARIO.filter(g => parGroupOf(g) === b && g.t && g.def); }
+function parBlocksPresent(){ return [...new Set(DICCIONARIO.map(parGroupOf))].filter(b => b && parPoolOf(b).length >= PAR_N).sort(); }
+function parPoolOf(b){ return DICCIONARIO.filter(g => parGroupOf(g) === b && g.t && g.def); }
 function escPar(s){ return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
 /* ---------- historial de rondas (localStorage) ---------- */
@@ -98,7 +104,7 @@ function renderParStart(){
   const box = parBox(); if (!box) return;
   if (par.tick){ clearInterval(par.tick); par.tick = null; }
   const present = parBlocksPresent();
-  if (!present.length){ box.innerHTML = '<p class="lead">No hay glosario para jugar en esta web.</p>'; return; }
+  if (!present.length){ box.innerHTML = '<p class="lead">No hay diccionario para jugar en esta web.</p>'; return; }
   if (!present.includes(par.block)) par.block = present[0];
   const picks = present.map(b => '<button class="pbtn" data-pblock="' + b + '" aria-pressed="' + (b === par.block) + '">' + escPar(parGroupName(b)) + '</button>').join("");
   const best = parBestLoad(); const anyBest = present.some(b => best[b]);
@@ -126,7 +132,7 @@ function renderParStart(){
         '<input type="file" id="parHistFile" accept="application/json,.json" style="display:none"></div>' +
       '<div class="par-hist-list">' +
         hist.map(r => '<div class="par-hist-item"><span class="par-hist-badge">' + (r.emoji || "🧩") + '</span> ' +
-          '<b>' + escPar((r.blockName || "").split(" · ")[0] || "Bloque " + (r.block || "")) + '</b> · ' +
+          '<b>' + escPar((r.blockName || PAR_EPOCAS[r.block] || "Bloque " + (r.block || ""))) + '</b> · ' +
           '<span class="par-hist-score">' + (r.score || 0) + ' pts</span> · ' +
           (r.pairs || PAR_N) + ' parejas · ' + (r.errors || 0) + ((r.errors === 1) ? ' error' : ' errores') + ' · ' + (r.secs || 0) + ' s' +
           (r.record ? ' · 🎉 récord' : '') +
@@ -135,7 +141,7 @@ function renderParStart(){
   ) : '';
   box.innerHTML = '<div class="par-wrap">' +
     '<p class="howto"><span><b>' + PAR_HOWTO.como + '</b> ' + PAR_HOWTO.txt + '</span></p>' +
-    '<div class="par-pick"><span class="flabel">' + (present.some(b => PAR_BLOCK_NAME[b]) ? "Bloque" : "Tema") + '</span>' + picks + '</div>' +
+    '<div class="par-pick"><span class="flabel">' + (present.some(b => PAR_EPOCAS[b]) ? "Época" : "Tema") + '</span>' + picks + '</div>' +
     '<button class="par-play" id="parPlay"><span>🧩</span><span><b>Jugar</b> · empareja ' + PAR_N + ' términos con su definición</span></button>' +
     bestPanel + histPanel +
     '</div>';
@@ -175,7 +181,7 @@ function renderParRound(){
       '<span class="stat">Parejas <b id="parDone">0</b> / ' + par.pairs.length + '</span>' +
       '<span class="stat">Errores <b id="parErr">0</b></span>' +
       '<span class="stat">⏱ <b id="parTime">0 s</b></span>' +
-      '<span class="par-score" id="parScore">0 pts</span>' +
+      '<span class="par-score" id="parScore" role="status" aria-live="polite">0 pts</span>' +
     '</div>' +
     '<div class="par-board">' +
       '<div><div class="par-col-h">Término</div><div class="par-terms">' + terms + '</div></div>' +
@@ -216,7 +222,7 @@ function parRank(errors){
   if (errors === 0) return ["🏆", "¡Perfecto, sin fallos!"];
   if (errors <= 2)  return ["🎓", "Muy bien"];
   if (errors <= 5)  return ["🌱", "Bien, a seguir"];
-  return ["📚", "A repasar el glosario"];
+  return ["📚", "A repasar el diccionario"];
 }
 
 function renderParResult(){
@@ -243,7 +249,7 @@ function renderParResult(){
 }
 
 /* ---------- init ---------- */
-function initPar(){ if (typeof GLOSARIO === "undefined") return; renderParStart(); }
+function initPar(){ if (typeof DICCIONARIO === "undefined") return; renderParStart(); }
 document.addEventListener("DOMContentLoaded", initPar);
 (function(){ const nav = document.getElementById("tabs"); if (nav) nav.addEventListener("click", e => {
   const b = e.target.closest("button"); if (b && b.dataset.view === "parejas") renderParStart();

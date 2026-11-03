@@ -5,9 +5,9 @@
    standalone). Se re-dibuja al cambiar de tema claro/oscuro. */
 
 let esqKey = Object.keys(ESQUEMAS)[0];
-let esqBlock = ["A", "B", "C"].find(function (b){ return Object.keys(ESQUEMAS).some(function (k){ return ESQUEMAS[k].block === b; }); }) || "all";  /* bloque concreto por defecto, nunca «Todos» */
+let esqBlock = "all";  /* (12-10) época; abre con «Todos» (epocas.js carga después de esta vista) */
 let _mid = 0, _esqTheme = null;
-const ESQ_BLOCKS = { A: "古代", B: "中世纪与近代", C: "当代", F1: "高一哲学" };
+const ESQ_EPOCAS = { ant: "古代", med: "中世纪", mod: "近代", ilu: "启蒙运动", con: "当代" };
 /* Suma los esquemas de Filosofía 1.º (grupo «F1», datos en esquemas_fil.js) al objeto ESQUEMAS. */
 if (typeof ESQUEMAS !== "undefined" && typeof ESQUEMAS_FIL !== "undefined") Object.assign(ESQUEMAS, ESQUEMAS_FIL);
 
@@ -92,23 +92,29 @@ function esqInit(){
 function renderEsqFilter(){
   const box = document.getElementById("esqfilter");
   if (!box) return;
-  /* solo los bloques que tienen esquemas en esta web (en la de 1.º no salen Antigua/Moderna/…) */
-  const have = ["A", "B", "C", "F1"].filter(function (b){ return Object.keys(ESQUEMAS).some(function (k){ return ESQUEMAS[k].block === b; }); });
-  if (have.length < 2){ box.innerHTML = ""; esqBlock = "all"; return; }
-  if (esqBlock !== "all" && have.indexOf(esqBlock) < 0) esqBlock = have[0];
-  box.innerHTML = '<div class="fgroup"><span class="flabel">板块</span>' +
-    ["all"].concat(have).map(function (b){
-      return '<button class="fbtn" data-eb="' + b + '" aria-pressed="' + (b === esqBlock) + '">' +
-        (b === "all" ? "全部" : ESQ_BLOCKS[b]) + '</button>'; }).join("") + '</div>';
-  box.querySelectorAll("[data-eb]").forEach(function (b){ b.addEventListener("click", function (){
-    esqBlock = b.dataset.eb; renderEsqFilter(); renderEsqChips(); }); });
+  /* solo las épocas que tienen esquemas de HF en esta web (los de 1.º, bloque F1, salen con «Todos») */
+  const have = ["ant", "med", "mod", "ilu", "con"].filter(function (b){ return Object.keys(ESQUEMAS).some(function (k){ var e = ESQUEMAS[k]; return e.subject === "hf" && window.Epocas && window.Epocas.epocaDe("esquemas", k, e) === b; }); });
+  /* (12-10, rediseño Lote 3 · H5) «Esquema del tema» con cambio grafo ⇄ texto */
+  const toggle = '<button class="fbtn esq-toggle" type="button" title="' + '以文本形式查看（摘要）' + '">' + '以文本形式查看' + '</button>';
+  if (have.length < 2){ box.innerHTML = toggle; esqBlock = "all"; }
+  else {
+    if (esqBlock !== "all" && have.indexOf(esqBlock) < 0) esqBlock = have[0];
+    box.innerHTML = '<div class="fgroup"><span class="flabel">时代</span>' +
+      ["all"].concat(have).map(function (b){
+        return '<button class="fbtn" data-era="' + b + '" aria-pressed="' + (b === esqBlock) + '">' +
+          (b === "all" ? "全部" : ESQ_EPOCAS[b]) + '</button>'; }).join("") + '</div>' + toggle;
+  }
+  box.querySelectorAll("[data-era]").forEach(function (b){ b.addEventListener("click", function (){
+    esqBlock = b.dataset.era; renderEsqFilter(); renderEsqChips(); }); });
+  const tog = box.querySelector(".esq-toggle");
+  if (tog) tog.addEventListener("click", function (){ if (typeof window.show === "function") window.show("resumenes"); });
 }
 
 function renderEsqChips(){
   const box = document.getElementById("esqchips");
   if (!box) return;
-  /* (30-09) temas 1-2 de HF (introductorios): solo con «Todos» (epocas.js) */
-  const entries = Object.entries(ESQUEMAS).filter(function (e){ return esqBlock === "all" || (e[1].block === esqBlock && !(window.Epocas && window.Epocas.soloTodos("esquemas", e[0]))); });
+  /* (30-09) temas 1-2 de HF (introductorios) y los esquemas de 1.º (F1): solo con «Todos» (epocas.js) */
+  const entries = Object.entries(ESQUEMAS).filter(function (e){ return esqBlock === "all" || (window.Epocas && window.Epocas.epocaDe("esquemas", e[0], e[1]) === esqBlock); });
   box.innerHTML = entries.map(function (e){
     return '<button class="chip" data-eq="' + e[0] + '" aria-pressed="' + (e[0] === esqKey) + '">' + e[1].title + '</button>'; }).join("");
   box.querySelectorAll("[data-eq]").forEach(function (b){ b.addEventListener("click", function (){ loadEsq(b.dataset.eq); }); });
@@ -117,6 +123,10 @@ function renderEsqChips(){
 /* ---- Esquema v2: HTML propio a partir de e.v2 (ver el formato al final de esquemas.js).
    Se prefiere al mermaid cuando existe; el mermaid sigue disponible con «Ver el diagrama anterior». */
 let esqMode = "diag";   /* "diag" (diagrama del v2) · "fichas" · "orig" (mermaid original) */
+/* (02-11) si un esquema tiene v3 (versión nueva, mismo formato), se pinta ese; el v2 queda guardado en los datos.
+   Si tiene las dos, el selector «Versión completa / Versión breve» deja elegir (completa = v3, por defecto) y se recuerda. */
+let esqVer = (function (){ try { return localStorage.getItem("esqVersion") === "breve" ? "breve" : "completa"; } catch (e) { return "completa"; } })();
+function esqV(e){ return e.v3 && e.v2 && esqVer === "breve" ? e.v2 : (e.v3 || e.v2); }
 function esqEsc(s){ return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 function esqNodo(n, top){
   const hijos = Array.isArray(n.c) && n.c.length ? '<ul class="esq2-hijos">' + n.c.map(function (h){ return "<li>" + esqNodo(h, false) + "</li>"; }).join("") + "</ul>" : "";
@@ -127,7 +137,7 @@ function esqNodo(n, top){
   return top ? '<li class="esq2-rama' + (n.k ? " esq2-k" : "") + '">' + body + "</li>" : '<div class="' + (n.k ? "esq2-k" : "") + '">' + body + "</div>";
 }
 function esqV2Html(e){
-  const v = e.v2;
+  const v = esqV(e);
   return '<div class="esq2" data-s="' + esqEsc(e.subject) + '">' +
     (v.pregunta ? '<p class="esq2-q">' + esqEsc(v.pregunta) + "</p>" : "") +
     '<div class="esq2-root">' + esqEsc(v.raiz) + "</div>" +
@@ -150,7 +160,7 @@ function esqV2Html(e){
    que en euskera sale del v2 ya traducido. */
 function esqLbl(s){ return String(s == null ? "" : s).replace(/"/g, "#quot;").replace(/[<>]/g, ""); }
 function esqV2Mermaid(e){
-  const v = e.v2, lines = ["flowchart LR"], ids = {}, keys = [], hijos = {};
+  const v = esqV(e), lines = ["flowchart LR"], ids = {}, keys = [], hijos = {};
   let n = 0;
   function node(nd, parent){
     const id = "n" + (++n);
@@ -238,7 +248,7 @@ function esqCruces(sv, cruces){
     }
     const path = document.createElementNS(NS, "path");
     path.setAttribute("d", d); path.setAttribute("marker-end", "url(#esqx" + _mid + ")");
-    const t = document.createElementNS(NS, "text"); t.setAttribute("x", lx); t.setAttribute("y", ly); t.textContent = c.rel;
+    const t = document.createElementNS(NS, "text"); t.setAttribute("x", lx); t.setAttribute("和", ly); t.textContent = c.rel;
     layer.appendChild(path); layer.appendChild(t);
   });
   sv.appendChild(layer);
@@ -250,17 +260,17 @@ function esqCruces(sv, cruces){
   }).filter(function (b){ return b.x2 - b.x1 > 2; });
   function choca(b){ return ocupados.some(function (o){ return b.x < o.x2 && b.x + b.width > o.x1 && b.y < o.y2 && b.y + b.height > o.y1; }); }
   layer.querySelectorAll("text").forEach(function (t){
-    const y0 = +t.getAttribute("y"), pasos = [0, -22, 22, -44, 44, -66, 66];
+    const y0 = +t.getAttribute("和"), pasos = [0, -22, 22, -44, 44, -66, 66];
     for (let k = 0; k < pasos.length; k++){
-      t.setAttribute("y", y0 + pasos[k]);
+      t.setAttribute("和", y0 + pasos[k]);
       const b = t.getBBox(); if (!choca({ x: b.x - 4, y: b.y - 2, width: b.width + 8, height: b.height + 4 })) break;
-      if (k === pasos.length - 1) t.setAttribute("y", y0);
+      if (k === pasos.length - 1) t.setAttribute("和", y0);
     }
     const b = t.getBBox(); ocupados.push({ x1: b.x - 4, y1: b.y - 2, x2: b.x + b.width + 4, y2: b.y + b.height + 2 });
   });
   layer.querySelectorAll("text").forEach(function (t){         /* fondo de la etiqueta */
     const b = t.getBBox(), r = document.createElementNS(NS, "rect");
-    r.setAttribute("x", b.x - 4); r.setAttribute("y", b.y - 2); r.setAttribute("width", b.width + 8); r.setAttribute("height", b.height + 4); r.setAttribute("rx", 4);
+    r.setAttribute("x", b.x - 4); r.setAttribute("和", b.y - 2); r.setAttribute("width", b.width + 8); r.setAttribute("height", b.height + 4); r.setAttribute("rx", 4);
     layer.insertBefore(r, t); maxX = Math.max(maxX, b.x + b.width + 8);
   });
   if (maxX > vb.x + vb.width){ vb.width = maxX - vb.x; sv.setAttribute("width", vb.width); sv.style.maxWidth = "none"; }
@@ -269,8 +279,13 @@ function esqCruces(sv, cruces){
 function esqTabs(e){
   if (!e.v2) return "";
   const t = [["diag", "图示"], ["fichas", "概念卡"], ["orig", "原图"]];
+  /* (08-10) «Cuadrícula» (js/esq_grid.js): el v2 colocado en una cuadrícula compacta con vecindad 8 */
+  if (typeof EsqGrid !== "undefined") t.splice(1, 0, ["cuad", "网格"]);
   return '<div class="esq2-tabs" role="group" aria-label="图解视图">' + t.map(function (x){
-    return '<button class="fbtn" data-em="' + x[0] + '" aria-pressed="' + (esqMode === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>";
+    return '<button class="fbtn" data-em="' + x[0] + '" aria-pressed="' + (esqMode === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>" +
+    (e.v3 ? '<div class="esq2-tabs" role="group" aria-label="方案版本">' +
+      [["completa", "完整版本"], ["breve", "简短版本"]].map(function (x){
+        return '<button class="fbtn" data-ev="' + x[0] + '" aria-pressed="' + (esqVer === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>" : "");
 }
 
 function drawEsq(){
@@ -281,20 +296,27 @@ function drawEsq(){
   esqInjectCss();
   const col = e.subject === "fil" ? "var(--fil)" : e.subject === "ipc" ? "var(--ipc)" : "var(--hf)";
   if (head) head.innerHTML = '<span class="kick" style="color:' + col + '">' + e.tema + '</span><h2>' + e.title + '</h2>';
-  const mode = e.v2 ? esqMode : "orig";
+  let mode = e.v2 ? esqMode : "orig";
+  if (mode === "cuad" && typeof EsqGrid === "undefined") mode = "diag";
   st.style.setProperty("--c", col);   /* color de la materia para las curvas de las relaciones entre ramas */
   if (head){
     head.insertAdjacentHTML("beforeend", esqTabs(e));
     head.querySelectorAll("[data-em]").forEach(function (b){ b.addEventListener("click", function (){ esqMode = b.dataset.em; drawEsq(); }); });
+    head.querySelectorAll("[data-ev]").forEach(function (b){ b.addEventListener("click", function (){
+      esqVer = b.dataset.ev; try { localStorage.setItem("esqVersion", esqVer); } catch (e2) {} drawEsq(); }); });
   }
   st.classList.toggle("v2", mode === "fichas");
   if (st.parentNode) st.parentNode.classList.toggle("v2", !!e.v2);
   if (mode === "fichas"){ st.innerHTML = esqV2Html(e); return; }
+  if (mode === "cuad"){ EsqGrid.render(e, st); return; }
   if (typeof mermaid === "undefined"){ st.innerHTML = '<p class="esq-wait">正在加载图表引擎…</p>'; setTimeout(drawEsq, 350); return; }
   if (_esqTheme === null || _esqTheme !== esqThemeName()) esqInit();
   const src = mode === "diag" ? esqV2Mermaid(e) : e.mermaid;
+  const pedido = esqKey + "|" + mode + "|" + esqVer;   /* (08-10) mermaid es asíncrono: si mientras dibuja se cambia de esquema o de pestaña
+                                            (p. ej. a «Cuadrícula»), su resultado llegaría tarde y pisaría lo nuevo: se descarta */
   mermaid.render("esqm" + (++_mid), src).then(function (res){
-    st.innerHTML = (mode === "diag" && e.v2.pregunta ? '<p class="esq2-q esq2-q-diag">' + esqEsc(e.v2.pregunta) + "</p>" : "") + res.svg +
+    if (pedido !== esqKey + "|" + (e.v2 ? esqMode : "orig") + "|" + esqVer) return;
+    st.innerHTML = (mode === "diag" && esqV(e).pregunta ? '<p class="esq2-q esq2-q-diag">' + esqEsc(esqV(e).pregunta) + "</p>" : "") + res.svg +
       '<p class="esq2-hint">滑动可以浏览；用 − / + 缩小或放大。在“概念卡”里，每个概念都有它的解释。</p>';
     if (mode === "diag") esqCruces(st.querySelector("svg"), esqV2Mermaid.cruces);
     esqZoomSetup(st);
@@ -306,15 +328,16 @@ function drawEsq(){
 function loadEsq(k){
   if (!(k in ESQUEMAS)) return;
   esqKey = k;
-  /* el filtro de bloque sigue al esquema abierto (enlace profundo, buscador…) */
-  if (esqBlock !== "all" && ESQUEMAS[k].block && ESQUEMAS[k].block !== esqBlock){ esqBlock = ESQUEMAS[k].block; renderEsqFilter(); }
-  if (esqBlock !== "all" && window.Epocas && window.Epocas.soloTodos("esquemas", k)){ esqBlock = "all"; renderEsqFilter(); }
+  /* el filtro de época sigue al esquema abierto (enlace profundo, buscador…) */
+  if (esqBlock !== "all" && window.Epocas){ const bk = window.Epocas.epocaDe("esquemas", k, ESQUEMAS[k]); if (ESQ_EPOCAS[bk]){ if (bk !== esqBlock){ esqBlock = bk; renderEsqFilter(); } } else { esqBlock = "all"; renderEsqFilter(); } }
   renderEsqChips();
   drawEsq();
 }
 
 renderEsqFilter();
 renderEsqChips();
+/* (12-10) epocas.js carga DESPUÉS de esta vista: re-renderizar el filtro para que salgan las épocas presentes */
+document.addEventListener("DOMContentLoaded", function(){ renderEsqFilter(); });
 /* El dibujo inicial se dispara al abrir la vista Esquemas (js/lazy_libs.js inyecta
    mermaid entonces). Aquí solo se dibuja ya si mermaid estuviera presente, para no
    arrancar el bucle de reintento cuando la carga es perezosa. */

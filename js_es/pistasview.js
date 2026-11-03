@@ -19,13 +19,21 @@ const PIS_TXT = {
   pistaDe: "Pista {n} de {t}", quedaUna: "Queda 1 pista.", quedan: "Quedan {n} pistas.", ninguna: "No quedan más pistas.",
   comprobacion: "Comprobación", pregunta: "Pregunta", logrado: "Comprensión alcanzada", completado: "Itinerario completado",
   sinAyuda: "Lo has resuelto sin pistas.", usaste: "Pistas usadas: {n}.", repetir: "Recorrerlo de nuevo", siguiente: "Siguiente pregunta:",
-  pisN: "Pista {n}", revelar: "Pulsa para revelar", preguntas: "Preguntas"
+  pisN: "Pista {n}", revelar: "Pulsa para revelar", preguntas: "Preguntas",
+  enDiccionario: "En el diccionario", abrirGlo: "Abrir en el diccionario ›",
+  seguir: "Volver a intentarlo",
+  intentoLb: "Antes de ver la explicación", intentoTxt: "Escribe tu respuesta con tus palabras, aunque no estés seguro. Después la compararás con la explicación.",
+  intentoGuarda: "Lo que escribas se guarda solo en este navegador.", intentoPal: "{n} palabras (mínimo {m})", intentoVer: "Ver la explicación y comparar",
+  tuIntento: "Tu intento", compara: "Compara: ¿lo has dicho?",
+  mapa: "Este autor en el mapa de ideas"
 };
+const PIS_MIN = 8;   // (20-10) palabras mínimas del intento escrito antes de ver la explicación
 
 const PIS = { it: null, st: null };
 const pisBox = () => document.getElementById("pistasbox");
 const pisKey = id => "aula-pistas-" + id;
-const pisNuevo = () => ({ c: 0, vista: "inicio", rev: {}, r: 0, intentos: 0, usadas: 0, done: {} });
+/* (20-10) esc: intento escrito por pregunta; rep: casillas marcadas de «Compara» por pregunta */
+const pisNuevo = () => ({ c: 0, vista: "inicio", rev: {}, r: 0, intentos: 0, usadas: 0, done: {}, esc: {}, rep: {} });
 /* índices de pistas reveladas del ciclo actual (persisten por ciclo al saltar de página) */
 const pisRev = () => (PIS.st.rev[PIS.st.c] || (PIS.st.rev[PIS.st.c] = []));
 
@@ -34,6 +42,8 @@ function pisLoad(id){
     const st = Object.assign(pisNuevo(), s);
     if (!st.rev || typeof st.rev !== "object") st.rev = {};
     if (!st.done || typeof st.done !== "object") st.done = {};
+    if (!st.esc || typeof st.esc !== "object") st.esc = {};
+    if (!st.rep || typeof st.rep !== "object") st.rep = {};
     return st;
   } } catch (e){}
   return null;
@@ -41,6 +51,26 @@ function pisLoad(id){
 function pisSave(){ try { localStorage.setItem(pisKey(PIS.it.id), JSON.stringify(PIS.st)); } catch (e){} }
 
 function pisBarajar(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+/* (20-10) Puente con el diccionario: los paneles llevan «diccionario: [ids]» (ids neutros de tools/diccionario_ids.js). El término y su
+   definición salen de DICCIONARIO, que cada web trae ya traducido, así que la tarjeta no repite definiciones. Plegados en
+   <details> (no desplazan nada hasta que se abren) y con enlace profundo #diccionario/<id>. */
+function pisGloFmt(s){ return String(s || "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, "<i>$1</i>"); }
+function pisGloTerminos(ids){ return typeof DICCIONARIO === "undefined" ? [] : (ids || []).map(id => DICCIONARIO.find(g => g.id === id)).filter(Boolean); }
+function pisGlo(ids, abierto){
+  const gs = pisGloTerminos(ids); if (!gs.length) return "";
+  const enlace = !!document.getElementById("diccionario");
+  return '<div class="pis-glo"><div class="pis-dic-lb">' + PIS_TXT.enDiccionario + '</div>' + gs.map(g =>
+    '<details class="pis-dic-it"' + (abierto ? " open" : "") + '><summary>' + pisGloFmt(g.t) + '</summary><p>' + pisGloFmt(g.def) + '</p>' +
+    (enlace ? '<a class="pis-dic-a" href="#diccionario/' + g.id + '">' + PIS_TXT.abrirGlo + '</a>' : '') + '</details>').join("") + '</div>';
+}
+/* todos los términos del itinerario (para el cierre), sin repetir y en orden de aparición */
+function pisGloTodos(it){
+  const ids = [];
+  (it.ciclos || []).forEach(k => (k.rescate || []).forEach(p => (p.diccionario || []).forEach(id => { if (ids.indexOf(id) < 0) ids.push(id); })));
+  ((it.cierre && it.cierre.diccionario) || []).forEach(id => { if (ids.indexOf(id) < 0) ids.push(id); });
+  return ids;
+}
 
 /* ---------- catálogo ---------- */
 function renderPisCatalogo(){
@@ -132,19 +162,50 @@ function pisPista(){
   }));
   const resc = k.rescate && k.rescate.length;
   pisBotones([PIS_TXT.yaPuedo, true, () => pisIr("comprobacion")],
-    (resc && rev.length >= n) ? [k.rescate[0].boton || PIS_TXT.leer, false, () => { st.r = 0; st.intentos = 0; pisIr("rescate"); }] : null);
+    (resc && rev.length >= n) ? [k.rescate[0].boton || PIS_TXT.leer, false, () => { st.r = 0; st.intentos = 0; pisIr(pisPalabras(st.esc[st.c]) >= PIS_MIN ? "rescate" : "intento"); }] : null);
 }
 
+/* (20-10) «Escribe antes de ver»: antes de la explicación (el rescate), el alumno escribe su intento; se guarda solo en este
+   navegador (pisSave, con try/catch) y reaparece en el rescate junto a la lista «Compara» del ciclo (campo «repaso»). */
+const pisPalabras = s => (String(s || "").trim().match(/\S+/g) || []).length;
+const pisEsc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function pisIntento(){
+  const k = pisCiclo(), st = PIS.st;
+  pisMarco(0.6, '<div class="pis-label">' + PIS_TXT.intentoLb + '</div><h3>' + k.pregunta + '</h3>' +
+    '<p>' + PIS_TXT.intentoTxt + '</p>' +
+    '<textarea class="pis-ta" id="pis-ta" rows="5" aria-label="' + PIS_TXT.tuIntento + '">' + pisEsc(st.esc[st.c]) + '</textarea>' +
+    '<div class="pis-small pis-cnt" id="pis-cnt"></div><p class="pis-small">' + PIS_TXT.intentoGuarda + '</p>');
+  pisBotones([PIS_TXT.intentoVer, true, () => { st.r = 0; st.intentos = 0; pisIr("rescate"); }]);
+  const ta = pisBox().querySelector("#pis-ta"), cnt = pisBox().querySelector("#pis-cnt"), ver = pisBox().querySelector(".pis-actions button");
+  const upd = () => { const n = pisPalabras(ta.value); cnt.textContent = PIS_TXT.intentoPal.replace("{n}", n).replace("{m}", PIS_MIN); ver.disabled = n < PIS_MIN; };
+  ta.addEventListener("input", () => { st.esc[st.c] = ta.value; pisSave(); upd(); });
+  upd();
+}
+/* el intento escrito y la lista «Compara» del ciclo, al pie de cada panel de rescate */
+function pisCompara(){
+  const k = pisCiclo(), st = PIS.st, tx = st.esc[st.c], rep = k.repaso || [], hechas = st.rep[st.c] || [];
+  if (!pisPalabras(tx) && !rep.length) return "";
+  return '<div class="pis-comp">' +
+    (pisPalabras(tx) ? '<div class="pis-dic-lb">' + PIS_TXT.tuIntento + '</div><p class="pis-tuyo">' + pisEsc(tx).replace(/\n/g, "<br>") + '</p>' : '') +
+    (rep.length ? '<div class="pis-dic-lb">' + PIS_TXT.compara + '</div><div class="pis-rep">' + rep.map((x, i) =>
+      '<label><input type="checkbox" data-rep="' + i + '"' + (hechas.indexOf(i) >= 0 ? " checked" : "") + '> <span>' + x + '</span></label>').join("") + '</div>' : '') +
+    '</div>';
+}
+
+/* (20-10) una opción errónea puede llevar como 4.º elemento el id de un término del diccionario: al fallarla se abre esa
+   píldora (término y definición) y el alumno sigue cuando la ha leído, en vez de volver solo a los 2 s */
 function pisTest(test, dentro, alAcertar, alFallar){
   pisMarco(dentro, '<div class="pis-label">' + (test.etiqueta || PIS_TXT.comprobacion) + '</div><h3>' + test.pregunta + '</h3>' +
-    '<div class="pis-choices"></div><div class="pis-fb" role="status"></div>');
-  const lista = pisBox().querySelector(".pis-choices"), fb = pisBox().querySelector(".pis-fb");
-  pisBarajar(test.opciones).forEach(([txt, ok, porQue]) => {
+    '<div class="pis-choices"></div><div class="pis-fb" role="status"></div><div class="pis-fb-glo"></div>');
+  const lista = pisBox().querySelector(".pis-choices"), fb = pisBox().querySelector(".pis-fb"), fbg = pisBox().querySelector(".pis-fb-glo");
+  pisBarajar(test.opciones).forEach(([txt, ok, porQue, glo]) => {
     const b = document.createElement("button"); b.type = "button"; b.className = "pis-choice"; b.innerHTML = txt;
     b.addEventListener("click", () => {
       lista.querySelectorAll("button").forEach(x => (x.disabled = true));
       b.classList.add(ok ? "ok" : "bad");
       fb.className = "pis-fb " + (ok ? "ok" : "bad"); fb.innerHTML = ok ? test.ok : (porQue || test.mal);
+      const pildora = !ok && glo ? pisGlo([glo], true) : "";
+      if (pildora){ fbg.innerHTML = pildora; pisBotones([PIS_TXT.seguir, true, alFallar]); return; }
       setTimeout(ok ? alAcertar : alFallar, ok ? 1200 : 2200);
     });
     lista.appendChild(b);
@@ -156,8 +217,13 @@ function pisRescate(){
   pisMarco(0.65 + 0.1 * PIS.st.r, '<div class="pis-label">' + p.etiqueta + '</div><h3>' + p.titulo + '</h3>' +
     (p.cita ? '<blockquote class="pis-cita">' + p.cita.texto + (p.cita.fuente ? '<cite>' + p.cita.fuente + '</cite>' : '') + '</blockquote>' : '') +
     (p.definicion ? '<div class="pis-def">' + p.definicion.map(x => '<p>' + x + '</p>').join("") + '</div>' : '') +
-    (p.parrafos || []).map(x => '<p>' + x + '</p>').join(""));
+    (p.parrafos || []).map(x => '<p>' + x + '</p>').join("") + pisCompara() + pisGlo(p.diccionario));
   pisBotones([p.comprobacion.boton || PIS_TXT.comprobar, true, () => pisIr("rescateTest")]);
+  pisBox().querySelectorAll("[data-rep]").forEach(c => c.addEventListener("change", () => {
+    const st = PIS.st, a = st.rep[st.c] || (st.rep[st.c] = []), i = +c.dataset.rep, j = a.indexOf(i);
+    if (c.checked && j < 0) a.push(i); else if (!c.checked && j >= 0) a.splice(j, 1);
+    pisSave();
+  }));
 }
 
 function pisRescateTest(){
@@ -169,9 +235,20 @@ function pisRescateTest(){
   });
 }
 
+/* (21-10) Puente con Genealogías: la tarjeta declara su autor («biografia», id de Biografías) y al cierre salen las líneas del
+   mapa de ideas en que aparece, con enlace profundo #genealogias/<línea>. El nombre de la línea sale de GENEALOGIAS, ya traducido.
+   Solo si la web tiene la vista de Genealogías (HF). */
+function pisMapa(it){
+  if (!it.biografia || typeof GENEALOGIAS === "undefined" || !document.getElementById("genealogias")) return "";
+  const ls = (GENEALOGIAS.lineas || []).filter(l => (l.biografia || []).indexOf(it.biografia) >= 0);
+  if (!ls.length) return "";
+  return '<div class="pis-mapa"><div class="pis-dic-lb">' + PIS_TXT.mapa + '</div><div class="pis-mapa-ls">' +
+    ls.map(l => '<a class="pis-mapa-a" href="#genealogias/' + l.id + '" style="--lc:' + l.color + '">' + pisGloFmt(l.name) + ' ›</a>').join("") + '</div></div>';
+}
+
 function pisFin(){
   const f = PIS.it.cierre, u = PIS.st.usadas;
-  pisMarco(1, '<div class="pis-label">' + PIS_TXT.logrado + '</div><h3>' + f.titulo + '</h3>' + f.parrafos.map(x => '<p>' + x + '</p>').join("") +
+  pisMarco(1, '<div class="pis-label">' + PIS_TXT.logrado + '</div><h3>' + f.titulo + '</h3>' + f.parrafos.map(x => '<p>' + x + '</p>').join("") + pisGlo(pisGloTodos(PIS.it)) + pisMapa(PIS.it) +
     '<p class="pis-small">' + (u === 0 ? PIS_TXT.sinAyuda : PIS_TXT.usaste.replace("{n}", u)) + '</p>');
   const sig = f.siguiente && PISTAS.find(x => x.id === f.siguiente);
   pisBotones(sig ? [PIS_TXT.siguiente + ' ' + sig.titulo, true, () => loadPista(sig.id)] : null,
@@ -179,7 +256,7 @@ function pisFin(){
 }
 
 const PIS_VISTAS = { inicio: pisInicio, pista: pisPista, comprobacion: () => pisTest(pisCiclo().comprobacion, 0.6, pisSiguienteCiclo, () => pisIr("pista")),
-  rescate: pisRescate, rescateTest: pisRescateTest, fin: pisFin };
+  intento: pisIntento, rescate: pisRescate, rescateTest: pisRescateTest, fin: pisFin };
 function pisPintar(){ (PIS_VISTAS[PIS.st.vista] || pisInicio)(); }
 
 if (pisBox() && typeof PISTAS !== "undefined") renderPisCatalogo();

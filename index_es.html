@@ -17,22 +17,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&display=swap">
-<link rel="stylesheet" href="css_es/styles.css">
-<link rel="stylesheet" href="css_es/mobile.css">
-<link rel="stylesheet" href="css_es/reto.css">
-<link rel="stylesheet" href="css_es/parejas.css">
-<link rel="stylesheet" href="css_es/dilemas.css">
-<link rel="stylesheet" href="css_es/mundo.css">
-<link rel="stylesheet" href="css_es/camino.css">
-<link rel="stylesheet" href="css_es/pistas.css">
-<link rel="stylesheet" href="css_es/retratos.css">
-<link rel="stylesheet" href="css_es/clases.css">
+<link rel="stylesheet" href="css_es/bundle.css">
+   <!-- (25-10) maquetación de la teoría, piloto (js/maqueta.js) -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pensamiento crítico · 2.º ESO">
 <meta property="og:description" content="Iniciación al pensamiento crítico (2.º de ESO): teoría, fichas, tarjetas y herramientas para pensar mejor: preguntar, argumentar, dialogar y detectar falacias y sesgos.">
-<meta property="og:image" content="media/icons/icon-512.png">
+<meta property="og:image" content="https://mikagiuri.github.io/pensamiento-critico-web/media/icons/icon-512.png">
+<!-- (07-10) og:url, canonical, og:image y twitter:* absolutos: el build (tools/seo_lib.js) los reescribe con la URL de cada web publicada -->
+<meta property="og:url" content="https://mikagiuri.github.io/pensamiento-critico-web/">
+<meta property="og:site_name" content="Pensamiento crítico · 2.º ESO">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pensamiento crítico · 2.º ESO">
+<meta name="twitter:description" content="Iniciación al pensamiento crítico (2.º de ESO): teoría, fichas, tarjetas y herramientas para pensar mejor: preguntar, argumentar, dialogar y detectar falacias y sesgos.">
+<meta name="twitter:image" content="https://mikagiuri.github.io/pensamiento-critico-web/media/icons/icon-512.png">
+<link rel="canonical" href="https://mikagiuri.github.io/pensamiento-critico-web/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..500&family=Nunito+Sans:ital,wght@0,400..800;1,400..600&display=swap">
-<link rel="stylesheet" href="css_es/eso_ironia.css">
   <link rel="stylesheet" href="css_es/tarjetas_rapidas.css">
 </head>
 <body>
@@ -50,17 +50,19 @@
           <button data-view="clases">Clases</button>
           <button data-view="cuentos">Cuentos</button>
           <button data-view="tarjetas">Tarjetas</button>
-          <button data-view="glosario">Glosario</button>
+          <button data-view="retos">Retos</button>
+          <button data-view="parejas">Parejas</button>
+          <button data-view="diccionario">Diccionario</button>
         </div>
       </div>
+      
       <div class="navsec">
         <span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Juegos</span>
         <div class="navmenu">
-          <button data-view="reto">Reto</button>
-          <a class="gamelink" href="media/juego_duelo_de_razones.html#eso" target="_blank" rel="noopener">Duelo de razones ↗</a>
-          <button data-view="parejas">Parejas</button>
+          <button data-view="duelo">Duelo de razones</button>
           <button data-view="mundo">Si la clase fuera el mundo</button>
           <button data-view="camino">Elige tu camino</button>
+          <button data-view="dilemas">Dilemas éticos</button>
         </div>
       </div>
       <div class="navsec">
@@ -72,18 +74,76 @@
         </div>
       </div>
       <div class="navsec">
-        <span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Ejercicios</span>
+        <span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Practicar</span>
         <div class="navmenu">
-          <button data-view="dilemas">Dilemas éticos</button>
           <button data-view="pistas">Pistas</button>
           <button data-view="cuestionarios">Cuestionarios</button>
+          <button data-view="logica_pca">Rincón de lógica</button>
         </div>
       </div>
+      
+      
     </nav>
     <button class="navtoggle" id="navtoggle" aria-label="Abrir menú de secciones" aria-expanded="false">☰</button>
+    <details class="langmenu" id="langmenu"><summary class="theme langbtn" title="Idioma" aria-label="Idioma">🌐</summary><div class="langlist"><a href="https://mikagiuri.github.io/pensamiento-critico-web/" hreflang="es" lang="es" aria-current="true" onclick="this.href=this.href.split('#')[0]+location.hash">Castellano</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-eu/" hreflang="eu" lang="eu" onclick="this.href=this.href.split('#')[0]+location.hash">Euskara</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-fr/" hreflang="fr" lang="fr" onclick="this.href=this.href.split('#')[0]+location.hash">Français</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-en/" hreflang="en" lang="en" onclick="this.href=this.href.split('#')[0]+location.hash">English</a><a href="https://mikagiuri.github.io/pensamiento-critico-web-zh/" hreflang="zh" lang="zh" onclick="this.href=this.href.split('#')[0]+location.hash">中文</a></div></details>
     <button class="theme" id="theme" title="Cambiar tema" aria-label="Cambiar tema">◐</button>
+    <button class="theme" id="a11ybtn" title="Lectura: escuchar, letra y espaciado" aria-label="Lectura: escuchar, letra y espaciado" aria-expanded="false" aria-controls="a11ypanel">Aa</button>
   </div>
 </header>
+<!-- DUA (P1, P2 y P7, 24-10): panel «Aa» (js/accesibilidad.js, js/escuchar.js, css/accesibilidad.css). Flota: no desplaza nada. -->
+<div class="a11y-panel" id="a11ypanel" role="dialog" aria-labelledby="a11ytit" hidden>
+  <p class="a11y-tit" id="a11ytit">Ajustes de lectura</p>
+  <button type="button" class="a11y-escuchar" id="a11yescuchar">▶ Escuchar esta página</button>
+  <p class="a11y-aviso" id="a11yaviso" role="status" hidden></p>
+  <fieldset>
+    <legend>Tamaño de letra</legend>
+    <div class="a11y-seg" data-a11y="tam">
+      <button type="button" data-v="90" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-v="100" aria-label="Letra normal">A</button>
+      <button type="button" data-v="125" aria-label="Letra más grande">A+</button>
+      <button type="button" data-v="150" aria-label="Letra mucho más grande">A++</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Interlineado</legend>
+    <div class="a11y-seg" data-a11y="lh">
+      <button type="button" data-v="normal">Normal</button>
+      <button type="button" data-v="amplio">Amplio</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Espacio entre letras y palabras</legend>
+    <div class="a11y-seg" data-a11y="esp">
+      <button type="button" data-v="normal">Normal</button>
+      <button type="button" data-v="amplio">Amplio</button>
+    </div>
+  </fieldset>
+  <label class="a11y-fila"><span>Tipo de letra</span>
+    <select id="a11yfuente">
+      <option value="web">La de la web</option>
+      <option value="atkinson">Atkinson Hyperlegible</option>
+      <option value="sistema">La del sistema</option>
+      <option value="opendyslexic">OpenDyslexic (preferencia personal)</option>
+    </select>
+  </label>
+  <p class="a11y-nota" id="a11ynotaod" hidden>A algunas personas OpenDyslexic les resulta más cómoda, pero no hay pruebas de que ayude a leer mejor.</p>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="izq"> <span>Alinear el texto a la izquierda</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="contraste"> <span>Más contraste</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="mov"> <span>Reducir el movimiento</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="dicc"> <span>Definiciones del Diccionario en el texto</span></label>
+  <button type="button" class="a11y-reset" id="a11yreset">Restablecer</button>
+  <p class="a11y-pie">Los ajustes se guardan solo en este dispositivo.</p>
+</div>
+<div class="a11y-bar" id="a11ybar" role="region" aria-label="Lectura en voz alta" hidden>
+  <button type="button" id="a11ypausa" aria-label="Pausar">⏸</button>
+  <button type="button" id="a11ysig" aria-label="Párrafo siguiente">⏭</button>
+  <select id="a11yvel" aria-label="Velocidad">
+    <option value="0.8">0,8×</option>
+    <option value="1" selected>1×</option>
+    <option value="1.25">1,25×</option>
+  </select>
+  <button type="button" id="a11yparar" aria-label="Parar">■</button>
+</div>
 
 <main class="wrap" id="contenido">
 
@@ -92,13 +152,16 @@
 
   <!-- MATERIAS (se rellenan desde js/app.js) -->
   
-  
   <section class="view" id="ipc"></section>
 
   <!-- SESIONES -->
   
 
   <!-- CALENDARIO -->
+  
+
+  
+
   
 
   
@@ -126,7 +189,7 @@
     <!-- CLASES:INICIO (tools/build_ipc_curso.py) -->
     <p class="eyebrow">Pensamiento crítico · 2.º ESO</p>
     <h1 class="title">Clases</h1>
-    <p class="lead">Las 89 sesiones del curso, unidad a unidad. Abre una sesión para repasar lo que se ha visto en clase: el arranque, las ideas y los casos, el resumen en tres líneas y las preguntas de la hoja del día. Cada sesión tiene sus fotocopias en PDF (y cada unidad, todas juntas).</p>
+    <p class="lead">Las 92 sesiones del curso, unidad a unidad. Abre una sesión para repasar lo que se ha visto en clase: el arranque, las ideas y los casos, el resumen en tres líneas y las preguntas de la hoja del día. Cada sesión tiene sus fotocopias en PDF (y cada unidad, todas juntas).</p>
     <div id="clases-root"></div>
     <!-- CLASES:FIN -->
   </section>
@@ -165,6 +228,24 @@
   <!-- RÚBRICAS -->
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
   <!-- MAPAS -->
   <section class="view" id="mapas">
     <p class="eyebrow">Herramienta</p>
@@ -178,7 +259,13 @@
     </div>
   </section>
 
+  <!-- MI MAPA (DUA D3.2, decisión del profesor P5, 24-10): esquema propio con Markmap; solo FIL y HF (build_eso lo quita); se guarda en el dispositivo; js/mimapa.js -->
+  
+
   <!-- ESQUEMAS -->
+  
+
+  <!-- RESÚMENES (antes «Esquemas de autor») -->
   
 
   <!-- GALERÍA -->
@@ -191,20 +278,42 @@
     <div class="galgrid" id="galgrid"></div>
   </section>
 
-  <!-- GLOSARIO -->
-  <section class="view" id="glosario">
+  <!-- DICCIONARIO -->
+  <section class="view" id="diccionario">
     <p class="eyebrow">Referencia</p>
-    <h1 class="title">Glosario</h1>
-    <p class="lead">Diccionario de la asignatura: <strong>301 términos</strong> de Historia de la Filosofía con su definición, extraídos del libro del departamento. Busca por palabra o filtra por <strong>bloque</strong> y <strong>área</strong>.</p>
-    <div class="filterbar" id="glofilter" role="group" aria-label="Filtrar glosario"></div>
-    <div class="glocount" id="glocount"></div>
-    <div class="glolist" id="glolist"></div>
+    <h1 class="title">Diccionario</h1>
+    <p class="lead">Diccionario de la asignatura: <strong>los términos</strong> de Pensamiento crítico con su definición, tomados de las clases del curso. Busca por palabra o filtra por <strong>área</strong>.</p>
+    <div class="filterbar" id="dicfilter" role="group" aria-label="Filtrar diccionario"></div>
+    <div class="diccount" id="diccount"></div>
+    <div class="diclist" id="diclist"></div>
   </section>
 
-  <!-- ILUSTRES -->
+  <!-- ÉTIMOS -->
+  
+
+  <!-- BIOGRAFIAS -->
   
 
   <!-- CITAS -->
+  <!-- (12-10) las Frases viven dentro de Adagios, con un interruptor «Adagios | Frases» -->
+
+  <section class="view" id="duelo">
+    <!-- (11-10) Duelo de razones: antes juego aparte (media/juego_duelo_de_razones*.html, cinco copias); ahora sección (duelo.js + dueloview.js).
+         En todas las webs: cada una muestra los debates de su nivel (eso | fil | hf). -->
+    <p class="eyebrow">Juegos</p>
+    <h1 class="title">Duelo de razones</h1>
+    <div class="due-top"><button type="button" class="due-proybtn" id="dueproy">Modo proyector</button></div>
+    <div id="duelobox"></div>
+  </section>
+
+  
+
+  
+
+  
+
+  
+
   
 
   <!-- TARJETAS -->
@@ -252,11 +361,11 @@
     <div id="itin-quiz"></div>
   </section>
 
-  <section class="view" id="reto">
+  <section class="view" id="retos">
     <p class="eyebrow">Herramienta</p>
-    <h1 class="title">Juego · Reto</h1>
+    <h1 class="title">Retos</h1>
     <p class="lead">Repasa jugando: contrarreloj, con puntos por velocidad y racha. Tu mejor marca se guarda en este navegador.</p>
-    <div id="retobox"></div>
+    <div id="retosbox"></div>
   </section>
 
   
@@ -266,7 +375,7 @@
   <section class="view" id="parejas">
     <p class="eyebrow">Herramienta</p>
     <h1 class="title">Parejas</h1>
-    <p class="lead">Empareja cada término del glosario con su definición, contrarreloj. Suma puntos y racha; se guarda tu mejor marca en este navegador.</p>
+    <p class="lead">Empareja cada término del diccionario con su definición, contrarreloj. Suma puntos y racha; se guarda tu mejor marca en este navegador.</p>
     <div id="parbox"></div>
   </section>
 
@@ -302,77 +411,218 @@
     <div id="pistasbox"></div>
   </section>
 
+  <section class="view" id="logica_pca">
+    <!-- (08-10) Rincón de lógica de 2.º ESO: el juego sucio de Schopenhauer (logica_pca.js + logica_pcaview.js). En la web de ESO
+         el botón se llama «Rincón de lógica» (build_eso.js); las webs de Bachillerato no la llevan (build_subject.js). -->
+    <p class="eyebrow">Ejercicio</p>
+    <h1 class="title">Rincón de lógica: el juego sucio</h1>
+    <p class="lead">Los trucos para ganar una discusión sin tener razón, con caricaturas y cuadros de museo. Aprende a reconocerlos para que no te los hagan.</p>
+    <div id="logica_pcabox"></div>
+  </section>
+
   
 
   
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <!-- FUENTES Y AVISO (07-10): en todas las webs, enlazada desde el pie. data-web = webs publicadas que
+       llevan esa fuente (student_lib.filterFuentes quita las demás); la web maestra las muestra todas. -->
+  <!-- (11-10) MAPA DE LA WEB: se rellena desde js/mapaview.js con el menú de cada build -->
+  <section class="view" id="mapa">
+    <p class="eyebrow">Orientación</p>
+    <h1 class="title">Mapa de la web</h1>
+    <p class="lead">Todo lo que hay en esta web, en el mismo orden que el menú, y los temas de cada materia. Pulsa cualquier nombre para ir allí.</p>
+    <div id="mapabox"></div>
+  </section>
+
+  <!-- (18-10) P-058: dirección que no lleva a ninguna sección (#loquesea). La muestra routeUnknown() de app.js sin cambiar la dirección. -->
+  <section class="view" id="noencontrada">
+    <p class="eyebrow">Aviso</p>
+    <h1 class="title">Sección no encontrada</h1>
+    <p class="lead">La dirección que has abierto no lleva a ninguna sección de esta web. Puede que el enlace esté mal copiado o que la sección haya cambiado de nombre.</p>
+    <p>Dirección: <code id="nfdir"></code></p>
+    <p class="nf-go"><a class="btn" id="nfhome" href="#inicio">Volver al inicio</a> <button class="btn ghost" type="button" id="nfsearch">Buscar en el aula</button> <a class="btn ghost" id="nfmapa" href="#mapa">Ver el mapa de la web</a></p>
+  </section>
+
+  <section class="view" id="fuentes">
+    <p class="eyebrow">Aviso</p>
+    <h1 class="title">Fuentes y aviso</h1>
+    <p class="lead">Todo el material es de elaboración propia, salvo las citas y los fragmentos de obras clásicas, que se reproducen literalmente indicando su autor y su obra. Se usan sin ánimo de lucro y solo con fines pedagógicos y divulgativos.</p>
+    <article class="theory">
+      <!-- (18-10, P-062) aviso del registro de uso por grupo: oculto; js/uso.js lo muestra solo si el registro existe en esta web -->
+      <div class="uso-aviso" hidden>
+      <h2>Qué registra esta web</h2>
+      <p>Si pulsas «Compartir datos de uso» al final de la página de Teoría, esta web cuenta cómo se usa, sin saber quién eres: qué secciones y temas se abren, los resultados de cuestionarios, tarjetas y Reto, el idioma, el día y la franja del día (mañana, tarde o noche) y, si lo eliges, tu grupo de clase. Sirve para saber qué funciona y qué hay que mejorar.</p>
+      <p>No registra tu nombre, tu dirección IP ni nada de lo que escribes, y no usa cookies. El profesor solo ve totales por grupo, nunca lo que hace una persona, y no se muestra ningún dato que reúna menos de cinco visitas.</p>
+      <p>Mientras no lo actives, no se envía nada. Puedes dejar de compartir cuando quieras en ese mismo sitio. Los datos detallados se borran al terminar el curso.</p>
+      </div>
+      <h2>Textos clásicos y traducciones</h2>
+      <ul>
+        <li>Rincón de lógica: 25 de las 38 estratagemas de Arthur Schopenhauer, <em>El arte de tener razón</em> (hacia 1830), explicadas con palabras propias y con ejemplos de instituto.</li>
+      </ul>
+      <h2>Documentos oficiales</h2>
+      <ul>
+        <li>Currículo de Educación Secundaria Obligatoria del País Vasco.</li>
+      </ul>
+      <h2>Manuales y materiales de referencia</h2>
+      <ul>
+        <li>Apuntes y materiales del departamento de Filosofía del IES Martín de Bertendona.</li>
+        <li>«Si la clase fuera el mundo»: idea de una actividad de Hedatze del departamento; cifras redondeadas de la ONU, el Banco Mundial, la FAO, la UNESCO, la OMS, UNICEF y la UIT (datos de 2022-2024).</li>
+        <li>Pistas: itinerarios de elaboración propia; el formato de pistas progresivas, de lo más vago a lo más concreto, procede del <em>Universal Hint System</em> (UHS) de las guías de videojuegos.</li>
+        <li>Michel Piquemal, <em>Las filofábulas</em>, y Jorge Bucay: cuentos contados de nuevo con otras palabras. «El zorro que se hizo pasar por el tigre» procede del <em>Zhanguo ce</em> (<em>Estrategias de los Reinos Combatientes</em>), en versión propia.</li>
+      </ul>
+      <h2>Terminología de las traducciones</h2>
+      <ul>
+        <li>Euskera: las decisiones de terminología se toman con el <em>Euskaltzaindiaren Hiztegia</em> (diccionario de la Real Academia de la Lengua Vasca) y se enlaza aquí cada consulta. 11-10-2026: «época», como periodo histórico, es «aro» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=aro" target="_blank" rel="noopener">aro</a>, acepción 4: cada una de las partes en que se divide el tiempo histórico), no «garai» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=garai" target="_blank" rel="noopener">garai</a>, periodo de tiempo en general); «falacia» es «falazia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=falazia" target="_blank" rel="noopener">falazia</a>), no «faltsukeria», que significa «falsedad».</li>
+        <li>Euskera, 12-10-2026: «libre albedrío» es «borondate askea» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=borondate" target="_blank" rel="noopener">borondate</a>, acepción 1: capacidad de querer, de hacer o no hacer algo o de elegir libremente), la forma que ya usa la web.</li>
+        <li>Euskera, 12-10-2026 (lógica): «cuantificador» es «kuantifikatzaile» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=kuantifikatzaile" target="_blank" rel="noopener">kuantifikatzaile</a>, acepción 2), «formalizar» es «formalizatu» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=formalizatu" target="_blank" rel="noopener">formalizatu</a>), «antecedente» es «aurrekari» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=aurrekari" target="_blank" rel="noopener">aurrekari</a>, acepción 10, fil.: «esakune que expresa una condición») y «consecuente» es «atzekari» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=atzekari" target="_blank" rel="noopener">atzekari</a>, acepción 1, fil.), en lugar de «ondorengo», que el diccionario solo recoge como «sucesor» o «descendiente»; se ha corregido en toda la web.</li>
+        <li>Euskera, 12-10-2026 (diagramas de Venn): el rayado de un conjunto se dice con «marra» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=marra" target="_blank" rel="noopener">marra</a>, acepción 1: «señal o marca estrecha y recta»; «marrak egin»), pues el diccionario no recoge «marradura».</li>
+        <li>Euskera, 12-10-2026 (lógica): «conyunto» (cada miembro de una conjunción) es «konjuntu», como «disjuntu», que ya usa la web; el Hiztegia no lo recoge y «<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=konjuntzio" target="_blank" rel="noopener">konjuntzio</a>» solo tiene los sentidos gramatical y astronómico.</li>
+        <li>Euskera, 12-10-2026 (lógica): «conversión» (de una proposición) es «konbertsio» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=konbertsio" target="_blank" rel="noopener">konbertsio</a>: «konbertitzea, bihurrera»), y «equívoco» es «ekiboko» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ekiboko" target="_blank" rel="noopener">ekiboko</a>, fil.: «era askotara uler daitekeena»), como ya decía la web.</li>
+        <li>Euskera, 12-10-2026 (Duelo de razones): «marioneta» es «txotxongilo» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=txotxongilo" target="_blank" rel="noopener">txotxongilo</a>, acepción 2: «edonork bere gogara erabil dezakeen pertsona»); «Paráclito» es «Paraklito», la forma que ya usa la web, porque el Hiztegia no lo recoge (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=paraklito" target="_blank" rel="noopener">paraklito</a>).</li>
+        <li>Euskera, 12-10-2026 (Biografías): «angustia» (Kierkegaard) es «larritasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=larritasun" target="_blank" rel="noopener">larritasun</a>); «ensayista», «saiakeragile» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=saiakeragile" target="_blank" rel="noopener">saiakeragile</a>: «saiakera idazlea»); «divisa», «goiburu» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=goiburu" target="_blank" rel="noopener">goiburu</a>); «seudónimo», «ezizen» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezizen" target="_blank" rel="noopener">ezizen</a>), y la «caña pensante» de Pascal, «ihi pentsalaria» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ihi" target="_blank" rel="noopener">ihi</a>).</li>
+        <li>Euskera, 12-10-2026 (Biografías, 2.ª tanda): «duración» (Bergson) es «iraupen» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=iraupen" target="_blank" rel="noopener">iraupen</a>, acepción 2: «zerbaitek bere hartan dirauen denbora»); «impermanencia», «iragankortasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=iragankortasun" target="_blank" rel="noopener">iragankortasun</a>); «zurdo», «ezkerti» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezkerti" target="_blank" rel="noopener">ezkerti</a>); «tolerancia represiva», «tolerantzia errepresibo» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=errepresibo" target="_blank" rel="noopener">errepresibo</a>), y «situaciones límite» (Jaspers), «muga-egoerak», compuesto con «muga» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=muga" target="_blank" rel="noopener">muga</a>), sin entrada propia.</li>
+        <li>Euskera, 17-10-2026 (Filosofía 1.º, helenismo y Semmelweis): «epicureísmo» es «epikureismo» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=epikureismo" target="_blank" rel="noopener">epikureismo</a>), no «epikurismo», que el Hiztegia no recoge; y el paso del método «contrastación» se dice con el verbo «kontrastatu» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=kontrastatu" target="_blank" rel="noopener">kontrastatu</a>: «teoria edo hipotesi bat esperientziarekin erkatu»), como «Kontrastatzea».</li>
+        <li>Euskera, 18-10-2026 (Biografías: Jefferson y Malthus; comunidad de la tertulia de d'Holbach; orden de Biografías): «población» es «biztanleria» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=biztanleria" target="_blank" rel="noopener">biztanleria</a>); «selección natural», «hautespen naturala» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hautespen" target="_blank" rel="noopener">hautespen</a>); «libertad religiosa», «erlijio-askatasuna» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=erlijio-askatasun" target="_blank" rel="noopener">erlijio-askatasun</a>); «progresión geométrica / aritmética», «progresio geometrikoa / aritmetikoa» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=progresio" target="_blank" rel="noopener">progresio</a>); «tertulia», «tertulia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tertulia" target="_blank" rel="noopener">tertulia</a>); «Ilustración radical», «Ilustrazio erradikala» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=erradikal" target="_blank" rel="noopener">erradikal</a>); y el orden «alfabético», «alfabetikoa» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=alfabetiko" target="_blank" rel="noopener">alfabetiko</a>, acepción 2: «alfabetikoki ordenatua dena»).</li>
+        <li>Euskera, 18-10-2026 (exploraciones «Ciudades de mujeres» y «El Diccionario de Bayle»; Biografías, tercera tanda): «utopía», «distopía» y «ucronía» son «utopia», «distopia» y «ukronia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=utopia" target="_blank" rel="noopener">utopia</a>, <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=distopia" target="_blank" rel="noopener">distopia</a>, <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ukronia" target="_blank" rel="noopener">ukronia</a>); «eutopía», que el Hiztegia no recoge, se forma como «eutopia» por paralelismo; «tolerancia», «tolerantzia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tolerantzia" target="_blank" rel="noopener">tolerantzia</a>); «hegemonía» (Gramsci), «hegemonia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hegemonia" target="_blank" rel="noopener">hegemonia</a>); «pragmatismo» (Dewey, Rorty), «pragmatismo» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=pragmatismo" target="_blank" rel="noopener">pragmatismo</a>); «anarquismo metodológico» (Feyerabend), «anarkismo metodologikoa» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=anarkismo" target="_blank" rel="noopener">anarkismo</a>); y «rizoma» (Deleuze), «errizoma» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=errizoma" target="_blank" rel="noopener">errizoma</a>, de la botánica, como la metáfora del propio Deleuze), en lugar de «erriza», que el Hiztegia no recoge.</li>
+        <li class="uso-aviso" hidden>Euskera, 18-10-2026 (registro de uso por grupo): «cookie» es «cookie» (<a href="https://www.ivap.euskadi.eus/webivap00-a5app3/eu/ac36aEuskaltermWar/publiko/erakutsiBilaketa" target="_blank" rel="noopener">Euskalterm</a>, Informática: «cookie; kuki»); «anónimo», «anonimo» (Euskalterm); «franja del día», «eguneko tartea» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=tarte" target="_blank" rel="noopener">tarte</a>, acepción de intervalo de tiempo); «grupo de clase», «ikastaldea» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ikastalde" target="_blank" rel="noopener">ikastalde</a>: «Gela bereko ikasle taldea»).</li>
+        <li>Euskera, 18-10-2026 (lógica, «Leyes lógicas»): «ley conmutativa» es «trukatze-lege» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=trukakortasun" target="_blank" rel="noopener">trukakortasun</a>, mat.: remite a «trukatze lege»); «asociativa», «elkarkor» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=elkarkor" target="_blank" rel="noopener">elkarkor</a>, mat.); «ley distributiva», «banatze-lege» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=banakor" target="_blank" rel="noopener">banakor</a>, mat.); «implicación», «inplikazio» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=inplikazio" target="_blank" rel="noopener">inplikazio</a>, Log.); «negación», «ezeztapen» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=ezeztapen" target="_blank" rel="noopener">ezeztapen</a>), y «exportación», «esportazio» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=esportazio" target="_blank" rel="noopener">esportazio</a>, sentido general). El Hiztegia no recoge «idenpotentzia» ni «kontrapositzio»: se usan esas formas internacionales, como en «inplikazio».</li>
+        <li>Euskera, 18-10-2026 (exploración «Cinco caminos hacia un primer principio», Biografías y Genealogías): la serie «por sí» y la serie «por accidente» son la «berezko seriea» y la «akzidentezko seriea» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=berez" target="_blank" rel="noopener">berez</a>: «bere izate edo funtsari dagokionez»; <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=akzidente" target="_blank" rel="noopener">akzidente</a>, acepción filosófica; «akzidentezko» no tiene entrada y se forma como «berezko»); «insensato» es «zentzugabe» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=zentzugabe" target="_blank" rel="noopener">zentzugabe</a>); «arquero», «gezilari» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=gezilari" target="_blank" rel="noopener">gezilari</a>; «arkulari» no tiene entrada); «aprehensión», «atzemate» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=atzemate" target="_blank" rel="noopener">atzemate</a>); «tálero», «taler», forma alemana adaptada, porque el Hiztegia no recoge ni «taler» ni «talero»; y «contraejemplo» es «kontraadibide», compuesto regular sin entrada.</li>
+        <li>Euskera, 18-10-2026 (orden del profesor: las dudas de palabras, con Euskaltzaindia o Euskalterm): «motor inmóvil» es «motor ibilge», «primer motor», «lehen motor», y «primer motor inmóvil», «lehen motor ibilge» (<a href="https://www.euskadi.eus/euskalterm/" target="_blank" rel="noopener">Euskalterm</a>, Filosofía); el Hiztegia solo recoge <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=mugiezin" target="_blank" rel="noopener">mugiezin</a> e <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=higiezin" target="_blank" rel="noopener">higiezin</a> como adjetivos generales. El título de la <em>Suma teológica</em> se deja en latín, <em>Summa Theologiae</em>: no tiene entrada en el Hiztegia ni en Euskalterm y es la forma más usada en la web.</li>
+        <li>Euskera, 20-10-2026 (exploraciones de Spinoza): «ecuanimidad» es «baretasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=baretasun" target="_blank" rel="noopener">baretasun</a>; «ekuanimitate» no está en el Hiztegia); la <em>animositas</em> de Spinoza («firmeza») es «irmotasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=irmotasun" target="_blank" rel="noopener">irmotasun</a>), su <em>generositas</em> es «eskuzabaltasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=eskuzabaltasun" target="_blank" rel="noopener">eskuzabaltasun</a>) y la <em>fortitudo</em> («fortaleza de ánimo») es «gogo-sendotasun» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=sendotasun" target="_blank" rel="noopener">sendotasun</a>); «sedición» es «sedizio» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=sedizio" target="_blank" rel="noopener">sedizio</a>) y «resistencia pasiva», «erresistentzia pasibo» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=pasibo" target="_blank" rel="noopener">pasibo</a>, acepción 1). «Cicuta» queda como «zikuta», la forma que ya usa la web, porque el Hiztegia no recoge «zikuta» ni «ziraba».</li>
+        <li>Euskera, 20-10-2026 (Nietzsche frente a Spinoza): «tísico» es «hetiko» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hetiko" target="_blank" rel="noopener">hetiko</a>: «hetikak joa») y «exangüe», «odolgabe» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=odolgabe" target="_blank" rel="noopener">odolgabe</a>: «odolik ez duena»).</li>
+        <li>Euskera, 23-10-2026 (nombre de la sección): la sección de términos se llama «Diccionario», y en euskera «Hiztegia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=hiztegi" target="_blank" rel="noopener">hiztegi</a>, acepción 1: colección clasificada de palabras con su definición; es la palabra corriente). En francés, «Dictionnaire»; en inglés, «Dictionary»; en árabe, «القاموس».</li>
+        <li>Euskera, 31-10-2026 (Pensamiento crítico, «El apagón: ¿qué es verdad?»): «apagón» es «itzalaldia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=itzalaldi" target="_blank" rel="noopener">itzalaldi</a>, acepción 3: corte súbito e inesperado del suministro eléctrico). «Ciberataque» no tiene entrada en el Hiztegia (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=zibereraso" target="_blank" rel="noopener">zibereraso</a>): se usa «zibererasoa», la forma corriente, formada con «eraso» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=eraso" target="_blank" rel="noopener">eraso</a>).</li>
+        <li>Euskera, 01-11-2026 (Pensamiento crítico, Diccionario de «Medios y redes»): «necesidad básica» (lo que nos hace falta para vivir bien) es «oinarrizko beharra» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=oinarrizko" target="_blank" rel="noopener">oinarrizko</a>: «Besteren oinarri gertatzen dena», como en «oinarrizko eskubideak»; <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=behar" target="_blank" rel="noopener">behar</a>, acepción 1 del sustantivo: necesidad, cosa necesaria); «deseo superfluo» es «desio alferrikakoa» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=alferrikako" target="_blank" rel="noopener">alferrikako</a>: «alferra, alferrekoa», con el ejemplo «Liburuak ez du alferrikako orrialderik»; <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=desio" target="_blank" rel="noopener">desio</a> es la forma de Hegoalde de «desira» y la que ya usa la web); «efecto Diderot» es «Diderot efektua» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=efektu" target="_blank" rel="noopener">efektu</a>: consecuencia que produce una causa; como «Doppler efektu» o «domino efektu» en el mismo diccionario).</li>
+        <li>Euskera, 01-11-2026 (Filosofía 1.º, Historia de la Filosofía, 4.º ESO y cuestionarios de conocimientos previos): «posverdad» es «egia-ostea». El <em>Euskaltzaindiaren Hiztegia</em> no recoge ni «postegia» ni «posegia» (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=postegia" target="_blank" rel="noopener">postegia</a> y <a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=posegia" target="_blank" rel="noopener">posegia</a>: sin resultados), que la web usaba a la vez; se adopta la forma de la literatura académica en euskera: Agustín Arrieta, «<a href="https://www.ehu.eus/eu/web/campusa/-/la-posverdad-es-m%C3%A1s-peligrosa-que-la-mentira" target="_blank" rel="noopener">Egia-ostea gezurra baino arriskutsuagoa da</a>» (<em>Campusa</em>, EHU, 5-10-2020).</li>
+        <li>Euskera, 02-11-2026 (todas las webs): la PAU es «Unibertsitatera Sartzeko Proba (USaP)», y la «Lectura PAU», «USaPeko irakurgaia». El <em>Euskaltzaindiaren Hiztegia</em> no recoge siglas (<a href="https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&amp;task=bilaketa&amp;Itemid=1693&amp;lang=eu&amp;query=USaP" target="_blank" rel="noopener">USaP</a>: sin resultados); manda el nombre oficial de la EHU desde 2025: «<a href="https://www.ehu.eus/eu/web/campusa/-/ehuk-zehaztu-du-usapen-antolaketa-ez-dagokiola-unibertsitateari-bakarrik-eta-gogorarazi-du-prozesu-osoa-eusko-jaurlaritzarekin-batera-garatzen-dela" target="_blank" rel="noopener">EHUk zehaztu du USaPen antolaketa ez dagokiola unibertsitateari bakarrik</a>» (<em>Campusa</em>, EHU, 16-06-2026) y «<a href="https://www.ehu.eus/eu/web/campusa/-/unibertsitatera-sartzeko-ebaluazioaren-ezohiko-proba-usap-egin-zutenen-71-4k-gainditu-du" target="_blank" rel="noopener">Unibertsitatera Sartzeko Ebaluazioaren ezohiko Proba (USaP) egin zutenen % 71,4k gainditu du</a>» (<em>Campusa</em>, EHU, 8-07-2026). La web decía a la vez «USE» (Unibertsitatera Sartzeko Ebaluazioa, el nombre de 2017-2024, que se conserva solo para los exámenes de esos años) y «PAU».</li>
+      </ul>
+      <!-- NOTAS-ARETE-INICIO -->
+      <!-- NOTAS-ARETE-FIN -->
+      <h2>Imágenes</h2>
+      <ul>
+        <li>Obras de arte y retratos de Wikimedia Commons y de museos y bibliotecas (Metropolitan Museum, Rijksmuseum, LACMA, Wellcome Collection, New York Public Library, Library of Congress, Walters Art Museum), en dominio público o con licencias CC0, CC BY y CC BY-SA. Cada imagen lleva su crédito.</li>
+        <li>Rincón de lógica: litografías de Honoré Daumier (también de la National Gallery of Art), grabados de Francisco de Goya (Museo del Prado), William Hogarth (National Gallery of Art) y James Gillray (Library of Congress), láminas de aves de John James Audubon y John Gerrard Keulemans, y la fotografía de Arthur Schopenhauer hecha por Johann Schäfer en 1859, todo en dominio público, a través de Wikimedia Commons.</li>
+        <li>Ilustraciones generadas con inteligencia artificial (Gemini y Nano Banana, de Google, y FLUX).</li>
+        <li>Las infografías son de elaboración propia, hechas con ayuda de herramientas de inteligencia artificial y revisadas por el profesor.</li>
+      </ul>
+      <h2>Cine, series y vídeos</h2>
+      <ul>
+        <li>Las películas, series y obras de arte se citan solo por su título, autor y año.</li>
+        <li>Los vídeos de YouTube se enlazan; no se copian.</li>
+      </ul>
+      <h2>Programas y tipografías</h2>
+      <ul>
+        <li>Mermaid y Markmap (licencia MIT) para esquemas y mapas.</li>
+        <li>Tipografías Spectral, IBM Plex y Fraunces (SIL Open Font License).</li>
+        <li>Tipografías Fredoka y Nunito Sans (SIL Open Font License).</li>
+      </ul>
+      <h2>Licencia</h2>
+      <ul>
+        <li>El material de elaboración propia de esta web (textos, actividades, cuestionarios, esquemas e infografías) se publica con la licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license">Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)</a>: puede copiarse y adaptarse citando su procedencia, sin fines comerciales y compartiéndolo con la misma licencia.</li>
+        <li>Quedan fuera de esta licencia los textos de la PAU, las traducciones publicadas por editoriales y las imágenes y textos de terceros, que conservan su propia licencia, indicada en esta página y en cada crédito.</li>
+      </ul>
+    </article>
+  </section>
 </main>
+<footer class="wrap sitefoot"><a href="#mapa">Mapa de la web</a> · <a href="#fuentes">Fuentes y aviso</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a><span class="sitefoot-ver" translate="no"></span></footer>
+<script>/* Versión publicada en el pie, leída de sw.js (VERSION), para no tener que cambiarla a mano (17-10-2026) */
+(function(){var s=document.querySelector(".sitefoot-ver");if(!s||!window.fetch)return;fetch("sw.js",{cache:"no-cache"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var m=/VERSION\s*=\s*"(v\d+)/.exec(t);if(m)s.textContent=" · "+m[1];}).catch(function(){});})();</script>
 
-<script src="js_es/store.js"></script>
-<script src="js_es/data.js"></script>
-<script src="js_es/tarjetas_img.js"></script>
-<script src="js_es/flashcards.js"></script>
-<script src="js_es/quiz.js"></script>
-<script src="js_es/retoview.js"></script>
-<script src="js_es/theory.js"></script>
-<script src="js_es/retratos_museo.js"></script>
-<script src="js_es/retratosview.js"></script>
-<script src="js_es/ilustracionesview.js"></script>
-<script src="js_es/cine_arte.js"></script>
-<script src="js_es/cineview.js"></script>
-<script src="js_es/materials.js"></script>
-<script src="js_es/materialsview.js"></script>
-<script src="js_es/cuentosview.js"></script>
-<script src="js_es/curso.js"></script>
-<script src="js_es/clasesview.js"></script>
-<script src="js_es/lecturas.js"></script>
-<script src="js_es/lecturasview.js"></script>
-<script src="js_es/disertaciones.js"></script>
-<script src="js_es/disertacionesview.js"></script>
-<script src="js_es/pau.js"></script>
-<script src="js_es/pauview.js"></script>
-<script src="js_es/comentario.js"></script>
-<script src="js_es/comentarioview.js"></script>
-<script src="js_es/diapositivas.js"></script>
-<script src="js_es/diapositivasview.js"></script>
-<script src="js_es/media.js"></script>
-<script src="js_es/mediaview.js"></script>
+<script defer src="js_es/carga_diferida.js"></script><!-- (02-11, P-040) textos largos bajo demanda en las webs del alumnado; en la maestra no hace nada -->
+<script defer src="js_es/store.js"></script>
+<script defer src="js_es/accesibilidad.js"></script><!-- DUA D1.2: panel «Aa» (P1, P2, P7) -->
+<script defer src="js_es/escuchar.js"></script><!-- DUA D1.1: «Escuchar esta página» -->
+<script defer src="js_es/lang_fragmentos.js"></script><!-- DUA D0.6: marca el griego con lang="grc" tras pintar la vista -->
+<script defer src="js_es/diccionario_enlinea.js"></script><!-- DUA D1.3: el Diccionario dentro del texto (P3) -->
+<script defer src="js_es/data.js"></script>
+<script defer src="js_es/tarjetas_img.js"></script>
+<script defer src="js_es/flashcards.js"></script>
+<script defer src="js_es/quiz.js"></script>
+<script defer src="js_es/retosview.js"></script>
+<script defer src="js_es/theory.js"></script>
+<script defer src="js_es/maqueta.js"></script>
+<script defer src="js_es/maquetaview.js"></script>   <!-- (25-10) maquetación de la teoría: antes de theoryview.js, que pinta el primer tema al cargar -->
+<script defer src="js_es/retratos_museo.js"></script>
+<script defer src="js_es/cine_arte.js"></script>
+<script defer src="js_es/cineview.js"></script>
+<script defer src="js_es/materials.js"></script>
+<script defer src="js_es/materialsview.js"></script>
+<script defer src="js_es/cuentosview.js"></script>
+<script defer src="js_es/curso.js"></script>
+<script defer src="js_es/clasesview.js"></script>
+<script defer src="js_es/lecturas.js"></script>
+<script defer src="js_es/lecturasview.js"></script>
+<script defer src="js_es/disertaciones.js"></script>
+<script defer src="js_es/disertacionesview.js"></script>
+<script defer src="js_es/prepara_PAU.js"></script>
+<script defer src="js_es/prepara_PAUview.js"></script>
+<script defer src="js_es/comentario.js"></script>
+<script defer src="js_es/comentarioview.js"></script>
+<script defer src="js_es/diapositivas.js"></script>
+<script defer src="js_es/media.js"></script>
+<script defer src="js_es/mediaview.js"></script>
 <script>window.markmap = { autoLoader: { manual: true } };</script>
 <!-- markmap-autoloader se carga bajo demanda al abrir Mapas (js/lazy_libs.js) -->
-<script src="js_es/maps.js"></script>
-<script src="js_es/mapsview.js"></script>
-<script src="js_es/infografias.js"></script>
-<script src="js_es/infografiasview.js"></script>
-<script src="js_es/glosario.js"></script>
-<script src="js_es/glosarioview.js"></script>
-<script src="js_es/parejasview.js"></script>
-<script src="js_es/dilemas.js"></script>
-<script src="js_es/dilemasview.js"></script>
-<script src="js_es/mundo.js"></script>
-<script src="js_es/mundoview.js"></script>
-<script src="js_es/camino.js"></script>
-<script src="js_es/caminoview.js"></script>
-<script src="js_es/pistas_uhs.js"></script>
-<script src="js_es/pistasview.js"></script>
+<script defer src="js_es/maps.js"></script>
+<script defer src="js_es/mapsview.js"></script><!-- DUA D3.2: «Mi mapa» -->
+<script defer src="js_es/infografias.js"></script>
+<script defer src="js_es/infografiasview.js"></script>
+<script defer src="js_es/diccionario.js"></script>
+<script defer src="js_es/diccionarioview.js"></script>
+<script defer src="js_es/parejasview.js"></script>
+<script defer src="js_es/dilemas.js"></script>
+<script defer src="js_es/dilemasview.js"></script>
+<script defer src="js_es/mundo.js"></script>
+<script defer src="js_es/mundoview.js"></script>
+<script defer src="js_es/camino.js"></script>
+<script defer src="js_es/caminoview.js"></script>
+<script defer src="js_es/pistas_uhs.js"></script>
+<script defer src="js_es/pistasview.js"></script>
+<script defer src="js_es/logica_pca.js"></script>
+<script defer src="js_es/logica_pcaview.js"></script>
+<script defer src="js_es/cruces_tesis.js"></script>
+<script defer src="js_es/duelo.js"></script>
+<script defer src="js_es/dueloview.js"></script>
 <!-- mermaid se carga bajo demanda al abrir Esquemas (js/lazy_libs.js) -->
-<script src="js_es/esquemas.js"></script>
-<script src="js_es/esquemasview.js"></script>
-<script src="js_es/sesiones.js"></script>
-<script src="js_es/sesionesview.js"></script>
-<script src="js_es/calendarioview.js"></script>
-<script src="js_es/galeria.js"></script>
-<script src="js_es/galeriaview.js"></script>
-<script src="js_es/galeria_extra.js"></script>
-<script src="js_es/mobile.js"></script>
-<script src="js_es/app.js"></script>
-<script src="js_es/navctx.js"></script>
-<script src="js_es/progreso.js"></script>
-<script src="js_es/search.js"></script>
-<script src="js_es/resume.js"></script>
-<script src="js_es/itinerario.js"></script>
-<script src="js_es/epocas.js"></script>
-<script src="js_es/compacto.js"></script>
-<script src="js_es/nav_toc.js"></script>
-<script src="js_es/lazy_libs.js"></script>
+<script defer src="js_es/esquemas.js"></script>
+<script defer src="js_es/esq_grid.js"></script>
+<script defer src="js_es/esquemasview.js"></script>
+<script defer src="js_es/sesiones.js"></script>
+<script defer src="js_es/sesionesview.js"></script>
+<script defer src="js_es/calendarioview.js"></script>
+<script defer src="js_es/galeria.js"></script>
+<script defer src="js_es/galeria_retratos_museo.js"></script>
+<script defer src="js_es/galeriaview.js"></script>
+<script defer src="js_es/galeria_extra.js"></script>
+<script defer src="js_es/mobile.js"></script>
+<script defer src="js_es/app.js"></script>
+<script defer src="js_es/navctx.js"></script>
+<script defer src="js_es/progreso.js"></script>
+<script defer src="js_es/search.js"></script>
+<script defer src="js_es/resume.js"></script>
+<script defer src="js_es/itinerario.js"></script>   <!-- (25-10) propuesta 4.º ESO, sin fusionar -->   <!-- (01-11, sesión 110) muestra de cuestionarios de conocimientos previos: solo web local -->   <!-- (01-11, s. 110) generado por tools/build_previos.js -->
+<script defer src="js_es/mapaview.js"></script>
+<script defer src="js_es/epocas.js"></script>
+<script defer src="js_es/compacto.js"></script>
+<script defer src="js_es/nav_toc.js"></script>
+<script defer src="js_es/lazy_libs.js"></script>
+<script defer src="js_es/uso.js"></script>
 <script>
   /* PWA: registra el service worker (offline + instalable). Falla en silencio
      en contextos sin SW (p. ej. la copia descargable de un solo archivo). */

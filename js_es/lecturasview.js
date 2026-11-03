@@ -2,29 +2,48 @@
 /* ===== Vista de lecturas ===== depende de: lecturas.js ===== */
 
 let lecturaKey = Object.keys(LECTURAS)[0];
-let lecturaBlock = "A";  /* bloque concreto por defecto, nunca «Todos los bloques» */
+let lecturaBlock = "ant";  /* época concreta por defecto, nunca «Todos» */
 
-const LECTURA_BLOCKS = { A: "Bloque A · Antigua", B: "Bloque B · Medieval-Moderna", C: "Bloque C · Contemporánea" };
+const LECTURA_EPOCAS = { ant: "Antigua", med: "Medieval", mod: "Moderna", ilu: "Ilustración", con: "Contemporánea" };
 
-function blockOf(t){   /* misma función que en theoryview.js (esta, cargada después, es la que vale) */
-  const m = (t.tema || "").match(/Tema (\d+)|(\d+)\. gaia/);   /* «Tema 19» / euskera «19. gaia» */
-  if (!m && typeof t.temaN !== "number") return null;   /* anexos: sin «Tema N» en el nombre, con temaN */
-  const n = typeof t.temaN === "number" ? t.temaN : +(m[1] || m[2]);
-  if (n >= 1 && n <= 10) return "A";
-  if (n >= 11 && n <= 17) return "B";
-  if (n >= 18 && n <= 27) return "C";
-  return null;
+/* (12-10) criterio del profesor: en la web de 1.º el selector de Lecturas criba por ÁMBITO filosófico
+   (la asignatura se organiza por problemas, no por periodos); solo se muestran los ámbitos que tienen
+   alguna lectura. En HF (y en la web local del profesor, con todas las materias) sigue por bloques. */
+const LECTURA_RAMAS = { int: "Introducción", ant: "Antropología", con: "Conocimiento", met: "Metafísica", log: "Lógica", eti: "Ética", pol: "Política", est: "Estética" };
+const LEC_RAMA_ORDEN = ["int", "ant", "con", "met", "log", "eti", "pol", "est"];
+function lecEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil && !SUBJECTS.hf && !SUBJECTS.ipc; }
+function lecRama(t){
+  const T = String(t.tema || "");
+  if (/·\s*M(?:\s|$|\()/.test(T)) return "met";   /* «Filosofía · M» (la sigla M no se traduce) */
+  /* multilingüe: ES «Tema 5», EU «5. gaia», FR «Thème 5», EN «Topic 5», AR «الموضوع 5», NL «Thema 5» (el rótulo llega traducido) */
+  const m = T.match(/(?:Tema|Thème|Topic|Thema|الموضوع)\s+(\d+)|(\d+)\.\s*gaia/);
+  const n = m ? +(m[1] || m[2]) : null;
+  return n ? ({ 1: "int", 2: "ant", 3: "con", 4: "log", 5: "eti", 6: "pol", 7: "est" }[n] || "int") : "int";
 }
 
 function renderLecturaFilter(){
   const box = document.getElementById("lecturafilter");
-  const blockBtns = ["all", "A", "B", "C"].map(b =>
-    '<button class="fbtn" data-block="' + b + '" aria-pressed="' + (b === lecturaBlock) + '">' +
-    (b === "all" ? "Todos los bloques" : LECTURA_BLOCKS[b]) + '</button>'
+  if (lecEsFil()){   /* 1.º: filtro por ámbito filosófico; por defecto «Todas» */
+    const presentes = LEC_RAMA_ORDEN.filter(r => Object.values(LECTURAS).some(t => lecRama(t) === r));
+    if (lecturaBlock !== "all" && !presentes.includes(lecturaBlock)) lecturaBlock = "all";
+    box.innerHTML = '<div class="fgroup"><span class="flabel">Ámbito</span>' +
+      ["all"].concat(presentes).map(b =>
+        '<button class="fbtn" data-block="' + b + '" aria-pressed="' + (b === lecturaBlock) + '">' +
+        (b === "all" ? "Todas" : LECTURA_RAMAS[b]) + '</button>').join("") + '</div>';
+    box.querySelectorAll("[data-block]").forEach(b => b.addEventListener("click", () => {
+      lecturaBlock = b.dataset.block;
+      renderLecturaFilter();
+      renderLecturaChips();
+    }));
+    return;
+  }
+  const blockBtns = ["all", "ant", "med", "mod", "ilu", "con"].map(b =>
+    '<button class="fbtn" data-era="' + b + '" aria-pressed="' + (b === lecturaBlock) + '">' +
+    (b === "all" ? "Todos" : LECTURA_EPOCAS[b]) + '</button>'
   ).join("");
-  box.innerHTML = '<div class="fgroup"><span class="flabel">Bloque</span>' + blockBtns + '</div>';
-  box.querySelectorAll("[data-block]").forEach(b => b.addEventListener("click", () => {
-    lecturaBlock = b.dataset.block;
+  box.innerHTML = '<div class="fgroup"><span class="flabel">Época</span>' + blockBtns + '</div>';
+  box.querySelectorAll("[data-era]").forEach(b => b.addEventListener("click", () => {
+    lecturaBlock = b.dataset.era;
     renderLecturaFilter();
     renderLecturaChips();
   }));
@@ -32,8 +51,9 @@ function renderLecturaFilter(){
 
 function renderLecturaChips(){
   const box = document.getElementById("lecturachips");
+  const fil = lecEsFil();
   const entries = Object.entries(LECTURAS).filter(([k, t]) =>
-    lecturaBlock === "all" || blockOf(t) === lecturaBlock
+    lecturaBlock === "all" || (fil ? lecRama(t) === lecturaBlock : (window.Epocas && window.Epocas.epocaDe("lecturas", k, t) === lecturaBlock))
   );
   box.innerHTML = entries
     .map(([k, t]) => '<button class="chip" data-lec="' + k + '" aria-pressed="' + (k === lecturaKey) + '">' + t.title + '</button>').join("");
@@ -48,6 +68,7 @@ function loadLectura(k){
   const relHtml = (typeof relatedStripHtml === "function") ? relatedStripHtml(k, "lecturas") : "";
   body.innerHTML = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + t.tema + '</span><h1>' + t.title + '</h1></div>' + relHtml + t.html;
   if (typeof wireRelated === "function") wireRelated(body);
+  body.querySelectorAll("table").forEach(t => { t.tabIndex = 0; });   // (02-11, la 116) en el móvil las tablas anchas se desplazan: con foco, también con el teclado
   // Enlazar con el comentario de texto guiado si existe la vista
   const comentBtn = document.getElementById("comentariolink");
   if (comentBtn) comentBtn.style.display = "inline-flex";

@@ -23,7 +23,7 @@ const DIL_TXT = {
   mantengo: "Mantengo mi elección", cambiaria: "Cambiaría de opinión", siguiente: "Siguiente:", tipo: "Tipo de dilema",
   /* Bachillerato (25-09): pregunta universal, escuelas, debate de época, reflexión PAU */
   preguntaFondo: "La pregunta de fondo", escuelas: "Las escuelas responden", elige: "elige", debateEpoca: "El debate de su época",
-  verTeoria: "Ver en la teoría", pau: "Reflexión PAU (Ejercicio 2)",
+  verTeoria: "Ver en la teoría", pau: "Reflexión PAU (Ejercicio 2)", seguir: "Para seguir:",   /* (20-10) enlaces de un dilema a Perseguidos o a una exploración */
   como: "Cómo se juega:", howto: "Abre un dilema, elige A o B, escribe por qué y mira «para pensar»: al final decides si mantienes tu elección o cambias."
 };
 const dil = { group: (Object.keys(DIL_GROUPS).find(g => typeof DILEMAS !== "undefined" && DILEMAS.some(d => d.grupo === g)) || "tecno"), cur: null, step: 0 };
@@ -36,6 +36,16 @@ function dilVotes(){ const v = store.get(DIL_VOTES_KEY, {}); return v && typeof 
 function dilClassMode(){ return !!store.get(DIL_CLASS_KEY, false); }
 function dilList(g){ return DILEMAS.filter(d => !g || d.grupo === g); }
 function dilById(id){ return DILEMAS.find(d => d.id === id); }
+/* (20-10) enlace profundo #dilemas/<id> y enlaces «Para seguir» (solo los que existen en esta web) */
+function loadDilema(id){ const d = dilById(id); if (!d) return; dil.group = d.grupo; openDil(id); }
+function dilEnlaces(d){
+  const ok = h => { const m = /^#(teoria|perseguidos|biografias)\/(.+)$/.exec(h || ""); if (!m) return false;
+    if (m[1] === "teoria") return typeof THEORY !== "undefined" && !!THEORY[m[2]];
+    if (m[1] === "perseguidos") return typeof PERSEGUIDOS !== "undefined" && PERSEGUIDOS.some(c => c.id === m[2]);
+    return typeof BIOGRAFIAS !== "undefined" && !!BIOGRAFIAS[m[2]]; };
+  const ls = (d.enlaces || []).filter(e => ok(e.href));
+  return ls.length ? '<p class="dil-links"><b>' + DIL_TXT.seguir + '</b> ' + ls.map(e => '<a href="' + e.href + '">' + dilEsc(e.t) + '</a>').join(' · ') + '</p>' : '';
+}
 
 /* ---------- portada: grupos y tarjetas ---------- */
 function renderDilStart(){
@@ -124,13 +134,13 @@ function renderDil(){
       '<p><b>' + DIL_TXT.enJuego + '</b> ' + dilEsc(d.enjuego) + '</p>' +
       (d.otra ? '<p class="dil-otra"><b>' + DIL_TXT.otraSalida + '</b> ' + dilEsc(d.otra) + '</p>' : '') +
       '<ol>' + (d.preguntas || []).map(q => '<li>' + dilEsc(q) + '</li>').join("") + '</ol>' +
-      (d.dato ? '<p class="dil-dato"><b>' + DIL_TXT.unDato + '</b> ' + dilEsc(d.dato) + '</p>' : '') + '</div>';
-    /* Bachillerato: las escuelas responden (con ficha de Ilustres) y el debate de su época (texto + unidad de teoría) */
+      (d.dato ? '<p class="dil-dato"><b>' + DIL_TXT.unDato + '</b> ' + dilEsc(d.dato) + '</p>' : '') + dilEnlaces(d) + '</div>';
+    /* Bachillerato: las escuelas responden (con ficha de Biografías) y el debate de su época (texto + unidad de teoría) */
     if (Array.isArray(d.escuelas) && d.escuelas.length){
-      const I = typeof ILUSTRES !== "undefined" ? ILUSTRES : {};
+      const I = typeof BIOGRAFIAS !== "undefined" ? BIOGRAFIAS : {};
       html += '<div class="dil-esc"><h3>' + DIL_TXT.escuelas + '</h3><ul>' + d.escuelas.map(e =>
         '<li class="dil-' + String(e.elige || '').toLowerCase() + '"><span class="dil-letter" title="' + DIL_TXT.elige + ' ' + dilEsc(e.elige) + '">' + dilEsc(e.elige) + '</span><div><b>' +
-        (e.ilustre && I[e.ilustre] ? '<a href="#ilustres/' + e.ilustre + '">' + dilEsc(e.quien) + '</a>' : dilEsc(e.quien)) + '</b> ' + dilEsc(e.porque) + '</div></li>').join('') + '</ul></div>';
+        (e.biografia && I[e.biografia] ? '<a href="#biografias/' + e.biografia + '">' + dilEsc(e.quien) + '</a>' : dilEsc(e.quien)) + '</b> ' + dilEsc(e.porque) + '</div></li>').join('') + '</ul></div>';
     }
     if (d.debate && d.debate.texto){
       const TH = typeof THEORY !== "undefined" ? THEORY : {}, u = d.debate.unidad;
@@ -163,7 +173,7 @@ function renderDil(){
   const ta = box.querySelector("#dilrazon");
   if (ta) ta.addEventListener("input", () => dilSave(d.id, { razon: ta.value.slice(0, 600) }));
   const th = box.querySelector("#dilthink");
-  if (th) th.addEventListener("click", () => { dil.step = 2; renderDil(); const t = document.querySelector(".dil-think"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  if (th) th.addEventListener("click", () => { dil.step = 2; renderDil(); const t = document.querySelector(".dil-think"); if (t) t.scrollIntoView({ behavior: A11y.motion(), block: "start" }); });
   box.querySelectorAll("[data-keep]").forEach(b => b.addEventListener("click", () => { dilSave(d.id, { cambio: b.dataset.keep === "1" }); renderDil(); }));
   const nx = box.querySelector("#dilnext");
   if (nx){ const list = dilList(d.grupo), i = list.findIndex(x => x.id === d.id); nx.addEventListener("click", () => openDil(list[(i + 1) % list.length].id)); }

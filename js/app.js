@@ -15,8 +15,9 @@ function show(id){
      desplegables. Al hacerlo, se reactiva el resaltado del grupo (regla :has de mobile.css)
      y el del botón (styles.css), que antes eran código muerto porque solo se marcaban
      los hijos directos de la barra. */
+  const entry = (typeof commuteEntry === "function") ? commuteEntry(id) : id;
   tabs.querySelectorAll("button[data-view]").forEach(b =>
-    b.setAttribute("aria-current", b.dataset.view === id ? "true" : "false"));
+    b.setAttribute("aria-current", b.dataset.view === entry ? "true" : "false"));
   /* deep-linking: refleja la vista en la URL (enlace compartible; persiste al refrescar).
      Conserva el argumento profundo (#vista/arg): solo reescribe el hash cuando cambia la
      vista, para no borrar la clave del tema/cuestionario abierto al hacer show(). */
@@ -40,10 +41,17 @@ tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (
 window.VIEW_LOADERS = {
   teoria: "loadTheory", lecturas: "loadLectura", materiales: "loadMaterial", cuentos: "loadCuento",
   infografias: "loadInfografia", cuestionarios: "loadQuiz", tarjetas: "loadDeck",
-  esquemas: "loadEsq", pau: "loadPau", mapas: "loadMap", cronogramas: "loadCrono", genealogias: "loadGenea",
-  ilustres: "loadIlustre", clases: "loadClase",
-  pistas: "loadPista",
-  logica: "loadLogica",   // (01-10) #logica/tablas|silogismos|puertas   // (01-10) #pistas/kant-imperativo
+  esquemas: "loadEsq", prepara_PAU: "loadPau", mapas: "loadMap", cronogramas: "loadCrono", genealogias: "loadGenea",
+  biografias: "loadBiografia", epocas: "loadEpocas", clases: "loadClase",
+  pistas: "loadPista", diccionario: "loadDiccionario", etimos: "loadEtimos",   // (20-10) #diccionario/<id> (g-imperativo-categorico)
+  logica: "loadLogica", logica_pca: "loadJuegoSucio",   // (08-10) #logica_pca/<estratagema>
+      // (01-10) #logica/tablas|silogismos|puertas   // (01-10) #pistas/kant-imperativo
+  leibniz: "loadLeibniz", universo: "loadUniverso", palabra: "loadPalabra", afectos: "loadAfectos", hegel: "loadHegel", pilares: "loadPilares", rescritura: "loadRescritura", nudos: "loadNudos", adagios: "loadAdagios", polemicas: "loadPolemicas", perseguidos: "loadPerseguidos", comunidades: "loadComunidades", dilemas: "loadDilema", duelo: "loadDuelo", rayuela: "loadRayuela", // (11-10) #rayuela/<estación>   // (09-10) #adagios/<id>
+    // (09-10) #nudos/mentir|creer
+    // (09-10) #rescritura/distinguir|escribir[/texto]
+    // (08-10) #leibniz/maquina|binario|alfabeto|tratados|diagramas|calculemos|reverso|newton|voltaire
+    // (19-10) #universo/cambio|elementos|lugares|alma|naturalista|grietas|puente|preguntas
+    // (19-10) #palabra/tekhne|retorica|discurso|poetica|topicos|tradicion|preguntas
   comentario: "loadComentario", disertaciones: "loadDisert"   // (29-09) enlaces profundos a un ejemplo resuelto o una disertación: #comentario/heraclito
 };
 
@@ -53,7 +61,7 @@ function parseHash(){
   const raw = (location.hash || "").replace(/^#/, "");
   if (!raw) return null;
   const i = raw.indexOf("/");
-  const go = i < 0 ? raw : raw.slice(0, i);
+  let go = i < 0 ? raw : raw.slice(0, i);
   let arg = i < 0 ? null : raw.slice(i + 1);
   const el = go && document.getElementById(go);
   if (!(el && el.classList.contains("view"))) return null;   // p. ej. #th-3 (ancla interna del índice): se ignora
@@ -62,10 +70,80 @@ function parseHash(){
 }
 /* compatibilidad: por si algo sigue llamando a viewIdFromHash() */
 function viewIdFromHash(){ const r = parseHash(); return r ? r.go : null; }
+/* (07-10) Enlaces rotos: antes, «#noexiste» abría la ficha sin decir nada y «#tarjetas/nada»
+   dejaba la vista a medias (el cargador fallaba en silencio). Ahora se avisa con una nota
+   flotante (position:fixed, mobile.css): no desplaza el contenido. */
+function homeView(){ return document.getElementById("inicio") ? "inicio" : (typeof SUBJECTS !== "undefined" ? Object.keys(SUBJECTS).find(s => document.getElementById(s)) : null); }
+const ROUTE_NO_VIEW = "该地址不指向本网站的任何部分。";
+const ROUTE_NO_KEY = "我们没有找到该链接所指向的内容：我们向你显示该部分。";
+const ROUTE_GO_HOME = "前往该科目的练习单", ROUTE_CLOSE = "关闭提示";
+/* clave existente por vista (solo las colecciones con clave; el resto no se comprueba) */
+const ROUTE_KEY_OK = {
+  teoria: k => typeof THEORY === "undefined" || !!THEORY[typeof theorySecArg === "function" ? theorySecArg(k).k : k],
+  lecturas: k => typeof LECTURAS === "undefined" || !!LECTURAS[k],
+  cuestionarios: k => typeof QUIZZES === "undefined" || !!QUIZZES[k],
+  tarjetas: k => typeof DECKS === "undefined" || !!DECKS[k],
+  materiales: k => typeof MATERIALS === "undefined" || !!MATERIALS[k],
+  dilemas: k => typeof DILEMAS === "undefined" || DILEMAS.some(d => d.id === k),
+  diccionario: k => typeof DICCIONARIO === "undefined" || DICCIONARIO.some(g => g.id === k),
+  etimos: k => typeof ETIMOS === "undefined" || ETIMOS.some(e => e.id === k),   // (20-10) #diccionario/<id>   // (20-10) #dilemas/<id>
+  pilares: k => typeof PILARES === "undefined" || PILARES.pilares.some(p => k === p.id || k.indexOf(p.id + "-") === 0),   // (22-10) #pilares/causa, #pilares/causa-4   // (20-10) #diccionario/<id>   // (20-10) #dilemas/<id>
+  biografias: k => typeof bioList !== "function" || bioList().some(x => x.id === k) || (/^epoca-/.test(k) && typeof EPOCAS_FICHAS !== "undefined" && !!EPOCAS_FICHAS[k.slice(6)])
+};
+function routeNote(msg){
+  let n = document.getElementById("routenote");
+  if (!n){
+    n = document.createElement("div"); n.id = "routenote"; n.className = "route-note";
+    n.setAttribute("role", "status");
+    document.body.appendChild(n);
+  }
+  const home = homeView();
+  n.innerHTML = '<span></span>' + (home && home !== activeViewId() ? '<a href="#' + home + '">' + ROUTE_GO_HOME + '</a>' : "") +
+    '<button type="button" aria-label="' + ROUTE_CLOSE + '">×</button>';
+  n.firstChild.textContent = msg;
+  n.hidden = false;
+  const hide = () => { n.hidden = true; };
+  n.querySelector("button").onclick = hide;
+  const a = n.querySelector("a"); if (a) a.onclick = hide;
+  clearTimeout(routeNote._t); routeNote._t = setTimeout(hide, 8000);
+}
+function routeUnknown(){
+  const raw = (location.hash || "").replace(/^#/, ""), go = raw.split("/")[0];
+  if (!go || document.getElementById(go)) return;   // sin hash, o ancla interna (#th-3, #contenido): nada que avisar
+  /* (18-10) P-058: si el build lleva la vista «Sección no encontrada», se muestra fija y la dirección se conserva
+     (el aviso flotante se borraba a los 8 s y la dirección pasaba a la portada). Si no la lleva, el aviso de siempre. */
+  const nf = document.getElementById("noencontrada");
+  if (nf){
+    views.forEach(v => v.classList.toggle("active", v === nf));
+    tabs.querySelectorAll("button[data-view]").forEach(b => b.setAttribute("aria-current", "false"));
+    /* (02-11, P-117) la dirección abierta no se repite en pantalla: si es un nombre viejo, el profesor no
+       quiere que se vea («deben desaparecer de una vez por todas»). Se oculta la línea «Dirección: …». */
+    const d = document.getElementById("nfdir"); if (d){ d.textContent = ""; if (d.parentNode) d.parentNode.hidden = true; }
+    const home = homeView(), a = document.getElementById("nfhome"); if (a && home) a.setAttribute("href", "#" + home);
+    const m = document.getElementById("nfmapa"); if (m) m.hidden = !document.getElementById("mapa");
+    const b = document.getElementById("nfsearch");
+    if (b){ b.hidden = !document.getElementById("searchbtn"); b.onclick = () => { const sb = document.getElementById("searchbtn"); if (sb) sb.click(); }; }
+    window.scrollTo(0, 0);
+    const h = nf.querySelector("h1"); if (h){ h.setAttribute("tabindex", "-1"); try { h.focus({ preventScroll: true }); } catch (e){} }
+    return;
+  }
+  const home = homeView();
+  if (home){
+    try { history.replaceState(null, "", "#" + home); } catch (e){}
+    if (home !== activeViewId()) (window.show || show)(home);
+  }
+  routeNote(ROUTE_NO_VIEW);
+}
 function routeFromHash(){
-  const r = parseHash(); if (!r) return;
+  const r = parseHash(); if (!r){ routeUnknown(); return; }
   if (r.go !== activeViewId()) (window.show || show)(r.go);
   if (r.arg){
+    const ok = ROUTE_KEY_OK[r.go];
+    if (ok && !ok(r.arg)){
+      try { history.replaceState(null, "", "#" + r.go); } catch (e){}
+      if (r.go === "biografias" && typeof renderBioList === "function") renderBioList();   // no dejar abierta la ficha anterior
+      routeNote(ROUTE_NO_KEY); return;
+    }
     const fn = window.VIEW_LOADERS[r.go];
     if (fn && typeof window[fn] === "function"){ try { window[fn](r.arg); } catch (e){} }
   }
@@ -76,10 +154,29 @@ window.addEventListener("hashchange", routeFromHash);
 document.addEventListener("DOMContentLoaded", function(){
   routeFromHash();
   if (!activeViewId()){
-    const home = document.getElementById("inicio") ? "inicio" : (typeof SUBJECTS !== "undefined" ? Object.keys(SUBJECTS).find(s => document.getElementById(s)) : null);
+    const home = homeView();
     if (home) (window.show || show)(home);
   }
 });
+
+/* (07-10) Indicador de carga discreto: barra fina fija en el borde superior mientras llega
+   una librería externa inyectada al abrir una vista (mermaid de Esquemas tarda ~10 s en frío;
+   markmap de Mapas). Las vistas propias se pintan en <120 ms y no la necesitan. No ocupa
+   sitio en el flujo: no desplaza nada. */
+(function loadBar(){
+  if (typeof MutationObserver === "undefined") return;
+  let pend = 0, bar = null;
+  const upd = () => {
+    if (!bar){ bar = document.createElement("div"); bar.className = "loadbar"; bar.setAttribute("aria-hidden", "true"); document.body.appendChild(bar); }
+    bar.classList.toggle("on", pend > 0);
+  };
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(s => {
+    if (s.tagName !== "SCRIPT" || !/^https?:/.test(s.src || "") || s.src.indexOf(location.origin) === 0) return;
+    pend++; upd();
+    const fin = () => { s.removeEventListener("load", fin); s.removeEventListener("error", fin); pend = Math.max(0, pend - 1); upd(); };
+    s.addEventListener("load", fin); s.addEventListener("error", fin);
+  }))).observe(document.head, { childList: true });
+})();
 
 /* Cada tema/chip/recurso abierto refleja su clave en la URL (#vista/argumento) con
    replaceState: sin ensuciar el historial ni disparar hashchange, de modo que el enlace
@@ -206,7 +303,7 @@ function renderSubjects(){
       <div class="hubmap" style="--c:${s.color}">${resMap.map(r => `<button class="hubtile" data-hub="${r.go}"${r.tipo ? ` data-tipo="${r.tipo}"` : ""}><span class="hubtile-n">${r.n}</span><span class="hubtile-l">${r.label}</span>${r.sub ? `<span class="hubtile-s">${r.sub}</span>` : ""}</button>`).join("")}</div>`
       : "";
     el.innerHTML = `<div class="subhead" style="--c:${s.color}"><span class="kick">${s.kick}</span><h1>${s.name}</h1></div>
-      <p class="lead">${s.intro}</p>
+      ${s.intro ? `<p class="lead">${s.intro}</p>` : ""}
       ${hub}
       ${mats ? `<div class="sec-head"><h2 class="sec">资料</h2></div>
       <div class="mats">${mats}</div>` : ""}${tools}`;
@@ -225,10 +322,12 @@ function renderSubjects(){
     if (b.dataset.hub === "tarjetas" && typeof setDeckTipo === "function") setDeckTipo(b.dataset.tipo || "all");   // ficha de conceptos o de frases → Tarjetas filtrada
     show(b.dataset.hub);
   }));
-  document.querySelectorAll("[data-mat]").forEach(b => b.addEventListener("click", () => {
-    show("materiales");
-    loadMaterial(b.dataset.mat);
-  }));
+  document.querySelectorAll("[data-mat]").forEach(b => {
+    const go = () => { show("materiales"); loadMaterial(b.dataset.mat); };
+    b.addEventListener("click", go);
+    /* (DUA D0.4, 23-10) es role="button": también con Intro y Espacio */
+    b.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); go(); } });
+  });
 }
 renderSubjects();
 
@@ -251,10 +350,13 @@ document.querySelectorAll(".courses [data-view]").forEach(card => {
   const courses = document.querySelector("#inicio .courses");
   if (!courses) return;
   const B = "https://mikagiuri.github.io/";
+  /* (02-11) cada web con sus lenguas publicadas (antes, fijas es-eu-fr-en: faltaban el árabe y el neerlandés) y Refuerzos */
+  const LANG = { es: "西班牙语", eu: "巴斯克语", fr: "Français", en: "English", ar: "العربية", nl: "Nederlands" };
   const webs = [
-    ["fil", "高一哲学", "aula-de-filosofia-web"],
-    ["hf", "高二哲学史", "historia-filosofia-web"],
-    ["ipc", "批判性思维 · 初中二年级 (2.º ESO)", "pensamiento-critico-web"]
+    ["fil", "高一哲学", "aula-de-filosofia-web", ["es", "eu", "fr", "en", "ar", "nl"]],
+    ["hf", "高二哲学史", "historia-filosofia-web", ["es", "eu", "fr", "en", "ar"]],
+    ["ipc", "批判性思维 · 初中二年级 (2.º ESO)", "pensamiento-critico-web", ["es", "eu", "fr", "en"]],
+    ["mat", "Refuerzos 1.º Bachillerato (Matemáticas I y Biología)", "refuerzos-web", ["es", "en"]]
   ];
   const link = (url, lab) =>
     '<span class="pw-l"><a href="' + url + '" target="_blank" rel="noopener">' + lab + '</a>' +
@@ -273,10 +375,17 @@ document.querySelectorAll(".courses [data-view]").forEach(card => {
     '<p>学生看到的内容：每个科目只有它自己的内容，不含教师资料。发布时会更新。</p></div>' +
     '<div class="pubwebs">' + webs.map(w =>
       '<div class="pubweb" style="--c:var(--' + w[0] + ')"><h3>' + w[1] + '</h3>' +
-      link(B + w[2] + "/", "西班牙语") + link(B + w[2] + "-eu/", "巴斯克语") + '</div>').join("") + '</div>');
+      w[3].map(l => link(B + w[2] + (l === "es" ? "" : "-" + l) + "/", LANG[l])).join("") + '</div>').join("") + '</div>');
   document.querySelectorAll(".pw-copy").forEach(b => b.addEventListener("click", () => {
     const done = () => { b.textContent = "已复制"; b.classList.add("ok"); setTimeout(() => { b.textContent = "复制"; b.classList.remove("ok"); }, 1600); };
     if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.url).then(done, () => window.prompt("复制链接：", b.dataset.url));
     else window.prompt("复制链接：", b.dataset.url);
   }));
+})();
+
+/* (11-10) menú de idioma 🌐 de las webs publicadas (lo pone tools/seo_lib.js langButton): se cierra al tocar fuera o con Escape */
+(function(){
+  const menu = () => document.getElementById("langmenu");
+  document.addEventListener("click", e => { const d = menu(); if (d && d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener("keydown", e => { const d = menu(); if (e.key === "Escape" && d && d.open){ d.open = false; d.querySelector("summary").focus(); } });
 })();
