@@ -3,11 +3,755 @@ const CURSO_BASE = "curso_es/";   // build_eso.js lo cambia a "curso/"
 const CURSO = [
  {
   "unidad": 1,
+  "titulo": "Preguntar y no dejarse engañar",
+  "trimestre": "Dado en clase · 11 de septiembre",
+  "sesiones": [
+   {
+    "n": 1,
+    "titulo": "La hipótesis: una opinión que se puede comprobar",
+    "idea": "Una hipótesis es lo que creo que va a pasar o que es verdad, dicho de forma que se pueda comprobar.",
+    "arranque": {
+     "texto": "Una chica dice: «Si riego esta planta con refresco, crecerá más». Su hermano dice: «Los refrescos de naranja son los mejores».",
+     "pregunta": "¿Cuál de las dos frases se puede comprobar? ¿Cómo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Qué es una hipótesis",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Hipótesis",
+        "texto": "Es una **suposición** que todavía no sé si es verdad, pero que se puede **comprobar**.",
+        "puntos": [
+         "Nace de una **pregunta**",
+         "Dice qué creo que va a pasar",
+         "Puede salir **verdadera** o **falsa**"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Gusto, opinión e hipótesis",
+        "cabecera": [
+         "Frase",
+         "Qué es",
+         "¿Se comprueba?"
+        ],
+        "filas": [
+         [
+          "«El azul es el color más bonito»",
+          "**Gusto**",
+          "No: habla de mí"
+         ],
+         [
+          "«Los móviles deberían prohibirse en clase»",
+          "**Opinión**",
+          "Se discute con razones"
+         ],
+         [
+          "«Sin móvil en clase, suben las notas»",
+          "**Hipótesis**",
+          "Sí: se puede medir"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo se comprueba una hipótesis",
+        "puntos": [
+         "**Pregunta:** ¿las plantas crecen más con música?",
+         "**Hipótesis:** con música crecen más",
+         "**Prueba:** dos plantas iguales, una con música y otra sin ella",
+         "**Resultado:** miro y mido. Acepto lo que salga"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El examen y el sueño",
+        "caso": "Un chico dice: «Creo que quien duerme ocho horas antes del examen saca mejor nota que quien duerme cinco».",
+        "pasos": [
+         "¿Es un gusto? No: no habla de lo que le gusta.",
+         "¿Se puede comprobar? Sí: se comparan las notas de quienes duermen ocho horas y cinco.",
+         "¿Sabe ya si es verdad? No, todavía no.",
+         "Conclusión: es una hipótesis. Es una suposición que se puede comprobar."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El mejor equipo",
+        "caso": "Una chica dice: «Mi hipótesis es que el Athletic es el equipo con la afición más bonita».",
+        "pasos": [
+         "Usa la palabra «hipótesis». ¿Basta con eso? No.",
+         "¿Cómo se mediría «la afición más bonita»? No hay forma: depende de quién mire.",
+         "Conclusión: no es una hipótesis. Es un gusto con nombre de ciencia."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "La hipótesis que falló",
+        "caso": "Un chico pensaba: «Las plantas crecen más con refresco que con agua». Hizo la prueba y la planta del refresco se secó.",
+        "pasos": [
+         "Parece que sí: se equivocó.",
+         "Pero era clara y se podía comprobar. Por eso ha podido saber que era falsa.",
+         "Ahora sabe algo que antes no sabía.",
+         "Conclusión: era una buena hipótesis que salió falsa. Mala es la que no se puede comprobar."
+        ],
+        "pregunta": "Su hipótesis era falsa. ¿Era una mala hipótesis?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Una hipótesis es una suposición que se puede comprobar.",
+     "Se comprueba con una prueba: observar, medir o hacer un experimento.",
+     "Una hipótesis puede salir falsa y haber sido buena: lo malo es no poder comprobarla."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea la frase que es una hipótesis: a) «El rap es mejor que el reguetón». b) «Quien desayuna atiende mejor a primera hora». c) «Deberíamos tener más recreo»."
+       },
+       {
+        "pregunta": "Completa: Una hipótesis es una ______ que se puede ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe una hipótesis tuya sobre el instituto, el móvil o el deporte. 3b) Rodea la hipótesis: «Me gusta el fútbol» / «Con casco hay menos heridas en patinete» / «El patinete mola»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Para empezar) ¿Qué diferencia hay entre hacer una pregunta y dar una opinión?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una chica cree que estudiar con música le hace recordar peor. ¿Qué prueba puede hacer para comprobarlo? Escribe los pasos."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "titulo": "Preguntas de ciencia, de filosofía y de religión",
+    "idea": "No todas las preguntas se responden igual: unas con pruebas, otras con razones y otras desde la fe de cada persona.",
+    "arranque": {
+     "texto": "Tres preguntas en una misma tarde: «¿Por qué crecen las plantas?», «¿Es justo castigar a toda la clase por uno?», «¿Hay algo después de la muerte?».",
+     "pregunta": "¿Se pueden responder las tres de la misma manera?"
+    },
+    "bloques": [
+     {
+      "titulo": "Tres tipos de pregunta",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "¿Cómo se busca la respuesta?",
+        "cabecera": [
+         "Pregunta de…",
+         "Se responde…",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Ciencia**",
+          "Observando, midiendo, con **experimentos**",
+          "¿Por qué los planetas son redondos?"
+         ],
+         [
+          "**Filosofía**",
+          "Pensando y dando **razones**",
+          "¿Qué es una amistad de verdad?"
+         ],
+         [
+          "**Religión**",
+          "Desde la **fe** y la tradición de cada comunidad",
+          "¿Hay algo después de la muerte?"
+         ]
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "La pregunta científica",
+        "texto": "Es la que se puede responder con **pruebas**: observar, medir o experimentar.",
+        "puntos": [
+         "Ayuda a **enfocar** lo que se estudia",
+         "Cualquiera puede repetir la prueba",
+         "La respuesta puede cambiar si aparecen pruebas mejores"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "La pregunta filosófica",
+        "texto": "No se resuelve con un experimento, pero **no vale cualquier respuesta**: se discute con razones.",
+        "puntos": [
+         "Trata de lo justo, lo bueno, la verdad, la libertad…",
+         "Unas respuestas están **mejor razonadas** que otras",
+         "Nos importa a todos"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Preguntas de religión: dos maneras de tratarlas",
+        "izq": {
+         "titulo": "Sin respeto",
+         "puntos": [
+          "Burlarse de lo que otro cree",
+          "Obligar a creer o a no creer",
+          "Pedir un experimento para la fe"
+         ]
+        },
+        "der": {
+         "titulo": "Con respeto",
+         "puntos": [
+          "Cada persona responde desde su fe o sin ella",
+          "Se puede preguntar y escuchar",
+          "No se usa la fe para responder preguntas de ciencia"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El reloj",
+        "caso": "Un chico pregunta: «¿Cómo funciona un reloj?».",
+        "pasos": [
+         "¿Se puede abrir un reloj y mirar? Sí.",
+         "¿Cualquiera que lo abra verá lo mismo? Sí.",
+         "Conclusión: es una pregunta de ciencia y técnica. Se responde con pruebas."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · ¿Por qué tenemos nombre?",
+        "caso": "Una chica pregunta: «¿Por qué las personas tenemos un nombre?».",
+        "pasos": [
+         "¿Hay un experimento que lo responda? No del todo.",
+         "¿Se puede pensar con razones? Sí: para distinguirnos, para ser alguien para los demás…",
+         "Conclusión: es una pregunta filosófica. Se responde dando y comparando razones."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Eso es cuestión de opiniones»",
+        "caso": "Pregunta: «¿Está bien copiar en un examen si nadie se entera?». Un chico dice: «No hay experimento que lo responda, así que cada uno que piense lo que quiera».",
+        "pasos": [
+         "Es verdad: no hay experimento. No es una pregunta de ciencia.",
+         "Pero se pueden dar razones: ¿es justo con los demás?, ¿qué aprendo si copio?",
+         "Unas respuestas aguantan las preguntas y otras no.",
+         "Conclusión: es una pregunta filosófica. Sin experimento, pero con razones mejores y peores."
+        ],
+        "pregunta": "Si no es de ciencia, ¿vale cualquier respuesta?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Las preguntas de ciencia se responden con pruebas.",
+     "Las preguntas filosóficas se responden con razones: no hay experimento, pero no todo vale.",
+     "Las preguntas de religión se responden desde la fe de cada persona, y se tratan con respeto."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Une cada pregunta con su tipo (ciencia, filosofía o religión): a) ¿Cómo se forma la lluvia? b) ¿Es más importante ser libre o estar seguro? c) ¿Para qué se reza?"
+       },
+       {
+        "pregunta": "Completa: Las preguntas de ciencia se responden con ______; las de filosofía, con ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe una pregunta de ciencia y otra de filosofía que te interesen. 3b) Rodea la pregunta filosófica: «¿Cuánto pesa la Luna?» / «¿Qué es ser valiente?» / «¿A qué hora sale el metro?»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 1) ¿Qué es una hipótesis? Pon un ejemplo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "«¿Qué fue primero: el color naranja o la fruta naranja?». ¿Cómo buscarías la respuesta? ¿Es una pregunta de ciencia, de filosofía o de otro tipo?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "titulo": "Por qué nos manipulan: tres factores",
+    "idea": "Nos pueden manipular cuando no sabemos, cuando nos fiamos de quien lo dice y cuando alguien miente a propósito para sacar algo.",
+    "arranque": {
+     "texto": "«Cómete las zanahorias y te regalo un conejito.» «Bebe, que te vas a divertir.» «Este producto es el mejor del mercado.»",
+     "pregunta": "¿Qué tienen en común estas tres frases?"
+    },
+    "bloques": [
+     {
+      "titulo": "Los tres factores",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "Qué hace falta para que nos manipulen",
+        "cabecera": [
+         "Factor",
+         "Qué es",
+         "Pregunta que me hago"
+        ],
+        "filas": [
+         [
+          "**1. Ignorancia**",
+          "No tengo información sobre el tema",
+          "¿Qué sé yo de esto?"
+         ],
+         [
+          "**2. Influencia**",
+          "Me fío de quien lo dice: por **autoridad** o por **confianza**",
+          "¿Me lo creo por quién lo dice?"
+         ],
+         [
+          "**3. Mala voluntad**",
+          "Quien lo dice **sabe que miente** y saca algo",
+          "¿Qué gana con que me lo crea?"
+         ]
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Manipular",
+        "texto": "Es conseguir que alguien crea o haga algo **sin darle buenas razones**, escondiéndole información o mintiendo.",
+        "puntos": [
+         "Convencer es dar razones para que decidas **tú**",
+         "Manipular es decidir **por ti** sin que te des cuenta"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Quién puede manipular",
+        "puntos": [
+         "Alguien cercano: usa la **confianza**",
+         "Alguien con poder o fama: usa la **autoridad**",
+         "Una empresa: para **vender** más",
+         "Un bulo: para que odies o tengas miedo"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · «Bebe, que te vas a divertir»",
+        "caso": "En una fiesta, un chico mayor le dice a una chica de trece años: «Bebe un poco, que así te diviertes más. Todos lo hacemos».",
+        "pasos": [
+         "Ignorancia: ella no sabe bien qué efecto le hará.",
+         "Influencia: es mayor y parece saber; además, «todos lo hacemos».",
+         "Mala voluntad: él sabe que no es verdad que haga falta beber para divertirse.",
+         "Conclusión: están los tres factores. Es manipulación."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El anuncio",
+        "caso": "Un anuncio dice que una bebida «te da energía para rendir más en los exámenes». No enseña ningún estudio. Sale un jugador famoso.",
+        "pasos": [
+         "Ignorancia: no sabemos qué lleva ni qué hace.",
+         "Influencia: el jugador famoso da confianza, aunque no sabe de nutrición.",
+         "Mala voluntad: la empresa gana si lo creemos, tenga o no pruebas.",
+         "Conclusión: hay que pedir la prueba. Sin ella, es persuasión con trampa."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "El pelo mojado",
+        "caso": "Una abuela dice a su nieto: «No salgas con el pelo mojado, que te vas a resfriar». Los resfriados los causan virus, no el pelo mojado.",
+        "pasos": [
+         "Hay ignorancia e influencia: él se fía de su abuela.",
+         "Pero ella lo cree de verdad y solo quiere cuidarle.",
+         "Falta el tercer factor: no sabe que es falso ni saca nada.",
+         "Conclusión: no es manipulación, es un error. Sin mala voluntad no hay manipulación."
+        ],
+        "pregunta": "Le ha dicho algo falso. ¿Le está manipulando?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Tres factores: ignorancia, influencia y mala voluntad.",
+     "La influencia entra por la autoridad o por la confianza.",
+     "Quien dice algo falso creyéndolo se equivoca; manipula quien sabe que miente."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea el caso de manipulación: a) Un amigo se equivoca con la fecha del examen. b) Una tienda dice «últimas unidades» y sabe que tiene el almacén lleno. c) Una profesora te explica por qué has suspendido."
+       },
+       {
+        "pregunta": "Completa: Los tres factores de la manipulación son la ______, la ______ y la mala voluntad."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe una vez que te intentaron manipular (o que viste manipular a alguien). 3b) Rodea el factor: «Me lo creí porque lo dijo un famoso» → ignorancia / influencia / mala voluntad."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 2) ¿Cómo se responde una pregunta de ciencia? ¿Y una de filosofía?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un mensaje reenviado dice: «Los inmigrantes reciben una paga de 2.000 euros nada más llegar. Lo ha dicho un policía. ¡Pásalo!». Busca en el mensaje los tres factores."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 2,
+  "titulo": "Tolerancia",
+  "trimestre": "Dado en clase · 25 de septiembre",
+  "sesiones": [
+   {
+    "n": 4,
+    "titulo": "¿Qué es tolerar?",
+    "idea": "Tolerar es respetar que otro piense o viva distinto, aunque no me guste; no es tener paciencia ni estar de acuerdo.",
+    "arranque": {
+     "texto": "En una clase alguien dice una opinión que a casi nadie le gusta. Unos se ríen, otros le mandan callar y una chica dice: «Dejadle terminar».",
+     "pregunta": "¿Quién está siendo tolerante? ¿Tiene que estar de acuerdo con él?"
+    },
+    "bloques": [
+     {
+      "titulo": "Qué es y qué no es",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Tolerancia",
+        "texto": "Es **respetar** las ideas, creencias y formas de vivir de otros **aunque no las comparta**.",
+        "puntos": [
+         "Solo se tolera lo que **no me gusta** o no comparto",
+         "Dejo que el otro hable y viva a su manera",
+         "Puedo seguir **en desacuerdo** y decirlo con razones"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Tres palabras que se confunden",
+        "cabecera": [
+         "Palabra",
+         "Qué es",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Paciencia**",
+          "Aguantar una espera o una molestia",
+          "Espero mi turno sin enfadarme"
+         ],
+         [
+          "**Empatía**",
+          "Ponerme en el lugar del otro",
+          "Entiendo que esté triste"
+         ],
+         [
+          "**Tolerancia**",
+          "Respetar lo que no comparto",
+          "No pienso como tú, pero te escucho"
+         ]
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Tolerar no es…",
+        "izq": {
+         "titulo": "No es",
+         "puntos": [
+          "Estar de acuerdo con todo",
+          "Callarme lo que pienso",
+          "Aguantar que me hagan daño"
+         ]
+        },
+        "der": {
+         "titulo": "Sí es",
+         "puntos": [
+          "Escuchar hasta el final",
+          "Criticar la idea, no a la persona",
+          "Dejar vivir a quien vive distinto"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "¿Por qué hace falta en esta asignatura?",
+        "puntos": [
+         "Aquí se piensa en voz alta sobre temas difíciles",
+         "Sin tolerancia, nadie se atreve a decir lo que piensa",
+         "Sin oír al que piensa distinto, no puedo comprobar si tengo razón"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La música del otro",
+        "caso": "A un chico le gusta un grupo de K-pop. Su prima le dice: «A mí no me gusta nada, pero ponlo si quieres. ¿Qué le ves?».",
+        "pasos": [
+         "¿Le gusta a la prima? No, y lo dice.",
+         "¿Se burla o le prohíbe escucharlo? No: le deja y le pregunta.",
+         "Conclusión: es tolerancia. No comparte el gusto, pero lo respeta."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Hay que tolerarlo todo»",
+        "caso": "En el patio, un grupo insulta cada día a un compañero por su acento. Un chico dice: «Hay que ser tolerantes: es su forma de divertirse».",
+        "pasos": [
+         "Parece tolerante: «cada uno que haga lo que quiera».",
+         "Pero insultar no es una idea ni una forma de vivir: es hacer daño a alguien.",
+         "La tolerancia protege a las personas, no el daño que se les hace.",
+         "Conclusión: no. Tolerar no es aguantar que se haga daño a otro."
+        ],
+        "pregunta": "¿Tolerar es dejar que eso siga?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Tolerar es respetar las ideas y formas de vivir de otros aunque no las comparta.",
+     "No es paciencia ni empatía, y tampoco es estar de acuerdo con todo.",
+     "Tolerar no es aguantar que se haga daño a alguien."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea el caso de tolerancia: a) Espero la cola del comedor sin protestar. b) No comparto la religión de mi vecina, pero respeto que la practique. c) Me da pena un amigo que ha suspendido."
+       },
+       {
+        "pregunta": "Completa: Tolerar es ______ las ideas de otros aunque no las ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe un ejemplo de algo que no compartes pero toleras. 3b) Rodea lo que NO hay que tolerar: «Que alguien vista distinto» / «Que alguien opine distinto» / «Que alguien pegue a otro»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 3) ¿Cuáles son los tres factores de la manipulación?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una chica dice: «Yo soy muy tolerante: me da igual lo que piense cada uno, ni les escucho». ¿Es eso tolerancia? ¿Por qué?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "titulo": "La paradoja de la tolerancia",
+    "idea": "Si una sociedad lo tolera todo, también a quienes quieren acabar con la tolerancia, puede perderla.",
+    "arranque": {
+     "texto": "Un club tiene una sola norma: «Aquí todo el mundo puede hablar». Entra un grupo que grita y no deja hablar a nadie más.",
+     "pregunta": "Si el club les deja seguir, ¿se cumple la norma o se rompe?"
+    },
+    "bloques": [
+     {
+      "titulo": "Qué es la paradoja",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Paradoja",
+        "texto": "Es una idea que parece **contradecirse** a sí misma y que, aun así, hay que pensar despacio.",
+        "puntos": [
+         "Ejemplo: «Prohibido prohibir»",
+         "No es un error: es un problema para pensar"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "La paradoja de la tolerancia",
+        "texto": "Si una sociedad es tolerante **también con los intolerantes**, estos pueden acabar con la tolerancia.",
+        "puntos": [
+         "La explicó el filósofo **Karl Popper** en 1945",
+         "**Intolerante:** quien no deja a otros pensar o vivir distinto",
+         "Tolerarlo todo puede destruir la tolerancia"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "¿Qué propone Popper?",
+        "puntos": [
+         "Primero, **responder con razones**: discutir las ideas intolerantes",
+         "Mientras se pueda discutir, no hace falta prohibir",
+         "El límite: cuando no aceptan razones y pasan a la **violencia**",
+         "Ahí la sociedad puede defenderse"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "¿Dónde está el límite?",
+        "izq": {
+         "titulo": "No es intolerante",
+         "puntos": [
+          "Quien opina distinto que yo",
+          "Quien critica mis ideas con razones",
+          "Quien me cae mal"
+         ]
+        },
+        "der": {
+         "titulo": "Sí es intolerante",
+         "puntos": [
+          "Quien no deja hablar a otros",
+          "Quien amenaza o pega por pensar distinto",
+          "Quien quiere quitar derechos a un grupo"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El foro",
+        "caso": "En un foro de videojuegos, un usuario escribe opiniones que casi nadie comparte, pero con respeto. Otros piden que lo expulsen.",
+        "pasos": [
+         "¿Impide hablar a alguien? No.",
+         "¿Amenaza o insulta? No: solo opina distinto.",
+         "Conclusión: no es intolerante. Expulsarlo sí sería intolerancia."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Los que revientan el debate",
+        "caso": "En el mismo foro, otro usuario llena cada conversación de insultos y amenaza a quien le contesta. Varias personas dejan de escribir por miedo.",
+        "pasos": [
+         "¿Deja hablar a los demás? No: los echa con miedo.",
+         "¿Se ha intentado hablar con él? Sí, y responde con más amenazas.",
+         "Si se le tolera, el foro pierde a los demás.",
+         "Conclusión: aquí la tolerancia tiene un límite. Pararle protege la libertad de todos."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Tú eres el intolerante»",
+        "caso": "Un chico dice algo que a una chica le parece una tontería. Ella contesta: «Eso es intolerable. A los intolerantes como tú no hay que dejarles hablar».",
+        "pasos": [
+         "Usa las palabras de la paradoja.",
+         "Pero él solo ha opinado: no ha impedido hablar a nadie ni ha amenazado.",
+         "Llamar «intolerante» a quien piensa distinto es la forma más fácil de hacerle callar.",
+         "Conclusión: no. La paradoja habla de quien ataca la libertad de otros, no de quien me lleva la contraria."
+        ],
+        "pregunta": "¿Está usando bien la paradoja de la tolerancia?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La paradoja: una sociedad que lo tolera todo puede perder la tolerancia.",
+     "Popper propone responder primero con razones y poner el límite en la violencia.",
+     "Intolerante no es quien opina distinto, sino quien no deja a otros pensar o vivir."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea quién es intolerante: a) Una chica que dice que no le gusta tu serie. b) Un chico que amenaza a quien no piensa como él. c) Un profesor que te pide una razón."
+       },
+       {
+        "pregunta": "Completa: Si una sociedad tolera también a los ______, estos pueden acabar con la ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe un ejemplo de algo que una clase no debería tolerar y por qué. 3b) Rodea lo primero que propone Popper: «Prohibir» / «Responder con razones» / «No hacer caso»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 4) ¿Qué diferencia hay entre tolerancia y paciencia?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "En un grupo de mensajes, alguien comparte bulos contra los inmigrantes. Nadie insulta ni amenaza. Según lo visto hoy, ¿qué habría que hacer primero? ¿Y si pasa a las amenazas?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 3,
   "titulo": "Pensar críticamente",
   "trimestre": "1.er trimestre · Razonar",
   "sesiones": [
    {
-    "n": 1,
+    "n": 6,
     "titulo": "¿Qué es pensar críticamente?",
     "idea": "Pensar críticamente no es criticar ni desconfiar de todo: es pedir y dar razones.",
     "arranque": {
@@ -140,13 +884,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Explica con tus palabras qué es pensar críticamente."
+        "pregunta": "Un chico dice: «Yo no me creo nada de lo que sale en internet». Rodea: es crédulo / desconfiado / pensador crítico. Porque ______"
        },
        {
-        "pregunta": "Escribe una pregunta que haría un pensador crítico al leer una noticia."
+        "pregunta": "Completa: Pensar críticamente es ______ y ______ razones. No es ______ todo."
        },
        {
-        "pregunta": "Un chico dice: «Yo no me creo nada de lo que sale en internet». ¿Es crédulo, desconfiado o pensador crítico? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Escribe una pregunta que haría un pensador crítico al leer una noticia. 3b) Rodea la pregunta de un pensador crítico: «¿Cuántos likes tiene?» / «¿Cómo lo sabes?» / «¿A quién más le gusta?»."
        }
       ]
      },
@@ -155,7 +899,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Escribe una frase que dé una razón usando la palabra «porque»."
+        "pregunta": "(Repaso de la sesión 3) Convencer es dar razones. Una frase con una razón tiene dos partes: lo que afirmo + «porque» + la razón. Modelo: «Me llevo el paraguas porque está lloviendo». Escribe la tuya: ______ porque ______."
        }
       ]
      },
@@ -171,7 +915,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 2,
+    "n": 7,
     "titulo": "Hechos, gustos y opiniones",
     "idea": "Una afirmación de hecho dice cómo son las cosas; un gusto habla de mí; una opinión juzga qué es bueno o qué deberíamos hacer, y se defiende con razones.",
     "arranque": {
@@ -318,13 +1062,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es una afirmación de hecho? ¿Puede ser falsa?"
+        "pregunta": "Escribe al lado H (hecho), G (gusto) u O (opinión): a) «El recreo dura 30 minutos». b) «Me encanta el recreo». c) «Habría que poner el recreo más tarde». d) «El Athletic juega en Anoeta»."
        },
        {
-        "pregunta": "Escribe un gusto y una opinión sobre la comida del comedor. Después defiende tu opinión con una razón usando «porque»."
+        "pregunta": "Completa: Un hecho puede ser verdadero o ______. Los ______ no se discuten. Las opiniones se defienden con ______."
        },
        {
-        "pregunta": "¿Hecho, gusto u opinión? a) «El recreo dura 30 minutos». b) «Me encanta el recreo». c) «Habría que poner el recreo más tarde»."
+        "pregunta": "Haz una: 3a) Escribe una opinión sobre el comedor o el recreo, con su razón. Modelo: «Deberían poner más fruta en el comedor porque es más sana». La tuya: ______ porque ______. 3b) Rodea la opinión que trae una razón: «Deberían quitar los deberes» / «Deberían poner más fuentes porque en verano pasamos sed» / «Me gusta el patio»."
        }
       ]
      },
@@ -333,7 +1077,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 1) Un vídeo dice que una cucharada de miel cada mañana evita los resfriados. ¿Por qué podría alguien decir eso aunque no fuera verdad?"
+        "pregunta": "(Repaso de la sesión 4) Rodea qué es tolerar: a) Tener paciencia con alguien pesado. b) Respetar que otro piense o viva distinto, aunque no me guste. c) Estar de acuerdo con todo."
        }
       ]
      },
@@ -349,7 +1093,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 3,
+    "n": 8,
     "titulo": "¿Por qué creemos lo que creemos?",
     "idea": "Muchas creencias no vienen de razones, sino de la costumbre, el grupo, la autoridad o la emoción, como en el cuento del rey que cojeaba.",
     "arranque": {
@@ -487,13 +1231,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Escribe los cuatro caminos por los que creemos cosas sin mirar sus razones."
+        "pregunta": "¿Qué camino es? Escribe costumbre, grupo, autoridad o emoción: a) «Lo dice un youtuber famoso». b) «Siempre se ha hecho así». c) «Lo cree mi cuadrilla». d) «No es falta: es mi equipo»."
        },
        {
-        "pregunta": "Escribe un ejemplo de algo que se cree o se hace por costumbre."
+        "pregunta": "Un chico dice: «Ese videojuego es malísimo: lo dice toda mi clase». Completa: Es el camino del ______ porque ______."
        },
        {
-        "pregunta": "Un chico dice: «Ese videojuego es malísimo: en mi clase lo dice todo el mundo». ¿Qué camino es? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Algo que creías o hacías por costumbre o por tu grupo y luego cambiaste. 3b) Rodea la costumbre: «Lo dice mi médica» / «En casa siempre comemos a las dos» / «Me da miedo»."
        }
       ]
      },
@@ -502,7 +1246,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 2) «Deberías comprarte esas zapatillas.» ¿Es un hecho, un gusto o una opinión? ¿Qué le pedirías a quien lo dice?"
+        "pregunta": "(Repaso de la sesión 3) Una chica se cree un anuncio de auriculares porque sale su cantante favorita. Rodea por qué la pueden manipular: no sabe del tema / se fía de quien lo dice / alguien miente para sacar algo."
        }
       ]
      },
@@ -511,14 +1255,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Imagina la lámina del rey cojo: el rey cojea y, detrás, toda la corte cojea igual. Un cortesano dice: «Yo cojeo porque, si no, el rey se enfada y pierdo mi puesto». ¿Qué camino le hace cojear? ¿Es una buena razón para cojear?"
+        "pregunta": "En el cuento, un cortesano dice: «Cojeo porque, si no, el rey se enfada y pierdo mi puesto». ¿Qué camino le hace cojear? ¿Es una buena razón para pensar que cojear está bien?"
        }
       ]
      }
     ]
    },
    {
-    "n": 4,
+    "n": 9,
     "titulo": "Convencer y manipular",
     "idea": "Convencer es darte razones para que decidas tú; manipular es esquivar tu juicio o esconderte información para que no pienses.",
     "arranque": {
@@ -646,13 +1390,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Explica con tus palabras la diferencia entre convencer y manipular."
+        "pregunta": "Escribe C (convence) o M (manipula): a) «La batería dura dos días». b) «¡Corre! Quedan 2 unidades». c) «Puedes devolverlo en 30 días». d) «Si no lo tienes, eres un pringado»."
        },
        {
-        "pregunta": "Escribe un mensaje que intente convencer a alguien dando razones."
+        "pregunta": "Completa: Convencer es dar ______ que el otro puede comprobar. Manipular es meter ______, esconder información o usar el miedo para que no pienses."
        },
        {
-        "pregunta": "Un anuncio dice: «Solo hoy. Si no lo compras ahora, te arrepentirás». ¿Convence o manipula? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Convence a tu familia de algo con una razón que se pueda comprobar. Modelo: «Necesito un móvil nuevo porque el mío tiene 5 años y la batería dura 2 horas». La tuya: ______ porque ______. 3b) Rodea el mensaje que convence: «Solo hoy: si no lo compras, te arrepentirás» / «Cuesta 15 €; mira las opiniones y decide cuando quieras»."
        }
       ]
      },
@@ -661,7 +1405,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 3) Un anuncio dice: «Ya lo usa todo tu barrio». ¿Qué camino de creencia usa: costumbre, grupo, autoridad o emoción? ¿Es una razón?"
+        "pregunta": "(Repaso de la sesión 7) «Pesan 200 gramos.» «Me encantan.» «Deberías comprártelas.» Escribe H, G u O al lado de cada una y rodea la que es una razón que se puede comprobar."
        }
       ]
      },
@@ -677,8 +1421,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 5,
-    "titulo": "Repaso y examen de la unidad 1",
+    "n": 10,
+    "titulo": "Repaso y examen de la unidad 3",
     "idea": "Repasamos la unidad: pensar críticamente, hechos y opiniones, por qué creemos lo que creemos, y convencer o manipular.",
     "arranque": {
      "texto": "En esta unidad has aprendido cuatro herramientas para no creerte cualquier cosa.",
@@ -690,7 +1434,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "concepto",
-        "titulo": "Sesión 1 · Pensar críticamente",
+        "titulo": "Sesión 6 · Pensar críticamente",
         "texto": "Pensar críticamente es **pedir** y **dar** razones antes de aceptar o rechazar una idea.",
         "puntos": [
          "No es criticarlo todo ni desconfiar de todo",
@@ -700,7 +1444,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 2 · Hechos, gustos y opiniones",
+        "titulo": "Sesión 7 · Hechos, gustos y opiniones",
         "cabecera": [
          "Tipo",
          "Cómo se reconoce",
@@ -726,7 +1470,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Sesión 3 · ¿Por qué creemos lo que creemos?",
+        "titulo": "Sesión 8 · ¿Por qué creemos lo que creemos?",
         "texto": "Cuatro caminos que, por sí solos, no son razones:",
         "puntos": [
          "**Costumbre:** «siempre se ha hecho así»",
@@ -738,7 +1482,7 @@ const CURSO = [
        },
        {
         "tipo": "contraste",
-        "titulo": "Sesión 4 · Convencer y manipular",
+        "titulo": "Sesión 9 · Convencer y manipular",
         "izq": {
          "titulo": "Manipular",
          "puntos": [
@@ -798,22 +1542,22 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es pensar críticamente?"
-       },
-       {
-        "pregunta": "Un chico se cree todo lo que ve en TikTok. ¿Es crédulo, desconfiado o pensador crítico?"
+        "pregunta": "Un chico se cree todo lo que ve en TikTok. Rodea lo que es: crédulo / desconfiado / pensador crítico."
        },
        {
         "pregunta": "¿Hecho, gusto u opinión? a) «Bilbao está en Bizkaia». b) «Me gusta más Bilbao que Donostia». c) «Bilbao debería tener más carriles bici»."
        },
        {
-        "pregunta": "Explica con tus palabras la diferencia entre convencer y manipular."
+        "pregunta": "Completa: Pensar críticamente es pedir y dar ______ antes de aceptar o rechazar una idea."
        },
        {
-        "pregunta": "Un anuncio dice: «¡Solo quedan 2! Oferta válida 10 minutos». ¿Qué truco de manipulación usa?"
+        "pregunta": "Completa: Convencer es dar ______ que el otro puede comprobar. Manipular es ______ su juicio: con prisa, miedo o escondiendo información."
        },
        {
-        "pregunta": "Una chica cree que un champú es muy bueno porque lo anuncia su cantante favorita. ¿Qué camino de creencia es?"
+        "pregunta": "Un anuncio dice: «¡Solo quedan 2! Oferta válida 10 minutos». Rodea el truco que usa: mete prisa / da razones / enseña los datos."
+       },
+       {
+        "pregunta": "Una chica cree que un champú es muy bueno porque lo anuncia su cantante favorita. Rodea el camino (costumbre / grupo / autoridad / emoción) y completa: Es el camino de la ______ porque ______."
        }
       ]
      },
@@ -822,10 +1566,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 2) ¿Una afirmación de hecho es siempre verdadera? Explícalo."
+        "pregunta": "(Repaso de la sesión 7) ¿Una afirmación de hecho es siempre verdadera? Explícalo."
        },
        {
-        "pregunta": "(Repaso de la sesión 1) ¿Qué pide la pregunta «¿cómo lo sabes?»?"
+        "pregunta": "(Repaso de la sesión 6) ¿Qué pide la pregunta «¿cómo lo sabes?»?"
        }
       ]
      },
@@ -844,12 +1588,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 2,
+  "unidad": 4,
   "titulo": "Autoridad e influencia",
   "trimestre": "1.er trimestre · Razonar",
   "sesiones": [
    {
-    "n": 6,
+    "n": 11,
     "titulo": "¿Qué es una autoridad?",
     "idea": "Una autoridad por poder puede mandarte; una autoridad por saber te da buenas razones para creer algo.",
     "arranque": {
@@ -975,13 +1719,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué diferencia hay entre una autoridad por poder y una autoridad por saber?"
+        "pregunta": "Escribe P (poder), S (saber) o PS (las dos): a) El árbitro en el partido. b) La mecánica del taller de bicis. c) La directora del instituto. d) El socorrista en la playa."
        },
        {
-        "pregunta": "Escribe un ejemplo de una autoridad por saber a la que tú haces caso."
+        "pregunta": "Completa: La autoridad por poder me pide que ______. La autoridad por saber me pide que me ______ lo que dice. Tener poder no es tener ______."
        },
        {
-        "pregunta": "Un chico dice: «El entrenador dice que el agua con gas engorda, y es el entrenador». ¿Qué autoridad tiene el entrenador? ¿Le sirve para este tema?"
+        "pregunta": "Haz una: 3a) Una autoridad por saber a la que haces caso, y por qué. Modelo: «Le hago caso a la mecánica porque arregla bicis cada día y me enseña la cadena gastada». La tuya: ______ porque ______. 3b) Un chico dice: «El entrenador dice que el agua con gas engorda, y es el entrenador». Rodea: le sirve su cargo / no le sirve su cargo para este tema."
        }
       ]
      },
@@ -990,7 +1734,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 4) ¿Qué diferencia hay entre convencer y manipular? Pon un ejemplo de cada."
+        "pregunta": "(Repaso de la sesión 9) ¿Qué diferencia hay entre convencer y manipular? Pon un ejemplo de cada."
        }
       ]
      },
@@ -1006,7 +1750,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 7,
+    "n": 12,
     "titulo": "¿Cuándo fiarse de un experto?",
     "idea": "Antes de fiarte de un experto, mira cuatro cosas: su campo, el consenso, sus intereses y sus pruebas.",
     "arranque": {
@@ -1127,13 +1871,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es el consenso de los expertos?"
+        "pregunta": "Escribe 1 (campo), 2 (consenso), 3 (intereses) o 4 (pruebas): a) Web que vende pastillas: «Nuestro médico las recomienda». b) Un futbolista explica cómo invertir tus ahorros. c) «Es así porque lo digo yo»."
        },
        {
-        "pregunta": "Pon un ejemplo de alguien que habla fuera de su campo."
+        "pregunta": "Completa: El ______ es cuando casi todos los expertos de un tema están de acuerdo tras mirar las pruebas. Un experto sabe de su ______, no de todos."
        },
        {
-        "pregunta": "Una web que vende pastillas para dormir dice: «Nuestro médico las recomienda». ¿Cuál de las cuatro preguntas falla más? ¿Por qué?"
+        "pregunta": "Haz una: 3a) ¿De quién te fías? Modelo: «Me fío de mi dentista porque habla de su campo». La tuya: ______ porque ______. 3b) Rodea de quién fiarse más: un Nobel de Física sobre el ajo y el resfriado / tu profe de EF sobre calentar antes de correr."
        }
       ]
      },
@@ -1142,7 +1886,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 6) ¿Qué diferencia hay entre una autoridad por poder y una autoridad por saber?"
+        "pregunta": "(Repaso de la sesión 8) Una chica cree que un champú es el mejor porque lo anuncia un futbolista. Di qué camino de creencia es y si es una buena razón."
        }
       ]
      },
@@ -1151,14 +1895,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Un chico lee dos cosas sobre el cambio climático. Un blog de un vendedor de coches dice que no existe. Un informe hecho por cientos de científicos del clima dice que sí. ¿A quién es más razonable creer? Usa las cuatro preguntas."
+        "pregunta": "Una chica quiere tomar bebidas energéticas para estudiar: las anuncia un youtuber de videojuegos. Casi todos los pediatras dicen que no son para menores. Explica de quién es más razonable fiarse y por qué."
        }
       ]
      }
     ]
    },
    {
-    "n": 8,
+    "n": 13,
     "titulo": "La falacia de autoridad",
     "idea": "La falacia de autoridad es creer algo solo porque lo dice alguien famoso o que parece experto, sin mirar si sabe del tema.",
     "arranque": {
@@ -1272,13 +2016,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Explica con tus palabras qué es la falacia de autoridad."
+        "pregunta": "Escribe F (falacia) o B (buena razón): a) «Lo dice un futbolista: es sano». b) «Mi médica me ha mirado la garganta». c) «Los expertos dicen que funciona». d) «Lo dicen casi todos los médicos»."
        },
        {
-        "pregunta": "Inventa un anuncio que use el truco del famoso."
+        "pregunta": "Completa: Los tres trucos de la falacia de autoridad son el ______, la ______ blanca y «los expertos dicen». Fiarse de un experto de verdad, en su campo, no es ______."
        },
        {
-        "pregunta": "Una chica: «Mi médica me ha mirado la garganta y dice que es un virus, así que no necesito antibiótico». ¿Es falacia de autoridad? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Inventa un anuncio con el truco del famoso. Modelo: «Un futbolista anuncia cereales: es falacia porque no sabe de alimentación». El tuyo: ______ porque ______. 3b) Rodea el truco: una mujer con bata, sin nombre, anuncia un champú → el famoso / la bata blanca / «los expertos dicen»."
        }
       ]
      },
@@ -1287,7 +2031,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 7) Antes de fiarte de un experto, ¿qué cuatro cosas miras?"
+        "pregunta": "(Repaso de la sesión 11) Escribe P (poder), S (saber) o PS (las dos): a) El árbitro en el partido. b) La mecánica del taller de bicis. c) El socorrista en la playa."
        }
       ]
      },
@@ -1296,14 +2040,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Una lámina muestra a un delantero famoso vestido con bata blanca de médico. Sonríe y sujeta un bote de pastillas: «Yo me cuido con esto». ¿Qué trucos de la falacia de autoridad ves? ¿Qué preguntarías?"
+        "pregunta": "Un anuncio: un delantero famoso, con bata blanca de médico, sujeta un bote de pastillas: «Yo me cuido con esto». Di qué trucos de la falacia de autoridad ves y qué preguntarías."
        }
       ]
      }
     ]
    },
    {
-    "n": 9,
+    "n": 14,
     "titulo": "Todo el mundo lo hace",
     "idea": "La falacia ad populum es creer que algo es verdad o está bien solo porque mucha gente lo cree o lo hace.",
     "arranque": {
@@ -1350,7 +2094,7 @@ const CURSO = [
          "puntos": [
           "Cuando muchos lo han probado y lo cuentan con detalle",
           "Cuando cada uno lo ha comprobado por su cuenta",
-          "Cuando la mayoría son expertos que miraron pruebas (el consenso, sesión 7)"
+          "Cuando la mayoría son expertos que miraron pruebas (el consenso, sesión 12)"
          ]
         }
        }
@@ -1418,13 +2162,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la apelación a la mayoría?"
+        "pregunta": "Escribe F (falacia ad populum) o P (pista razonable): a) «Tiene diez millones de \"me gusta\": es verdad». b) «2.000 personas comieron allí y lo cuentan». c) «Todos copian: no está mal». d) «Casi todos los médicos lo recomiendan»."
        },
        {
-        "pregunta": "Pon un ejemplo de prueba social en tu vida (instituto, redes, compras…)."
+        "pregunta": "Completa: La prueba ______ es copiar lo que hacen los demás cuando no sabemos qué hacer. Que muchos hagan algo puede ser una ______, pero no una prueba."
        },
        {
-        "pregunta": "Un chico dice: «Todos mis amigos copian en los exámenes, así que no está mal». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Un ejemplo tuyo de prueba social. Modelo: «Vi ese vídeo porque tenía muchas visitas». El tuyo: ______ porque ______. 3b) Un chico dice: «Todos mis amigos copian, así que no está mal». Rodea: es una buena razón / es ad populum."
        }
       ]
      },
@@ -1433,7 +2177,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 7) Escribe las cuatro cosas que hay que mirar antes de fiarse de un experto."
+        "pregunta": "(Repaso de la sesión 12) Escribe 1 (campo), 2 (consenso), 3 (intereses) o 4 (pruebas): a) Un futbolista habla de medicina. b) Cobra por anunciarlo. c) «Porque lo digo yo»."
        }
       ]
      },
@@ -1442,14 +2186,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Una lámina muestra una cola larguísima delante de una puerta sin cartel. Una chica pregunta al último: «¿Para qué es la cola?». Él contesta: «No lo sé, pero si hay tanta gente, será algo bueno». ¿Qué le pasa? ¿Es una buena razón?"
+        "pregunta": "Una cola larguísima ante una puerta sin cartel. El último dice: «No sé para qué es, pero si hay tanta gente, será algo bueno». Di qué le pasa y si es una buena razón."
        }
       ]
      }
     ]
    },
    {
-    "n": 10,
+    "n": 15,
     "titulo": "Obedecer y seguir al grupo",
     "idea": "Los experimentos de Asch y Milgram muestran que el grupo y la autoridad pueden hacernos actuar contra lo que pensamos.",
     "arranque": {
@@ -1467,7 +2211,7 @@ const CURSO = [
         "puntos": [
          "La estudió el psicólogo **Solomon Asch**, en Estados Unidos",
          "Pasa aunque el grupo esté equivocado",
-         "Recuerda la sesión 9: la prueba social"
+         "Recuerda la sesión 14: la prueba social"
         ]
        },
        {
@@ -1493,7 +2237,7 @@ const CURSO = [
         "puntos": [
          "Obedecer normas justas es necesario para convivir",
          "El problema es obedecer **sin pensar**",
-         "Recuerda la sesión 6: autoridad por poder"
+         "Recuerda la sesión 11: autoridad por poder"
         ]
        },
        {
@@ -1589,13 +2333,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la conformidad?"
+        "pregunta": "Escribe C (conformidad) u O (obediencia): a) Me río de un chiste que no me hace gracia. b) El líder del clan: «Échale, te lo ordeno». c) Doy «me gusta» porque todos lo dan. d) La capitana lo manda y nadie pregunta."
        },
        {
-        "pregunta": "Pon un ejemplo de conformidad en el instituto o en las redes."
+        "pregunta": "Completa: La ______ es cambiar lo que decimos o hacemos para coincidir con el grupo. En el experimento de las líneas, con un solo ______ casi todos resistían."
        },
        {
-        "pregunta": "El líder del clan de un videojuego le escribe a una chica: «Échale del grupo, te lo ordeno». Ella no quiere, pero lo hace. ¿Se parece más al experimento de las líneas (seguir al grupo) o al de las descargas (obedecer)? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Un ejemplo tuyo de conformidad. Modelo: «Me reí del chiste porque se reían todos». El tuyo: ______ porque ______. 3b) El líder del clan ordena a una chica: «Échale del grupo». Ella no quiere, pero lo hace. Rodea: conformidad / obediencia."
        }
       ]
      },
@@ -1604,7 +2348,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 6) ¿Qué diferencia hay entre obedecer al árbitro y creer a la mecánica?"
+        "pregunta": "(Repaso de la sesión 13) Escribe 1 (el famoso), 2 (la bata blanca) o 3 («los expertos dicen»): a) Un cantante anuncia vitaminas. b) «Los expertos lo confirman». c) Un actor vestido de médico."
        }
       ]
      },
@@ -1613,15 +2357,15 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Una lámina muestra una clase en la que todos entrecierran los ojos y dicen: «No se ve nada en la pantalla». Una alumna nueva la ve perfectamente, pero empieza a entrecerrar los ojos también. ¿Qué experimento te recuerda? ¿Qué podría hacer ella? (Alternativa para otra semana: En el cine, los amigos de una chica dicen que la pantalla se ve borrosa. Ella la ve perfectamente, pero empieza a decir que sí, que se ve mal. ¿Qué experimento te recuerda? ¿Qué podría hacer ella?)"
+        "pregunta": "Toda la clase dice: «No se ve nada en la pantalla». Una alumna nueva la ve bien, pero empieza a decir que no. Di qué experimento te recuerda y qué podría hacer ella."
        }
       ]
      }
     ]
    },
    {
-    "n": 11,
-    "titulo": "Repaso y examen de la unidad 2",
+    "n": 16,
+    "titulo": "Repaso y examen de la unidad 4",
     "idea": "Repasamos la autoridad por poder y por saber, cuándo fiarse de un experto, las falacias de autoridad y ad populum, y Asch y Milgram.",
     "arranque": {
      "texto": "Cinco sesiones sobre a quién hacemos caso y por qué.",
@@ -1633,7 +2377,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "tabla",
-        "titulo": "Dos tipos de autoridad (sesión 6)",
+        "titulo": "Dos tipos de autoridad (sesión 11)",
         "cabecera": [
          "",
          "Por poder",
@@ -1659,7 +2403,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Cuatro preguntas a un experto (sesión 7)",
+        "titulo": "Cuatro preguntas a un experto (sesión 12)",
         "cabecera": [
          "Mira…",
          "Pregunta"
@@ -1685,7 +2429,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Dos falacias (sesiones 8 y 9)",
+        "titulo": "Dos falacias (sesiones 13 y 14)",
         "cabecera": [
          "Falacia",
          "Qué dice",
@@ -1706,7 +2450,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Asch y Milgram (sesión 10)",
+        "titulo": "Asch y Milgram (sesión 15)",
         "cabecera": [
          "",
          "Asch",
@@ -1782,22 +2526,22 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "(Sesión 6) Escribe un ejemplo de autoridad por poder y otro de autoridad por saber."
+        "pregunta": "Escribe P (autoridad por poder) o S (autoridad por saber): a) El árbitro en el partido. b) La mecánica en su taller. c) La médica en su consulta."
        },
        {
-        "pregunta": "(Sesión 7) ¿Qué es el consenso de los expertos?"
+        "pregunta": "Completa: Antes de fiarme de un experto miro su campo, el ______, sus intereses y sus ______."
        },
        {
-        "pregunta": "(Sesión 8) Un chico: «Esta crema quita los granos: la anuncia un actor vestido de médico». ¿Qué falacia es y qué truco usa?"
+        "pregunta": "«Esta crema quita los granos: la anuncia un actor vestido de médico». Rodea el truco: el famoso / la bata blanca / «los expertos dicen»."
        },
        {
-        "pregunta": "(Sesión 9) Una chica: «Si esta canción tiene mil millones de visitas, su letra tiene que ser verdad». ¿Qué falacia es?"
+        "pregunta": "«Esta canción tiene mil millones de visitas: su letra tiene que ser verdad». Rodea lo que es: falacia de autoridad / ad populum / una buena razón."
        },
        {
-        "pregunta": "(Sesión 10) Explica en dos o tres frases el experimento de las líneas y su resultado."
+        "pregunta": "Completa: En el experimento de las líneas, los compañeros eran ______. Con un solo ______ que decía la verdad, casi todos resistían."
        },
        {
-        "pregunta": "(Sesión 10) En el experimento de las descargas, ¿quién era el «alumno»? ¿Eran de verdad las descargas? ¿Por qué se critica?"
+        "pregunta": "La capitana manda a un chico: «No le pases el balón a la nueva». Él no quiere, pero lo hace. Rodea (conformidad / obediencia) y completa: Es ______ porque ______."
        }
       ]
      },
@@ -1806,10 +2550,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 3) «Lo hago porque siempre se ha hecho así.» ¿Qué camino de creencia es? ¿Es una razón?"
+        "pregunta": "(Repaso de la sesión 8) «Lo hago porque siempre se ha hecho así». Rodea el camino (costumbre / grupo / autoridad / emoción) y explica si es una buena razón."
        },
        {
-        "pregunta": "(Repaso de la sesión 4) Un mensaje dice: «Solo quedan 3 entradas. Compra ya». ¿Convence o manipula? ¿Por qué?"
+        "pregunta": "(Repaso de la sesión 9) Un mensaje dice: «Solo quedan 3 entradas. Compra ya». Rodea (convence / manipula) y explica por qué."
        }
       ]
      },
@@ -1818,7 +2562,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "En el grupo del equipo de una chica, un youtuber famoso dice en un vídeo que beber mucha agua antes del examen sube la nota. Todo el equipo lo comparte y dice: «Si lo dice él y lo hace todo el mundo, será verdad». ¿Qué ideas de la unidad ves? ¿Qué podría hacer esa chica?"
+        "pregunta": "En un vídeo, un youtuber famoso dice que beber mucha agua antes del examen sube la nota. Todo el equipo de una chica lo comparte: «Si lo dice él y lo hace todo el mundo, será verdad». Analízalo con lo que has aprendido en la unidad."
        }
       ]
      }
@@ -1828,12 +2572,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 3,
+  "unidad": 5,
   "titulo": "Argumentar",
   "trimestre": "1.er trimestre · Razonar",
   "sesiones": [
    {
-    "n": 12,
+    "n": 17,
     "titulo": "Hacer buenas preguntas",
     "idea": "Las preguntas cerradas piden un dato; las abiertas piden explicar. «¿Cómo lo sabes?» pide la fuente y las razones.",
     "arranque": {
@@ -1979,13 +2723,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es una pregunta abierta?"
+        "pregunta": "Escribe C (cerrada) o A (abierta): a) «¿Has traído el libro?». b) «¿Cómo lo sabes?». c) «¿A qué hora sale el autobús?». d) «¿Qué te ha parecido la película?»."
        },
        {
-        "pregunta": "Convierte en abierta esta pregunta cerrada: «¿Te gusta el fútbol?»."
+        "pregunta": "Completa: Una pregunta ______ se contesta con sí, no o un dato corto. «¿Cómo lo sabes?» pide la ______ y las razones."
        },
        {
-        "pregunta": "¿Abierta o cerrada? a) «¿Has traído el libro?». b) «¿Cómo lo sabes?». c) «¿A qué hora sale el autobús?»."
+        "pregunta": "Haz una: 3a) Convierte en abierta una pregunta cerrada. Modelo: «¿Te gusta el fútbol?» → «¿Qué te gusta del fútbol?». La tuya: «¿Te lo has pasado bien?» → ______. 3b) Rodea la pregunta abierta: «¿Es buena esa serie?» / «¿Por qué te gusta esa serie?»."
        }
       ]
      },
@@ -1994,7 +2738,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 2) ¿Hecho, gusto u opinión? «El museo Guggenheim de Bilbao abrió en 1997». ¿Por qué?"
+        "pregunta": "(Repaso de la sesión 7) ¿Hecho, gusto u opinión? «El museo Guggenheim de Bilbao abrió en 1997». ¿Por qué?"
        }
       ]
      },
@@ -2010,7 +2754,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 13,
+    "n": 18,
     "titulo": "¿Qué es un argumento?",
     "idea": "Un argumento es una conclusión apoyada en premisas; palabras como «porque» o «por tanto» ayudan a encontrar cada parte.",
     "arranque": {
@@ -2152,13 +2896,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es un argumento?"
+        "pregunta": "Escribe A (argumento) o N (no lo es): a) «¡Cállate ya!». b) «Ven al cine hoy: mañana quitan la peli». c) «El fútbol es lo mejor». d) «Paró tres penaltis, así que debería jugar de portera»."
        },
        {
-        "pregunta": "Escribe un argumento corto que use el indicador «por tanto»."
+        "pregunta": "Completa: Un argumento es una ______ apoyada en una o más premisas. Las premisas son las ______ que doy para que la aceptes."
        },
        {
-        "pregunta": "Escribe cuál es la premisa y cuál la conclusión: «Como mañana hay examen, hoy no voy al entrenamiento»."
+        "pregunta": "Haz una: 3a) Escribe un argumento tuyo. Modelo: «Deberíamos cenar pizza porque es el cumpleaños de mi hermana». El tuyo: ______ porque ______. 3b) Rodea la conclusión: «Como mañana hay examen, hoy no voy al entrenamiento»."
        }
       ]
      },
@@ -2167,7 +2911,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 12) ¿Qué diferencia hay entre una pregunta cerrada y una abierta? Pon un ejemplo de cada."
+        "pregunta": "(Repaso de la sesión 9) Escribe C (convence) o M (manipula): a) «La batería dura dos días». b) «¡Corre! Quedan 2 unidades». c) «Puedes devolverlo en 30 días»."
        }
       ]
      },
@@ -2183,7 +2927,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 14,
+    "n": 19,
     "titulo": "Reconstruir argumentos",
     "idea": "Reconstruir un argumento es escribirlo ordenado, quitar lo que sobra y descubrir las premisas ocultas que no se dicen.",
     "arranque": {
@@ -2313,13 +3057,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es una premisa oculta?"
+        "pregunta": "Escribe a o b: ¿cuál es la premisa oculta de «Hoy no hay entrenamiento: el campo está inundado»? a) En Bilbao llueve mucho. b) En un campo inundado no se puede entrenar."
        },
        {
-        "pregunta": "Escribe un argumento corto que tenga una premisa oculta, y di cuál es."
+        "pregunta": "Completa: Reconstruir un argumento es escribirlo ordenado: premisas arriba y ______ abajo. Una premisa ______ no se dice, pero hace falta para llegar a la conclusión."
        },
        {
-        "pregunta": "¿Cuál es la premisa oculta? «Un chico tiene que saber mucho de ordenadores: se pasa el día jugando a videojuegos»."
+        "pregunta": "Haz una: 3a) Escribe la premisa oculta. Modelo: «No puede ser portero: lleva gafas» → «quien lleva gafas no puede ser portero». La tuya: «Sabe mucho de ordenadores: juega todo el día» → ______. 3b) Rodea lo que sobra: «Tío, en serio, trae la autorización, que sin ella no subes al autobús»."
        }
       ]
      },
@@ -2328,7 +3072,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 12) Convierte en abierta esta pregunta cerrada: «¿Te ha gustado el libro?»."
+        "pregunta": "(Repaso de la sesión 17) Convierte en abierta esta pregunta cerrada: «¿Te ha gustado el libro?»."
        }
       ]
      },
@@ -2344,7 +3088,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 15,
+    "n": 20,
     "titulo": "Buenas razones",
     "idea": "Una buena razón pasa tres preguntas: ¿es verdad?, ¿viene a cuento?, ¿es suficiente? Si falla una, no sirve para esa conclusión.",
     "arranque": {
@@ -2482,13 +3226,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Escribe las tres preguntas para saber si una razón es buena."
+        "pregunta": "Escribe qué pregunta falla, 1 (¿es verdad?), 2 (¿viene a cuento?) o 3 (¿es suficiente?): a) «Con cuatro horas de sueño tienes de sobra». b) «Debe ser delegado: es el más alto». c) «Ese restaurante es malísimo: una vez me sirvieron la sopa fría»."
        },
        {
-        "pregunta": "Escribe un argumento con una razón que sea verdad, pero que no venga a cuento."
+        "pregunta": "Completa: Una buena razón pasa tres preguntas: ¿es ______?, ¿viene a ______?, ¿es suficiente?"
        },
        {
-        "pregunta": "¿Qué pregunta falla? «Ese restaurante es malísimo: una vez me sirvieron la sopa fría»."
+        "pregunta": "Haz una: 3a) Escribe una buena razón. Modelo: «Hoy no pongas deberes porque mañana tenemos examen». La tuya: «Debería ser el capitán porque ______». 3b) Rodea la que no es una razón: «Vótame o no te paso los apuntes» / «Vótame porque escucho a todos»."
        }
       ]
      },
@@ -2497,7 +3241,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 13) Escribe dos indicadores de conclusión."
+        "pregunta": "(Repaso de la sesión 18) Escribe P (va antes de una premisa) o C (antes de una conclusión): a) «porque». b) «por tanto». c) «así que». d) «ya que»."
        }
       ]
      },
@@ -2513,7 +3257,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 16,
+    "n": 21,
     "titulo": "Deducción e inducción",
     "idea": "En una deducción bien hecha, la conclusión es segura si las premisas son verdad; en una inducción, solo es probable.",
     "arranque": {
@@ -2605,7 +3349,7 @@ const CURSO = [
          "Era una **inducción**: muchos casos vistos y una conclusión general.",
          "Muchísimos casos no la hacían segura.",
          "Bastó ver cisnes negros para tumbarla.",
-         "Conclusión: una inducción puede fallar, aunque tenga muchos casos. Lo veremos en la sesión 17."
+         "Conclusión: una inducción puede fallar, aunque tenga muchos casos. Lo veremos en la sesión 22."
         ]
        },
        {
@@ -2659,13 +3403,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué diferencia hay entre una deducción y una inducción?"
+        "pregunta": "Escribe D (deducción) o I (inducción): a) «Todos los triángulos tienen tres lados. Esto es un triángulo: tiene tres lados». b) «Diez veces fui al dentista y esperé. La próxima también»."
        },
        {
-        "pregunta": "Escribe un ejemplo de inducción de tu vida diaria."
+        "pregunta": "Completa: En una deducción bien hecha, si las premisas son verdad, la conclusión es ______. En una inducción, la conclusión solo es ______."
        },
        {
-        "pregunta": "¿Deducción o inducción? «Todos los triángulos tienen tres lados. Esta figura es un triángulo. Por tanto, tiene tres lados»."
+        "pregunta": "Haz una: 3a) Escribe una inducción tuya: ______; por tanto, ______. 3b) Rodea: «La pizza siempre llega fría; hoy también» es una conclusión segura / probable."
        }
       ]
      },
@@ -2674,7 +3418,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 14) ¿Qué es reconstruir un argumento?"
+        "pregunta": "(Repaso de la sesión 19) «No puede ser el portero: lleva gafas». Escribe P1, O (premisa oculta) o C: a) Lleva gafas. b) Quien lleva gafas no puede ser portero."
        }
       ]
      },
@@ -2690,7 +3434,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 17,
+    "n": 22,
     "titulo": "Ejemplos, contraejemplos y analogías",
     "idea": "Los ejemplos apoyan una idea, un solo contraejemplo basta para tumbar un «todos» y una analogía compara dos cosas parecidas.",
     "arranque": {
@@ -2708,7 +3452,7 @@ const CURSO = [
         "puntos": [
          "Ayuda a entender",
          "Muchos ejemplos hacen una idea más probable",
-         "Pero no demuestran un «todos» (sesión 16)"
+         "Pero no demuestran un «todos» (sesión 21)"
         ]
        },
        {
@@ -2810,13 +3554,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es un contraejemplo?"
+        "pregunta": "Escribe E (ejemplo), C (contraejemplo) o A (analogía): a) «Todos los gatos odian el agua». «Pues el mío nada». b) «El casco protege en la bici: también protegerá en el patinete». c) «Hacer deporte sienta bien: yo duermo mejor»."
        },
        {
-        "pregunta": "Escribe un contraejemplo para: «Todos los deportes se juegan con balón»."
+        "pregunta": "Completa: Un ______ es un caso que va en contra de una afirmación general. Para tumbar un «todos», ______ uno."
        },
        {
-        "pregunta": "¿Ejemplo, contraejemplo o analogía? «Estudiar solo el día antes del examen es como regar una planta solo el día que la vas a enseñar»."
+        "pregunta": "Haz una: 3a) Escribe un contraejemplo de «Todos los deportes se juegan con balón»: ______. 3b) Rodea la frase que un solo caso sí puede tumbar: «Nadie de mi clase lee» / «A los perros les suele gustar pasear»."
        }
       ]
      },
@@ -2825,7 +3569,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 15) Un chico dice: «Tienes que prestarme la bici, porque si no, no te invito a mi cumple». ¿Es una buena razón? ¿Qué es?"
+        "pregunta": "(Repaso de la sesión 20) «Préstame la bici o no te invito a mi cumple». Rodea lo que es: una buena razón / una amenaza / un gusto."
        }
       ]
      },
@@ -2841,8 +3585,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 18,
-    "titulo": "Repaso y examen de la unidad 3",
+    "n": 23,
+    "titulo": "Repaso y examen de la unidad 5",
     "idea": "Repasamos la unidad: qué es un argumento, cómo reconstruirlo, las tres preguntas, deducción e inducción, y contraejemplos y analogías.",
     "arranque": {
      "texto": "Un argumento es como una silla: la conclusión es el asiento y las premisas son las patas.",
@@ -2854,7 +3598,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "concepto",
-        "titulo": "Sesión 13 · ¿Qué es un argumento?",
+        "titulo": "Sesión 18 · ¿Qué es un argumento?",
         "texto": "Un argumento es una **conclusión** apoyada en **premisas** (razones).",
         "puntos": [
          "Antes de premisa: «porque», «ya que», «como»",
@@ -2864,7 +3608,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Sesión 14 · Reconstruir argumentos",
+        "titulo": "Sesión 19 · Reconstruir argumentos",
         "puntos": [
          "1. Busca la conclusión",
          "2. Busca las premisas",
@@ -2874,7 +3618,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 15 · Buenas razones",
+        "titulo": "Sesión 20 · Buenas razones",
         "cabecera": [
          "Pregunta",
          "Si falla…",
@@ -2900,7 +3644,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 16 · Deducción e inducción",
+        "titulo": "Sesión 21 · Deducción e inducción",
         "cabecera": [
          "Tipo",
          "Conclusión",
@@ -2921,7 +3665,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 17 · Ejemplos, contraejemplos y analogías",
+        "titulo": "Sesión 22 · Ejemplos, contraejemplos y analogías",
         "cabecera": [
          "Herramienta",
          "Qué hace"
@@ -2983,22 +3727,22 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Escribe cuál es la premisa y cuál la conclusión: «Me llevo el paraguas, porque el cielo está muy negro»."
+        "pregunta": "«Me llevo el paraguas, porque el cielo está muy negro». Escribe P (premisa) o C (conclusión): a) Me llevo el paraguas. b) El cielo está muy negro."
        },
        {
-        "pregunta": "¿Cuál es la premisa oculta? «Una chica no puede jugar bien al baloncesto: es bajita»."
+        "pregunta": "Completa: Una buena razón pasa tres preguntas: ¿es ______?, ¿viene a ______?, ¿es suficiente?"
        },
        {
-        "pregunta": "Escribe las tres preguntas para saber si una razón es buena."
+        "pregunta": "«Tiene que ser buena persona: tiene un perro muy bonito». Rodea la pregunta que falla: ¿es verdad? / ¿viene a cuento? / ¿es suficiente?"
        },
        {
-        "pregunta": "¿Qué pregunta falla? «Tiene que ser buena persona: tiene un perro muy bonito»."
-       },
-       {
-        "pregunta": "¿Deducción o inducción? «Los tres últimos años ha llovido en Aste Nagusia. Este año también lloverá»."
+        "pregunta": "«Los tres últimos años ha llovido en Aste Nagusia. Este año también lloverá». Rodea: es una deducción / inducción; su conclusión es segura / probable."
        },
        {
         "pregunta": "Escribe un contraejemplo para: «Todos los animales que vuelan son pájaros»."
+       },
+       {
+        "pregunta": "«Una chica no puede jugar bien al baloncesto: es bajita». Rodea la premisa oculta: las personas bajitas no pueden jugar bien / el baloncesto es difícil / ella no entrena nunca."
        }
       ]
      },
@@ -3007,10 +3751,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 2) ¿Hecho, gusto u opinión? a) «San Mamés está en Bilbao». b) «Me encanta ir a San Mamés». c) «Habría que bajar el precio de las entradas»."
+        "pregunta": "(Repaso de la sesión 7) Escribe H (hecho), G (gusto) u O (opinión): a) «San Mamés está en Bilbao». b) «Me encanta ir a San Mamés». c) «Habría que bajar el precio de las entradas»."
        },
        {
-        "pregunta": "(Repaso de la sesión 9) «Todo el mundo lo hace, así que estará bien.» ¿Qué falacia es?"
+        "pregunta": "(Repaso de la sesión 14) «Todo el mundo lo hace, así que estará bien». Rodea (falacia de autoridad / ad populum) y explica por qué no es una buena razón."
        }
       ]
      },
@@ -3029,12 +3773,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 4,
+  "unidad": 6,
   "titulo": "Falacias I: atacar, desviar, emocionar",
   "trimestre": "1.er trimestre · Razonar",
   "sesiones": [
    {
-    "n": 19,
+    "n": 24,
     "titulo": "¿Qué es una falacia?",
     "idea": "Una falacia es un argumento que parece bueno pero no lo es: sus razones no sostienen la conclusión.",
     "arranque": {
@@ -3057,7 +3801,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "¿Dónde falla una falacia? (sesión 15)",
+        "titulo": "¿Dónde falla una falacia? (sesión 20)",
         "cabecera": [
          "Pregunta",
          "Si falla…"
@@ -3164,13 +3908,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Explica con tus palabras qué es una falacia."
+        "pregunta": "Escribe F (falacia) o N (no es una falacia): a) «El batido es el mejor: lo toma un futbolista famoso». b) «Me llevo el paraguas: la app da un 90 % de lluvia». c) «Bilbao es la capital de Francia»."
        },
        {
-        "pregunta": "Escribe un ejemplo de falacia que hayas oído en un anuncio, en casa o en redes."
+        "pregunta": "Completa: Una falacia es un argumento que ______ bueno, pero no lo es: sus razones no sostienen la ______."
        },
        {
-        "pregunta": "Una chica dice: «No me gusta tu opinión, así que es una falacia». ¿Tiene razón? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Escribe una falacia que hayas oído en un anuncio, en casa o en redes: ______. 3b) Una chica dice: «No me gusta tu opinión, así que es una falacia». Rodea: tiene razón / no tiene razón."
        }
       ]
      },
@@ -3179,7 +3923,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 13) ¿Qué es la conclusión de un argumento? Escribe una palabra que suela ir delante de ella."
+        "pregunta": "(Repaso de la sesión 21) Escribe D (deducción) o I (inducción): a) «Llovió tres años en fiestas: este también lloverá». b) «Es un triángulo: tiene tres lados»."
        }
       ]
      },
@@ -3195,7 +3939,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 20,
+    "n": 25,
     "titulo": "Ataque a la persona",
     "idea": "Atacar a quien habla, o decirle que él también lo hace, no demuestra que su idea sea falsa.",
     "arranque": {
@@ -3338,13 +4082,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es el ataque a la persona?"
+        "pregunta": "Escribe P (ataque a la persona), T («tú también») o V (viene a cuento): a) «No le hagas caso, es un friki». b) «Pues tú también llegas tarde, así que calla». c) «Lo vende él: pidamos pruebas»."
        },
        {
-        "pregunta": "Escribe un ejemplo de «tú también» que pueda pasar en casa o en el instituto."
+        "pregunta": "Completa: El ataque a la persona habla de quien lo dice, no de la ______. Que alguien no cumpla un consejo no lo hace ______."
        },
        {
-        "pregunta": "Un chico propone jugar al baloncesto en el recreo. Una chica: «Tú no opinas, que llegaste al equipo la semana pasada». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Un chico propone jugar al baloncesto en el recreo. Una chica: «Tú no opinas, que eres nuevo». Contesta tú a la idea: «Me parece ______ porque ______». 3b) Rodea el «tú también»: «Pues tú también lo haces» / «Eres un crío, qué sabrás»."
        }
       ]
      },
@@ -3353,7 +4097,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 17) ¿Qué es un contraejemplo? ¿Para qué sirve?"
+        "pregunta": "(Repaso de la sesión 22) Escribe E (ejemplo), C (contraejemplo) o A (analogía): a) «¿Todos los gatos odian el agua? El mío nada». b) «El casco protege en la bici: también en el patinete»."
        }
       ]
      },
@@ -3362,14 +4106,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Una lámina: un chico tiene una gran mancha de kétchup en la camiseta y le dice a su hermana: «Come con cuidado, que te vas a manchar». Ella contesta: «¡Mira quién habla!». ¿Qué falacia usa ella? ¿Es malo el consejo del chico? (Alternativa para otra semana: el chico llega tarde a todas partes. Le dice a su hermana: «Sal con tiempo, que vas a llegar tarde». Ella: «¡Mira quién habla!». ¿Qué falacia usa ella? ¿Es malo el consejo del chico?)"
+        "pregunta": "Un chico con una gran mancha de kétchup en la camiseta le dice a su hermana: «Come con cuidado, que te vas a manchar». Ella contesta: «¡Mira quién habla!». Di qué falacia usa ella y si es malo el consejo del chico."
        }
       ]
      }
     ]
    },
    {
-    "n": 21,
+    "n": 26,
     "titulo": "El hombre de paja",
     "idea": "El hombre de paja deforma la idea del otro para atacar una versión más fácil de tumbar.",
     "arranque": {
@@ -3510,13 +4254,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la falacia del hombre de paja?"
+        "pregunta": "Escribe P (hombre de paja) o R (resumen justo): a) «Tenía demasiados anuncios». «O sea, que los creadores deberían trabajar gratis». b) «Los viernes, deberes cortos». «Propones menos deberes el fin de semana»."
        },
        {
-        "pregunta": "Inventa un ejemplo: escribe lo que dice alguien y cómo lo deformaría otra persona."
+        "pregunta": "Completa: El hombre de paja consiste en ______ la idea del otro para atacarla más fácil. Pregunta que lo desmonta: ¿es eso ______ lo que he dicho?"
        },
        {
-        "pregunta": "Una chica: «Deberíamos entrenar un día más a la semana». Un chico: «Tú lo que quieres es que no tengamos vida fuera del fútbol». ¿Qué falacia usa el chico? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Fabrica un muñeco de paja. Modelo: «Me gusta el reguetón» → «O sea, que odias el resto de la música». El tuyo: «Hoy no salgo, estoy cansada» → ______. 3b) Una chica: «Deberíamos entrenar un día más». Un chico: «Tú quieres que no tengamos vida». Rodea lo que hace él: exagera / resume bien."
        }
       ]
      },
@@ -3525,7 +4269,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 19) Una falacia puede tener una conclusión verdadera. Explica qué quiere decir esto."
+        "pregunta": "(Repaso de la sesión 24) Escribe F (falacia) o N (no lo es): a) «El batido es el mejor: lo toma un futbolista famoso». b) «Bilbao es la capital de Francia»."
        }
       ]
      },
@@ -3534,14 +4278,14 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Una lámina: un chico da golpes a un espantapájaros con un cartel que dice «Una chica quiere prohibir el fútbol en el patio». Esa chica solo había dicho: «Podríamos dejar media pista para otros juegos». ¿Qué representa el espantapájaros? ¿Por qué el chico gana tan fácil?"
+        "pregunta": "Una chica dice: «Podríamos dejar media pista para otros juegos». Un chico cuenta a todos: «Quiere prohibir el fútbol en el patio», y todos se ponen en contra. Di qué ha hecho el chico y por qué gana tan fácil."
        }
       ]
      }
     ]
    },
    {
-    "n": 22,
+    "n": 27,
     "titulo": "Apelar a las emociones",
     "idea": "Las emociones importan y a veces son razones; la falacia es asustar o dar pena en lugar de dar razones.",
     "arranque": {
@@ -3687,13 +4431,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la apelación al miedo?"
+        "pregunta": "Escribe M (miedo), P (pena) o N (no es falacia): a) «Sin esta funda, perderás todas tus fotos». b) «Apruébame, que si no me castigan». c) «Lleva casco: en una caída protege la cabeza»."
        },
        {
-        "pregunta": "Escribe un ejemplo de apelación a la pena que se pueda oír en el instituto."
+        "pregunta": "Completa: La apelación al miedo intenta convencer ______. Las emociones valen si ______ a las razones, no si las sustituyen."
        },
        {
-        "pregunta": "Anuncio: «Cada día sin nuestra alarma, tu casa está en peligro. ¿Vas a arriesgarte?». ¿Qué falacia es? ¿Qué pregunta la desmonta?"
+        "pregunta": "Haz una: 3a) Escribe una apelación a la pena que se pueda oír en el instituto: ______. 3b) Anuncio: «Cada día sin nuestra alarma, tu casa está en peligro». Rodea la pregunta que lo desmonta: ¿ese peligro es real? / ¿quién lo dice?"
        }
       ]
      },
@@ -3702,7 +4446,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 20) Un chico responde a una idea de una chica: «Qué sabrás tú, si eres la más pequeña de la cuadrilla». ¿Qué falacia es?"
+        "pregunta": "(Repaso de la sesión 25) Escribe P (ataque a la persona) o T («tú también»): a) «Qué sabrás tú, si eres la más pequeña». b) «Pues tú también lo haces»."
        }
       ]
      },
@@ -3718,7 +4462,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 23,
+    "n": 28,
     "titulo": "La pista falsa",
     "idea": "La pista falsa cambia de tema para no responder, y la discusión acaba lejos de la pregunta.",
     "arranque": {
@@ -3802,11 +4546,11 @@ const CURSO = [
         ],
         "filas": [
          [
-          "Ataque a la persona (sesión 20)",
+          "Ataque a la persona (sesión 25)",
           "Cambia el tema **a la persona**"
          ],
          [
-          "Hombre de paja (sesión 21)",
+          "Hombre de paja (sesión 26)",
           "Cambia **la idea** por otra peor"
          ],
          [
@@ -3841,13 +4585,13 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la falacia de la pista falsa?"
+        "pregunta": "Escribe F (pista falsa) o R (responde): a) «¿Quién ha roto el vaso?». «¡Mira, está nevando!». b) «¿A qué hora vuelves?». «A las ocho»."
        },
        {
-        "pregunta": "Escribe un diálogo corto (pregunta y respuesta) en el que alguien use una pista falsa."
+        "pregunta": "Completa: La pista falsa consiste en cambiar de ______ para no responder. Pregunta que la desmonta: ¿qué tiene que ______ esto con lo que hablábamos?"
        },
        {
-        "pregunta": "Tutora: «¿Por qué no has entregado el trabajo?». Un chico: «¿Sabía que en otros institutos no mandan trabajos?». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Haz una: 3a) Escribe una pista falsa: «¿Has hecho los deberes?» → ______. 3b) Tutora: «¿Por qué no has entregado el trabajo?». Un chico: «En otros institutos no mandan trabajos». Rodea: responde / cambia de tema."
        }
       ]
      },
@@ -3856,7 +4600,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 21) ¿Qué pregunta desmonta el hombre de paja?"
+        "pregunta": "(Repaso de la sesión 26) Alguien propone recoger el aula entre todos. Rodea el hombre de paja: «Tú calla, que eres nueva» / «O sea, que quieres que seamos los criados»."
        }
       ]
      },
@@ -3872,8 +4616,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 24,
-    "titulo": "Repaso y examen de la unidad 4",
+    "n": 29,
+    "titulo": "Repaso y examen de la unidad 6",
     "idea": "Repasamos qué es una falacia y las que atacan a la persona, deforman la idea, desvían el tema o usan emociones.",
     "arranque": {
      "texto": "«Tú no opinas, que siempre llegas tarde. Además, si no me das la razón, te quedas sin amigos. Y, por cierto, ¿has visto el partido?»",
@@ -3885,7 +4629,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "concepto",
-        "titulo": "Falacia (sesión 19)",
+        "titulo": "Falacia (sesión 24)",
         "texto": "Un argumento que parece bueno, pero no lo es: sus razones no sostienen la conclusión.",
         "puntos": [
          "Suele fallar: ¿viene a cuento? o ¿es suficiente?",
@@ -3894,7 +4638,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Atacar y deformar (sesiones 20 y 21)",
+        "titulo": "Atacar y deformar (sesiones 25 y 26)",
         "cabecera": [
          "Falacia",
          "El truco",
@@ -3920,7 +4664,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Emocionar y desviar (sesiones 22 y 23)",
+        "titulo": "Emocionar y desviar (sesiones 27 y 28)",
         "cabecera": [
          "Falacia",
          "El truco",
@@ -4018,22 +4762,22 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es una falacia?"
+        "pregunta": "Completa: Una falacia es un argumento que parece ______, pero sus razones no sostienen la ______."
        },
        {
-        "pregunta": "Una chica: «No hagas caso a un compañero sobre el reciclaje: si ni siquiera sabe sumar». ¿Qué falacia es?"
+        "pregunta": "«No hagas caso a un compañero sobre el reciclaje: si ni siquiera sabe sumar». Rodea la falacia: ataque a la persona / hombre de paja / pista falsa."
        },
        {
-        "pregunta": "¿Qué es la falacia «tú también»? Pon un ejemplo."
+        "pregunta": "Un chico: «Deberíamos tener menos deberes». Una chica: «Claro, tú quieres no estudiar nunca». Rodea: el chico dijo «menos» / «nunca»; la chica usa un hombre de paja / una pista falsa."
        },
        {
-        "pregunta": "Un chico: «Deberíamos tener menos deberes». Una chica: «Claro, tú quieres no estudiar nunca». ¿Qué falacia usa la chica? ¿Por qué?"
+        "pregunta": "«Entrenador, ponme titular, que si no mi padre me deja sin cumpleaños». Rodea la pregunta que la desmonta: Si quito la pena, ¿qué razón queda? / ¿Es eso lo que he dicho?"
        },
        {
-        "pregunta": "«Entrenador, ponme titular, que si no mi padre me deja sin cumpleaños.» ¿Qué falacia es? ¿Qué pregunta la desmonta?"
+        "pregunta": "«¿Quién ha roto el vaso?». Rodea la respuesta que es una pista falsa: «He sido yo, perdón» / «¡Mira, está nevando!» / «No lo sé, yo no estaba»."
        },
        {
-        "pregunta": "¿Qué es la pista falsa? ¿Qué pregunta la desmonta?"
+        "pregunta": "«No comas tantas chuches». «Pues tú también comes». Rodea: la respuesta contesta al consejo / ataca a quien lo da; el consejo sigue siendo bueno / ya no vale."
        }
       ]
      },
@@ -4042,10 +4786,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 13) Señala la conclusión y el indicador: «Hoy llueve mucho, así que el partido se aplaza»."
+        "pregunta": "(Repaso de la sesión 18) «Hoy llueve mucho, así que el partido se aplaza». Escribe P (premisa) o C (conclusión): a) Hoy llueve mucho. b) El partido se aplaza."
        },
        {
-        "pregunta": "(Repaso de la sesión 2) ¿Qué diferencia hay entre un hecho y una opinión? Pon un ejemplo de cada."
+        "pregunta": "(Repaso de la sesión 7) Rodea: «Bilbao tiene metro» es un hecho / una opinión; «Debería haber más carriles bici» es un hecho / una opinión. Explica en qué se diferencian."
        }
       ]
      },
@@ -4054,7 +4798,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Encuentra dos falacias en este diálogo. Di su nombre y por qué. Una chica: «Deberíamos pedir más fuentes de agua en el patio». Un chico: «O sea, que quieres gastar todo el dinero del instituto en fuentes. Además, tú qué vas a pedir, si nunca bebes agua»."
+        "pregunta": "Una chica: «Deberíamos pedir más fuentes de agua en el patio». Un chico: «O sea, que quieres gastar todo el dinero del instituto en fuentes. Además, tú qué vas a pedir, si nunca bebes agua». Hay dos falacias: di su nombre y por qué."
        }
       ]
      }
@@ -4064,12 +4808,738 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 5,
+  "unidad": 7,
+  "titulo": "Discutir sin trampas",
+  "trimestre": "Dado en clase · octubre",
+  "sesiones": [
+   {
+    "n": 30,
+    "titulo": "Trampas para parecer que tienes razón",
+    "idea": "Hay trucos para ganar una discusión sin tener razón; conocerlos sirve para reconocerlos y no caer.",
+    "arranque": {
+     "texto": "Dos personas discuten. Una va perdiendo. De pronto dice: «¡Pues tú el otro día llegaste tarde!». Todos se ríen y cambian de tema.",
+     "pregunta": "¿Ha ganado la discusión? ¿Tenía razón?"
+    },
+    "bloques": [
+     {
+      "titulo": "Ganar no es tener razón",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Tener razón y parecerlo",
+        "texto": "Se puede **ganar** una discusión sin **tener razón**: basta con hacer trampas.",
+        "puntos": [
+         "El filósofo **Schopenhauer** reunió 38 de esas trampas",
+         "Su libro se llama «El arte de tener razón»",
+         "Sirve para **reconocerlas** y defenderse"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Cuatro trampas muy usadas",
+        "cabecera": [
+         "Trampa",
+         "Qué hace",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Exagerar**",
+          "Lleva lo que dices mucho más lejos",
+          "«O sea, que quieres prohibir todos los móviles»"
+         ],
+         [
+          "**Hacer enfadar**",
+          "Te provoca para que pienses peor",
+          "«¿Te vas a poner a llorar?»"
+         ],
+         [
+          "**Cambiar de tema**",
+          "Salta a otra cosa cuando va perdiendo",
+          "«¿Y tú, que llegaste tarde?»"
+         ],
+         [
+          "**Atacar a la persona**",
+          "Insulta cuando no le quedan razones",
+          "«Tú qué sabrás»"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo defenderse",
+        "puntos": [
+         "**Nombrar** la trampa: «Eso no es lo que he dicho»",
+         "**Volver** al tema: «Estábamos hablando de…»",
+         "No enfadarse: es justo lo que busca",
+         "Pedir una **razón**: «¿Y por qué no tengo razón?»"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Los deberes",
+        "caso": "Una chica: «Creo que hoy hay demasiados deberes». Un chico: «O sea, que según tú no hay que estudiar nunca. Así nos va».",
+        "pasos": [
+         "¿Ha dicho ella que no hay que estudiar nunca? No.",
+         "Él ha cambiado su frase por otra más fácil de atacar.",
+         "Respuesta: «Eso no es lo que he dicho. He dicho que hoy son demasiados».",
+         "Conclusión: es la trampa de exagerar. Se desmonta repitiendo lo que dijiste de verdad."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El grito final",
+        "caso": "Dos chicos discuten quién tiene que recoger. Uno da tres razones. El otro grita: «¡He ganado yo, se acabó!», y se va.",
+        "pasos": [
+         "¿Ha contestado a alguna de las tres razones? No.",
+         "¿Decir «he ganado» es una razón? No.",
+         "Conclusión: es una trampa: proclamarse ganador. Gritar más no es tener razón."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "El que gana siempre",
+        "caso": "Un chico conoce todas las trampas y las usa. Gana todas las discusiones de su cuadrilla. Dice: «Si siempre gano, es que siempre tengo razón».",
+        "pasos": [
+         "Parece lógico: gana siempre.",
+         "Pero gana por las trampas, no por las razones: no sabe si lo que piensa es verdad.",
+         "Y los demás dejan de querer hablar con él.",
+         "Conclusión: no. Ganar con trampas no prueba nada, y quien las usa se queda sin aprender."
+        ],
+        "pregunta": "¿Tiene razón en eso?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Se puede ganar una discusión sin tener razón, haciendo trampas.",
+     "Cuatro trampas: exagerar, hacer enfadar, cambiar de tema y atacar a la persona.",
+     "Defensa: nombrar la trampa, volver al tema y pedir una razón."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Une cada frase con su trampa (exagerar, cambiar de tema, atacar a la persona): a) «Tú cállate, que no tienes ni idea». b) «O sea, que quieres que cierren el instituto». c) «¿Y lo que hiciste tú ayer?»."
+       },
+       {
+        "pregunta": "Completa: Se puede ______ una discusión sin tener ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe qué contestarías a: «O sea, que según tú los profes no sirven para nada». 3b) Rodea la mejor defensa: gritar más / «Eso no es lo que he dicho» / irse."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 6) ¿Qué es pensar críticamente?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una chica: «Creo que deberíamos reciclar más en clase». Un chico: «Claro, y tú vienes en coche todos los días. Además, ¿te vas a enfadar por una botella?». ¿Qué dos trampas usa? ¿Qué le contestarías?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "titulo": "Discutir y negociar",
+    "idea": "Discutir es buscar quién tiene razón con razones; negociar es buscar un acuerdo en el que cada parte cede algo.",
+    "arranque": {
+     "texto": "Dos hermanos y un solo mando. Una quiere jugar; el otro, ver una serie. Llevan diez minutos gritando «¡me toca a mí!».",
+     "pregunta": "¿Tienen que averiguar quién tiene razón o ponerse de acuerdo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Dos cosas distintas",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "Discutir y negociar",
+        "cabecera": [
+         "",
+         "Discutir",
+         "Negociar"
+        ],
+        "filas": [
+         [
+          "**Se busca**",
+          "Saber qué es verdad o mejor",
+          "Un **acuerdo**"
+         ],
+         [
+          "**Se usan**",
+          "**Razones** y pruebas",
+          "Ofertas: doy esto, pido aquello"
+         ],
+         [
+          "**Acaba bien si**",
+          "Entendemos más",
+          "Las dos partes ganan algo"
+         ]
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Negociar",
+        "texto": "Es hablar para llegar a un **acuerdo** cuando cada parte quiere algo distinto.",
+        "puntos": [
+         "Cada parte **cede** algo",
+         "Ayuda preguntar: ¿qué **necesita** el otro de verdad?",
+         "El acuerdo se cumple: se basa en la **confianza**"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Negociar bien y negociar con trampa",
+        "izq": {
+         "titulo": "Con trampa",
+         "puntos": [
+          "Mentir sobre lo que tengo",
+          "Amenazar",
+          "Prometer lo que no voy a cumplir"
+         ]
+        },
+        "der": {
+         "titulo": "Bien",
+         "puntos": [
+          "Decir la verdad",
+          "Escuchar lo que el otro necesita",
+          "Cumplir lo acordado"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El mando",
+        "caso": "Los dos hermanos hablan: ella quiere acabar una partida de veinte minutos; él, ver un capítulo que puede ver más tarde. Acuerdan: primero la partida, luego la serie.",
+        "pasos": [
+         "¿Han averiguado quién tenía razón? No hacía falta.",
+         "¿Qué ha cedido cada uno? Él espera; ella se limita a veinte minutos.",
+         "Conclusión: han negociado. Los dos consiguen algo de lo que querían."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El cambio de cromos",
+        "caso": "Un chico cambia un cromo diciendo que es «muy difícil de conseguir», y sabe que es mentira. Al día siguiente el otro lo descubre.",
+        "pasos": [
+         "¿Hubo acuerdo? Sí, pero con una mentira.",
+         "¿Qué pasa ahora? El otro no volverá a cambiar con él.",
+         "Conclusión: la trampa gana una vez y rompe la confianza. Sin confianza no hay más acuerdos."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Ni para ti ni para mí»",
+        "caso": "Una chica dice que 7 × 8 son 56. Un chico dice que son 54. Otro propone: «No discutáis: lo dejamos en 55 y todos contentos».",
+        "pasos": [
+         "Parece justo: cada uno cede un poco.",
+         "Pero aquí no chocan dos deseos: se pregunta qué es verdad.",
+         "La verdad no se reparte: 7 × 8 son 56 aunque nadie ceda.",
+         "Conclusión: los hechos se discuten con pruebas; se negocia lo que cada uno quiere, no lo que es verdad."
+        ],
+        "pregunta": "¿Es una buena solución ponerse de acuerdo en el medio?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Discutir es buscar con razones qué es verdad o mejor.",
+     "Negociar es buscar un acuerdo en el que cada parte cede algo.",
+     "Los hechos no se negocian, y un acuerdo con trampa rompe la confianza."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea en cuál toca negociar: a) ¿Cuál es la capital de Francia? b) ¿A qué hora vuelvo el sábado? c) ¿Cuánto mide el campo de San Mamés?"
+       },
+       {
+        "pregunta": "Completa: Negociar es buscar un ______ en el que cada parte ______ algo."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe algo que hayas negociado y qué cedió cada parte. 3b) Rodea la trampa: «Te lo cambio por dos» / «Si no me lo das, lo cuento todo» / «¿Qué necesitas tú?»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 30) Nombra dos trampas para ganar una discusión sin tener razón."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una cuadrilla tiene que elegir plan para el sábado: unos quieren cine y otros ir al monte. Propón un acuerdo en el que las dos partes ganen algo."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "titulo": "Crítica constructiva y crítica destructiva",
+    "idea": "Una crítica constructiva dice qué falla y cómo mejorarlo; una destructiva solo hace daño a la persona.",
+    "arranque": {
+     "texto": "Una chica enseña un dibujo. Uno dice: «Qué horror, no sabes dibujar». Otra dice: «Las manos están raras; prueba a hacerlas más pequeñas».",
+     "pregunta": "Las dos frases dicen que algo está mal. ¿En qué se diferencian?"
+    },
+    "bloques": [
+     {
+      "titulo": "Dos maneras de criticar",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Criticar",
+        "texto": "Es **valorar** algo diciendo lo que está bien y lo que está mal, **con razones**.",
+        "puntos": [
+         "En la calle, «criticar» suele ser hablar mal de alguien",
+         "En esta asignatura es **examinar** una idea o un trabajo"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Constructiva y destructiva",
+        "cabecera": [
+         "",
+         "Constructiva",
+         "Destructiva"
+        ],
+        "filas": [
+         [
+          "**Habla de**",
+          "El trabajo o la idea",
+          "La persona"
+         ],
+         [
+          "**Dice**",
+          "Qué falla y **cómo mejorar**",
+          "Solo que está mal"
+         ],
+         [
+          "**Sirve para**",
+          "**Ayudar**",
+          "Hacer daño o quedar por encima"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Receta de una crítica constructiva",
+        "puntos": [
+         "**1.** Algo que está bien: «El principio se entiende muy bien»",
+         "**2.** Lo que falla, en concreto: «Falta un ejemplo»",
+         "**3.** Una propuesta: «Puedes poner el del móvil»"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La exposición",
+        "caso": "Tras una exposición, un compañero dice: «Has hablado muy rápido y no me he enterado del final. Si miras menos el papel, se te entenderá mejor».",
+        "pasos": [
+         "¿Habla de la persona o de la exposición? De la exposición.",
+         "¿Dice qué falla? Sí: va rápido y lee.",
+         "¿Propone algo? Sí: mirar menos el papel.",
+         "Conclusión: es una crítica constructiva, aunque no diga nada agradable."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El comentario",
+        "caso": "Debajo de un vídeo, alguien escribe: «Qué pesado eres, siempre igual. Dedícate a otra cosa».",
+        "pasos": [
+         "¿Habla del vídeo? No: habla de la persona.",
+         "¿Dice qué falla en concreto? No.",
+         "¿Propone una mejora? No.",
+         "Conclusión: es una crítica destructiva. No ayuda a nadie a hacerlo mejor."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Te lo digo por tu bien»",
+        "caso": "Un chico dice: «Te lo digo por tu bien, sin ánimo de ofender: eres un desastre y nunca vas a aprobar».",
+        "pasos": [
+         "Empieza con palabras amables.",
+         "Pero habla de la persona («eres un desastre»), no dice qué falla ni cómo mejorar.",
+         "Las palabras de antes no cambian lo que viene después.",
+         "Conclusión: es destructiva. Lo que cuenta es lo que la crítica hace, no cómo se presenta."
+        ],
+        "pregunta": "Dice que es por su bien. ¿Es una crítica constructiva?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Criticar es valorar algo con razones: lo que está bien y lo que está mal.",
+     "La crítica constructiva habla del trabajo, dice qué falla y propone cómo mejorar.",
+     "La destructiva ataca a la persona; decir «por tu bien» no la arregla."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Rodea la crítica constructiva: a) «Tu redacción es una basura». b) «La idea es buena; le falta un final. ¿Y si cuentas qué pasó después?». c) «Tú no vales para escribir»."
+       },
+       {
+        "pregunta": "Completa: La crítica constructiva dice qué ______ y cómo ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Convierte en constructiva esta crítica: «Tu dibujo es feísimo». 3b) Rodea de qué habla una crítica destructiva: del trabajo / de la persona / de la mejora."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 31) ¿Qué diferencia hay entre discutir y negociar?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un amigo te enseña una canción que ha hecho. La letra te gusta, pero el estribillo se repite demasiado. Escribe lo que le dirías, con los tres pasos."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 8,
+  "titulo": "Firmas y juicios",
+  "trimestre": "Dado en clase · noviembre",
+  "sesiones": [
+   {
+    "n": 33,
+    "titulo": "La firma: ¿se puede saber cómo es alguien por su letra?",
+    "idea": "Que algo suene a ciencia no lo hace ciencia: hay que preguntar qué pruebas tiene y buscar contraejemplos.",
+    "arranque": {
+     "texto": "Un vídeo dice: «Si tu firma sube hacia arriba, eres optimista. Si la subrayas, eres seguro de ti mismo».",
+     "pregunta": "¿Tú te lo crees? ¿Qué le preguntarías al del vídeo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Parecer ciencia y ser ciencia",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Pseudociencia",
+        "texto": "Es algo que **parece** ciencia, pero no ha pasado las **pruebas** de la ciencia.",
+        "puntos": [
+         "Usa palabras que suenan serias",
+         "Da respuestas que valen para casi todos",
+         "Cuando falla, pone una excusa"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Tres preguntas para no caer",
+        "puntos": [
+         "**¿Cómo lo sabes?** ¿Qué pruebas hay?",
+         "**¿Hay contraejemplos?** Casos en los que no se cumple",
+         "**¿Vale para cualquiera?** «A veces dudas» le pasa a todo el mundo"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "La grafología",
+        "texto": "Dice que la letra y la firma muestran el **carácter**. Los estudios que lo han comprobado **no** lo confirman.",
+        "puntos": [
+         "La letra cambia con la prisa, el boli o el cansancio",
+         "Se aprende: depende de la escuela y del país",
+         "Dos personas muy distintas pueden firmar parecido"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La firma ordenada",
+        "caso": "Alguien dice: «Quien firma con letra clara y ordenada es una persona ordenada y formal».",
+        "pasos": [
+         "¿Cómo lo sabe? No da ninguna prueba.",
+         "¿Hay contraejemplos? Sí: una persona con letra muy cuidada y la habitación hecha un desastre.",
+         "¿Y al revés? Un médico con letra ilegible puede ser muy cuidadoso en su trabajo.",
+         "Conclusión: con contraejemplos tan fáciles, la regla no vale."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Me ha acertado»",
+        "caso": "Un test de firmas le dice a una chica: «Eres alegre, pero a veces te sientes insegura». Ella piensa: «¡Me ha acertado!».",
+        "pasos": [
+         "¿A quién no le pasa eso? A casi nadie.",
+         "La frase vale para cualquiera: por eso parece que acierta.",
+         "Conclusión: acertar con frases que valen para todos no prueba nada."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "El experto del juzgado",
+        "caso": "En un juicio, un experto compara dos firmas con lupa y dice: «La firma de este contrato no la hizo esta persona: es falsa».",
+        "pasos": [
+         "Parece lo mismo: los dos miran firmas.",
+         "Pero este experto no dice cómo **es** la persona: compara trazos para saber **quién** firmó.",
+         "Eso sí se puede comprobar y se usa como prueba.",
+         "Conclusión: no es lo mismo. Saber quién escribió algo es posible; saber su carácter por la letra, no."
+        ],
+        "pregunta": "¿Eso también es pseudociencia, como adivinar el carácter?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Una pseudociencia parece ciencia, pero no ha pasado sus pruebas.",
+     "Para no caer: ¿cómo lo sabes?, ¿hay contraejemplos?, ¿vale para cualquiera?",
+     "Por la letra se puede saber quién escribió algo, no cómo es esa persona."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Verdadero o falso (rodea): «Si muchos vídeos dicen que la firma muestra el carácter, es que está comprobado». V / F. Porque ______"
+       },
+       {
+        "pregunta": "Completa: Una pseudociencia ______ ciencia, pero no tiene ______ que la confirmen."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe un contraejemplo de «quien tiene la letra fea es desordenado». 3b) Rodea la frase que vale para cualquiera: «Mides 1,62» / «A veces te cuesta decidirte» / «Naciste en marzo»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 6) ¿Cuál es la pregunta del pensador crítico? ¿Para qué sirve?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una aplicación dice: «Sube una foto de tu cara y te diremos para qué trabajo vales». ¿Qué tres preguntas le harías antes de creerla?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "titulo": "¿Qué hace justo un juicio?",
+    "idea": "Un juicio es justo cuando decide con pruebas alguien imparcial, y la persona acusada puede defenderse y es inocente hasta que se demuestre lo contrario.",
+    "arranque": {
+     "texto": "Falta dinero de una mochila. Alguien dice: «Seguro que ha sido el nuevo». Antes del recreo, media clase ya lo da por hecho.",
+     "pregunta": "¿Qué haría falta para saber de verdad quién ha sido?"
+    },
+    "bloques": [
+     {
+      "titulo": "Las condiciones de un juicio justo",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Juicio",
+        "texto": "Es la forma que tiene una sociedad de decidir, con **pruebas** y con **normas**, si alguien ha hecho algo que la ley castiga.",
+        "puntos": [
+         "Existe para no decidir por rabia, rumores o venganza",
+         "Lo dirige un **juez**"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cuatro condiciones",
+        "puntos": [
+         "**Presunción de inocencia:** eres inocente hasta que se demuestre lo contrario",
+         "**Pruebas:** se decide por lo que se demuestra, no por lo que se dice",
+         "**Defensa:** la persona acusada puede explicarse y tener abogado",
+         "**Juez imparcial:** no gana ni pierde nada con el resultado"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Quién hace qué",
+        "cabecera": [
+         "Quién",
+         "Qué hace"
+        ],
+        "filas": [
+         [
+          "**Quien acusa**",
+          "Tiene que demostrar lo que dice"
+         ],
+         [
+          "**Abogado defensor**",
+          "Cuida de que se respeten los derechos del acusado"
+         ],
+         [
+          "**Juez**",
+          "Escucha a las dos partes y decide con las pruebas"
+         ]
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Juicio justo y juicio del patio",
+        "izq": {
+         "titulo": "Juicio del patio o de las redes",
+         "puntos": [
+          "Decide el que más grita",
+          "Vale el rumor",
+          "El acusado no puede explicarse"
+         ]
+        },
+        "der": {
+         "titulo": "Juicio justo",
+         "puntos": [
+          "Decide alguien imparcial",
+          "Valen las pruebas",
+          "El acusado se defiende"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La mochila",
+        "caso": "Falta dinero de una mochila. La tutora habla con quienes estaban en el aula, mira quién entró y escucha al chico acusado antes de decidir nada.",
+        "pasos": [
+         "¿Da por culpable a alguien desde el principio? No.",
+         "¿Busca pruebas? Sí: quién estaba, quién entró.",
+         "¿Deja explicarse al acusado? Sí.",
+         "Conclusión: se parece a un proceso justo. No decide por el rumor."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El árbitro",
+        "caso": "En un torneo, el árbitro de la final es el padre de un jugador. Pita un penalti dudoso a favor del equipo de su hijo.",
+        "pasos": [
+         "¿Ha pitado mal? No lo sabemos.",
+         "¿Es imparcial? No: gana algo si gana su hijo.",
+         "Aunque acierte, nadie puede fiarse de la decisión.",
+         "Conclusión: sin imparcialidad no hay juicio justo, aunque el resultado sea correcto."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Si dice la verdad, no necesita abogado»",
+        "caso": "Un chico piensa: «En un juicio justo basta con decir la verdad. Los abogados solo sirven para hacer trampas y defender a culpables».",
+        "pasos": [
+         "Suena bien: que cada uno diga la verdad y ya está.",
+         "Pero quien acusa puede equivocarse o mentir, y la persona acusada no conoce las leyes.",
+         "El abogado no decide: cuida de que nadie sea condenado sin pruebas.",
+         "Conclusión: no. La defensa protege sobre todo al inocente. Sin ella, gana quien mejor habla."
+        ],
+        "pregunta": "¿Sería más justo un juicio sin abogados?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Un juicio decide con pruebas y normas, no con rumores ni rabia.",
+     "Cuatro condiciones: presunción de inocencia, pruebas, defensa y juez imparcial.",
+     "La defensa no es una trampa: protege a quien es acusado sin pruebas."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Verdadero o falso (rodea): «Si todo el mundo dice que ha sido él, ya está demostrado». V / F. Porque ______"
+       },
+       {
+        "pregunta": "Completa: Un juicio justo necesita ______ y un juez ______."
+       },
+       {
+        "pregunta": "Haz una: 3a) Escribe un ejemplo de alguien que no sería imparcial para decidir un conflicto y por qué. 3b) Rodea la condición que falta: «Le castigaron sin dejarle explicarse» → pruebas / defensa / juez."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 33) ¿Qué es un contraejemplo? Pon uno de «quien tiene la letra fea es desordenado»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "En una red social acusan a una cantante de algo grave. En dos horas miles de personas piden que no vuelva a cantar. No hay ninguna prueba todavía. ¿Qué condiciones de un juicio justo faltan?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 9,
   "titulo": "Falacias II: razonar mal",
   "trimestre": "2.º trimestre · Informarse",
   "sesiones": [
    {
-    "n": 25,
+    "n": 35,
     "titulo": "Generalización apresurada",
     "idea": "La generalización apresurada saca una conclusión sobre todos a partir de pocos casos que no bastan.",
     "arranque": {
@@ -4086,7 +5556,7 @@ const CURSO = [
         "texto": "Sacar una conclusión sobre todos (o sobre «siempre») a partir de pocos casos que no bastan.",
         "puntos": [
          "También se llama generalización **precipitada**",
-         "Falla la pregunta **¿es suficiente?** (sesión 15)",
+         "Falla la pregunta **¿es suficiente?** (sesión 20)",
          "Pregunta: **¿cuántos casos has mirado? ¿Son suficientes?**"
         ]
        },
@@ -4157,7 +5627,7 @@ const CURSO = [
          "¿Cuántos casos? Muchos: 500.",
          "¿Son variados? Sí: de 20 institutos distintos.",
          "¿Es suficiente? Para decir «la mayoría», sí; para decir «todos», no. Y no dice nada de cada alumno.",
-         "Conclusión: no es falacia. Generalizar con muchos casos variados es una inducción bien hecha (sesión 16)."
+         "Conclusión: no es falacia. Generalizar con muchos casos variados es una inducción bien hecha (sesión 21)."
         ]
        },
        {
@@ -4226,7 +5696,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 22) ¿Qué pregunta desmonta la apelación al miedo?"
+        "pregunta": "(Repaso de la sesión 27) ¿Qué pregunta desmonta la apelación al miedo?"
        }
       ]
      },
@@ -4242,7 +5712,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 26,
+    "n": 36,
     "titulo": "Falso dilema",
     "idea": "El falso dilema presenta solo dos opciones, como si fueran las únicas, cuando en realidad hay más salidas.",
     "arranque": {
@@ -4378,7 +5848,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 23) ¿Qué es la falacia de la pista falsa?"
+        "pregunta": "(Repaso de la sesión 28) ¿Qué es la falacia de la pista falsa?"
        }
       ]
      },
@@ -4394,7 +5864,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 27,
+    "n": 37,
     "titulo": "Pendiente resbaladiza",
     "idea": "La pendiente resbaladiza encadena consecuencias cada vez peores sin dar razones de que cada paso lleve al siguiente.",
     "arranque": {
@@ -4422,7 +5892,7 @@ const CURSO = [
          "Empieza con algo pequeño y acaba en algo **terrible**",
          "Muchos «y entonces…» seguidos",
          "Nadie explica **por qué** cada paso lleva al siguiente",
-         "Se parece a la apelación al miedo: asusta con el final (sesión 22)"
+         "Se parece a la apelación al miedo: asusta con el final (sesión 27)"
         ]
        }
       ]
@@ -4529,7 +5999,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 25) ¿Qué pregunta desmonta la generalización apresurada?"
+        "pregunta": "(Repaso de la sesión 35) ¿Qué pregunta desmonta la generalización apresurada?"
        }
       ]
      },
@@ -4545,7 +6015,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 28,
+    "n": 38,
     "titulo": "Causa falsa",
     "idea": "Que una cosa pase después de otra, o a la vez, no basta para saber que la primera sea su causa.",
     "arranque": {
@@ -4681,7 +6151,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 26) Escribe un falso dilema y una tercera opción que lo desmonte."
+        "pregunta": "(Repaso de la sesión 36) Escribe un falso dilema y una tercera opción que lo desmonte."
        }
       ]
      },
@@ -4697,7 +6167,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 29,
+    "n": 39,
     "titulo": "Ignorancia y razonamiento circular",
     "idea": "No saber que algo es falso no lo hace verdadero, y una conclusión escondida en la premisa no demuestra nada.",
     "arranque": {
@@ -4854,7 +6324,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 27) Escribe la pregunta que desmonta la pendiente resbaladiza."
+        "pregunta": "(Repaso de la sesión 37) Escribe la pregunta que desmonta la pendiente resbaladiza."
        }
       ]
      },
@@ -4870,8 +6340,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 30,
-    "titulo": "Repaso y examen de la unidad 5",
+    "n": 40,
+    "titulo": "Repaso y examen de la unidad 9",
     "idea": "Repasamos las falacias que razonan mal: generalización apresurada, falso dilema, pendiente resbaladiza, causa falsa, ignorancia y razonamiento circular.",
     "arranque": {
      "texto": "«Dos amigos míos dejaron el fútbol y suspendieron. O juegas al fútbol o suspendes. Y nadie ha demostrado lo contrario.»",
@@ -4883,8 +6353,8 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "concepto",
-        "titulo": "Razonar mal (unidad 5)",
-        "texto": "En la unidad 4, las razones no venían a cuento. En esta, las razones no bastan para la conclusión.",
+        "titulo": "Razonar mal (unidad 9)",
+        "texto": "En la unidad 6, las razones no venían a cuento. En esta, las razones no bastan para la conclusión.",
         "puntos": [
          "Pocos casos, pocas opciones, pasos sin razones",
          "Causas inventadas, vacíos de pruebas y círculos"
@@ -4892,7 +6362,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesiones 25, 26 y 27",
+        "titulo": "Sesiones 35, 36 y 37",
         "cabecera": [
          "Falacia",
          "El truco",
@@ -4918,7 +6388,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesiones 28 y 29",
+        "titulo": "Sesiones 38 y 39",
         "cabecera": [
          "Falacia",
          "El truco",
@@ -4996,7 +6466,7 @@ const CURSO = [
      }
     ],
     "resumen": [
-     "En la unidad 5, las razones no bastan para la conclusión.",
+     "En la unidad 9, las razones no bastan para la conclusión.",
      "Pocos casos, dos opciones, cadenas exageradas, causas falsas, vacíos de pruebas y círculos.",
      "Cada falacia tiene su pregunta: hazla antes de creerte la conclusión."
     ],
@@ -5030,10 +6500,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 21) ¿Qué es el hombre de paja?"
+        "pregunta": "(Repaso de la sesión 26) ¿Qué es el hombre de paja?"
        },
        {
-        "pregunta": "(Repaso de la sesión 20) Una chica: «No hagas caso a un compañero sobre el reciclaje, que siempre lleva la ropa sucia». ¿Qué falacia es?"
+        "pregunta": "(Repaso de la sesión 25) Una chica: «No hagas caso a un compañero sobre el reciclaje, que siempre lleva la ropa sucia». ¿Qué falacia es?"
        }
       ]
      },
@@ -5042,7 +6512,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "Encuentra dos falacias de la unidad 5 en este mensaje. Di su nombre y por qué. Una chica: «Desde que tengo el móvil nuevo saco mejores notas. O te compras este móvil o vas a suspender»."
+        "pregunta": "Encuentra dos falacias de la unidad 9 en este mensaje. Di su nombre y por qué. Una chica: «Desde que tengo el móvil nuevo saco mejores notas. O te compras este móvil o vas a suspender»."
        }
       ]
      }
@@ -5052,12 +6522,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 6,
+  "unidad": 10,
   "titulo": "Información y fuentes",
   "trimestre": "2.º trimestre · Informarse",
   "sesiones": [
    {
-    "n": 31,
+    "n": 41,
     "titulo": "Creer, saber y estar seguro",
     "idea": "Sentirse seguro no es lo mismo que saber. Solemos decir que alguien sabe algo cuando lo cree, es verdad y tiene buenas razones.",
     "arranque": {
@@ -5202,7 +6672,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 1) ¿En qué se diferencia el desconfiado del pensador crítico?"
+        "pregunta": "(Repaso de la sesión 6) ¿En qué se diferencia el desconfiado del pensador crítico?"
        }
       ]
      },
@@ -5218,7 +6688,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 32,
+    "n": 42,
     "titulo": "¿Qué es una fuente fiable?",
     "idea": "Ninguna fuente es fiable para todo: miramos quién lo dice, cómo lo sabe, qué gana y cómo ha acertado antes.",
     "arranque": {
@@ -5361,7 +6831,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 8) ¿Qué es la falacia de autoridad? Escribe uno de sus trucos."
+        "pregunta": "(Repaso de la sesión 13) ¿Qué es la falacia de autoridad? Escribe uno de sus trucos."
        }
       ]
      },
@@ -5377,7 +6847,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 33,
+    "n": 43,
     "titulo": "Titulares y clickbait",
     "idea": "Un titular clickbait promete más de lo que cuenta la noticia para que hagas clic; por eso hay que leer la noticia entera.",
     "arranque": {
@@ -5499,7 +6969,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 9) ¿Qué es la prueba social? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 14) ¿Qué es la prueba social? Pon un ejemplo."
        }
       ]
      },
@@ -5515,7 +6985,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 34,
+    "n": 44,
     "titulo": "Bulos",
     "idea": "Un bulo es una mentira que se hace pasar por noticia; alguien lo fabrica para engañar y lo compartimos porque nos emociona.",
     "arranque": {
@@ -5648,7 +7118,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 10) ¿Qué pasaba en el experimento de las líneas cuando había un solo aliado en el grupo?"
+        "pregunta": "(Repaso de la sesión 15) ¿Qué pasaba en el experimento de las líneas cuando había un solo aliado en el grupo?"
        }
       ]
      },
@@ -5664,7 +7134,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 35,
+    "n": 45,
     "titulo": "Verificar",
     "idea": "Para verificar, sal de la página y mira qué dicen otros (lectura lateral), mira la fecha y busca el origen de la imagen.",
     "arranque": {
@@ -5738,7 +7208,7 @@ const CURSO = [
         "pasos": [
          "Lectura lateral: descubres que la web vende aparatos «contra las ondas».",
          "¿Qué dicen los organismos de salud? No han encontrado daño con los niveles normales del wifi.",
-         "La web tiene un interés y va contra el consenso (sesión 7).",
+         "La web tiene un interés y va contra el consenso (sesión 12).",
          "Conclusión: el diseño bonito no era una razón. No me lo creo."
         ]
        },
@@ -5805,7 +7275,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 33) Escribe dos señales de un titular clickbait."
+        "pregunta": "(Repaso de la sesión 43) Escribe dos señales de un titular clickbait."
        }
       ]
      },
@@ -5821,7 +7291,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 36,
+    "n": 46,
     "titulo": "Imágenes y vídeos manipulados",
     "idea": "Una imagen puede engañar con recortes, montajes, sacándola de contexto o con deepfakes hechos con inteligencia artificial.",
     "arranque": {
@@ -5849,7 +7319,7 @@ const CURSO = [
          [
           "**Montaje**",
           "Se juntan o cambian partes de imágenes",
-          "El tiburón en la autopista (sesión 35)"
+          "El tiburón en la autopista (sesión 45)"
          ],
          [
           "**Fuera de contexto**",
@@ -5879,7 +7349,7 @@ const CURSO = [
         "titulo": "Ante una imagen dudosa",
         "puntos": [
          "**Para:** si te da mucha emoción, sospecha",
-         "**Busca su origen:** búsqueda inversa (sesión 35)",
+         "**Busca su origen:** búsqueda inversa (sesión 45)",
          "**Mira el contexto:** ¿quién la publicó, dónde y cuándo?",
          "**Busca la fuente:** ¿lo cuentan medios serios o la propia persona?"
         ]
@@ -5963,7 +7433,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 32) Escribe las tres preguntas que hay que hacerle a una fuente."
+        "pregunta": "(Repaso de la sesión 42) Escribe las tres preguntas que hay que hacerle a una fuente."
        }
       ]
      },
@@ -5979,8 +7449,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 37,
-    "titulo": "Repaso y examen de la unidad 6",
+    "n": 47,
+    "titulo": "Repaso y examen de la unidad 10",
     "idea": "Repasamos qué hace fiable una fuente, el clickbait, los bulos, cómo verificar y cómo se manipulan imágenes y vídeos.",
     "arranque": {
      "texto": "Cada día te llegan decenas de mensajes, titulares, fotos y vídeos.",
@@ -5992,7 +7462,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "tabla",
-        "titulo": "Tres preguntas a una fuente (sesión 32)",
+        "titulo": "Tres preguntas a una fuente (sesión 42)",
         "cabecera": [
          "Pregunta",
          "Qué miro"
@@ -6014,7 +7484,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Titulares y clickbait (sesión 33)",
+        "titulo": "Titulares y clickbait (sesión 43)",
         "texto": "El clickbait exagera o esconde información para que hagas clic.",
         "puntos": [
          "Esconde el dato: «No creerás lo que pasó»",
@@ -6025,7 +7495,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Bulos (sesión 34)",
+        "titulo": "Bulos (sesión 44)",
         "texto": "Un bulo es una mentira inventada que se hace pasar por noticia.",
         "puntos": [
          "Ingredientes: urgencia, emoción fuerte, fuente vaga, sin fecha",
@@ -6036,7 +7506,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Tres pasos para verificar (sesión 35)",
+        "titulo": "Tres pasos para verificar (sesión 45)",
         "cabecera": [
          "Paso",
          "Qué hago"
@@ -6062,7 +7532,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Imágenes manipuladas (sesión 36)",
+        "titulo": "Imágenes manipuladas (sesión 46)",
         "cabecera": [
          "Truco",
          "Qué es"
@@ -6128,22 +7598,22 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "(Sesión 32) Una web que vende suplementos dice que sus pastillas «mejoran la memoria». ¿Qué pregunta de las tres falla más? ¿Por qué?"
+        "pregunta": "(Sesión 42) Una web que vende suplementos dice que sus pastillas «mejoran la memoria». ¿Qué pregunta de las tres falla más? ¿Por qué?"
        },
        {
-        "pregunta": "(Sesión 33) ¿Qué es el clickbait?"
+        "pregunta": "(Sesión 43) ¿Qué es el clickbait?"
        },
        {
-        "pregunta": "(Sesión 34) Escribe tres ingredientes de un bulo."
+        "pregunta": "(Sesión 44) Escribe tres ingredientes de un bulo."
        },
        {
-        "pregunta": "(Sesión 35) ¿Qué es la lectura lateral?"
+        "pregunta": "(Sesión 45) ¿Qué es la lectura lateral?"
        },
        {
-        "pregunta": "(Sesión 35) Te llega hoy una noticia: «Cierran todos los colegios por una epidemia». Al mirarla, es de hace seis años. ¿Qué paso de la verificación te ha servido?"
+        "pregunta": "(Sesión 45) Te llega hoy una noticia: «Cierran todos los colegios por una epidemia». Al mirarla, es de hace seis años. ¿Qué paso de la verificación te ha servido?"
        },
        {
-        "pregunta": "(Sesión 36) Un vídeo muestra a una cantante famosa anunciando un producto, pero ella dice que nunca lo grabó. ¿Qué puede ser?"
+        "pregunta": "(Sesión 46) Un vídeo muestra a una cantante famosa anunciando un producto, pero ella dice que nunca lo grabó. ¿Qué puede ser?"
        }
       ]
      },
@@ -6152,10 +7622,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 8) «Este colchón es el mejor: lo recomienda un tenista famoso.» ¿Qué falacia es?"
+        "pregunta": "(Repaso de la sesión 13) «Este colchón es el mejor: lo recomienda un tenista famoso.» ¿Qué falacia es?"
        },
        {
-        "pregunta": "(Repaso de la sesión 28) «Desde que tengo este móvil, saco mejores notas. El móvil me hace más listo.» ¿Qué falacia es?"
+        "pregunta": "(Repaso de la sesión 38) «Desde que tengo este móvil, saco mejores notas. El móvil me hace más listo.» ¿Qué falacia es?"
        }
       ]
      },
@@ -6174,12 +7644,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 7,
+  "unidad": 11,
   "titulo": "Emociones, conflictos y dilemas",
   "trimestre": "2.º trimestre · Convivir",
   "sesiones": [
    {
-    "n": 38,
+    "n": 48,
     "titulo": "¿Para qué sirven las emociones?",
     "idea": "Las emociones no son buenas ni malas: informan de lo que nos importa. Pero pueden equivocarse, y decidir en caliente suele salir mal.",
     "arranque": {
@@ -6300,7 +7770,7 @@ const CURSO = [
         "pasos": [
          "¿Era razonable enfadarse? Sí: ha perdido la cena. El enfado informa de algo real.",
          "¿Era buena la decisión? No: decidió en caliente, sin mirar si fue sin querer.",
-         "En caliente pensamos peor: decidimos rápido y sin razones (sesión 22).",
+         "En caliente pensamos peor: decidimos rápido y sin razones (sesión 27).",
          "Conclusión: la emoción puede ser razonable y la decisión, mala. Primero calmarse y esperar, luego decidir."
         ]
        },
@@ -6324,7 +7794,7 @@ const CURSO = [
        {
         "tipo": "lista",
         "titulo": "Tres pasos cuando la emoción es fuerte",
-        "texto": "Como vimos en la sesión 22, quien asusta quiere que decidas rápido.",
+        "texto": "Como vimos en la sesión 27, quien asusta quiere que decidas rápido.",
         "puntos": [
          "**Nombrar:** «Estoy enfadado».",
          "**Esperar:** no enviar, no contestar, no decidir todavía.",
@@ -6360,7 +7830,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 22) ¿Cuándo es falacia apelar a las emociones y cuándo no?"
+        "pregunta": "(Repaso de la sesión 27) ¿Cuándo es falacia apelar a las emociones y cuándo no?"
        }
       ]
      },
@@ -6376,7 +7846,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 39,
+    "n": 49,
     "titulo": "El conflicto no es una pelea",
     "idea": "Un conflicto es un choque de intereses o necesidades; se puede afrontar de varias maneras, y ayuda distinguir lo que pido de lo que necesito.",
     "arranque": {
@@ -6518,7 +7988,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 38) ¿Para qué sirven las emociones? ¿Hay emociones buenas y malas?"
+        "pregunta": "(Repaso de la sesión 48) ¿Para qué sirven las emociones? ¿Hay emociones buenas y malas?"
        }
       ]
      },
@@ -6534,7 +8004,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 40,
+    "n": 50,
     "titulo": "Conflictos en las redes",
     "idea": "En las redes los conflictos crecen más porque no hay cara y todo queda guardado y a la vista; allí también hay derechos y deberes.",
     "arranque": {
@@ -6598,7 +8068,7 @@ const CURSO = [
         "titulo": "Caso 1 · La captura",
         "caso": "Enfadada, una chica escribe en privado a una amiga: «Una compañera es una pesada». La amiga hace una captura y la sube al chat del equipo de balonmano.",
         "pasos": [
-         "La chica escribió en caliente (sesión 38), pero en privado.",
+         "La chica escribió en caliente (sesión 48), pero en privado.",
          "La amiga ha roto la privacidad de la chica: el mensaje era para ella sola.",
          "Ahora lo lee toda la clase, incluida la compañera de la que hablaba. Sin cara, sin tono y guardado: el conflicto crece.",
          "Conclusión: quien reenvía también es responsable. Reenviar no es neutral."
@@ -6671,7 +8141,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 38) ¿Qué tres pasos conviene dar cuando una emoción es muy fuerte, antes de decidir?"
+        "pregunta": "(Repaso de la sesión 48) ¿Qué tres pasos conviene dar cuando una emoción es muy fuerte, antes de decidir?"
        }
       ]
      },
@@ -6687,7 +8157,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 41,
+    "n": 51,
     "titulo": "¿Qué es un dilema ético?",
     "idea": "Un dilema ético es un problema con buenas razones para dos respuestas, porque chocan dos valores. Difícil no quiere decir que todo valga.",
     "arranque": {
@@ -6782,7 +8252,7 @@ const CURSO = [
         "caso": "Un chico dice: «En un dilema no hay respuesta mejor ni peor. Cada uno piensa lo que quiere, como con los gustos».",
         "pasos": [
          "Parece que sí: los dos lados tienen razones.",
-         "Pero un dilema no es un gusto: es una opinión sobre qué está bien, y se discute con **razones** (sesión 2).",
+         "Pero un dilema no es un gusto: es una opinión sobre qué está bien, y se discute con **razones** (sesión 7).",
          "Unas razones pesan más que otras, y algunas son malas: «callo para que luego me deje copiar a mí».",
          "Conclusión: que sea difícil no quiere decir que todo valga. Se comparan las razones."
         ],
@@ -6817,7 +8287,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 40) ¿Por qué un conflicto crece más en las redes que cara a cara? Da dos razones."
+        "pregunta": "(Repaso de la sesión 50) ¿Por qué un conflicto crece más en las redes que cara a cara? Da dos razones."
        }
       ]
      },
@@ -6833,7 +8303,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 42,
+    "n": 52,
     "titulo": "Pensar un dilema paso a paso",
     "idea": "Para pensar un dilema: ver qué valores chocan, buscar más salidas, mirar las consecuencias y preguntarse si aceptaría que todos hicieran lo mismo.",
     "arranque": {
@@ -6857,7 +8327,7 @@ const CURSO = [
        {
         "tipo": "concepto",
         "titulo": "Buscar más salidas",
-        "texto": "Muchos dilemas parecen de dos opciones, pero hay **más salidas**. Si las olvidamos, caemos en un falso dilema (sesión 26).",
+        "texto": "Muchos dilemas parecen de dos opciones, pero hay **más salidas**. Si las olvidamos, caemos en un falso dilema (sesión 36).",
         "puntos": [
          "Ejemplo: ni chivarse ni callar, sino hablar antes con la amiga",
          "Una salida nueva puede salvar los dos valores"
@@ -6929,7 +8399,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 41) ¿Qué es un dilema ético? Pon un ejemplo y di qué valores chocan."
+        "pregunta": "(Repaso de la sesión 51) ¿Qué es un dilema ético? Pon un ejemplo y di qué valores chocan."
        }
       ]
      },
@@ -6945,8 +8415,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 43,
-    "titulo": "Repaso y examen de la unidad 7",
+    "n": 53,
+    "titulo": "Repaso y examen de la unidad 11",
     "idea": "Repasamos la unidad: para qué sirven las emociones, cómo afrontar un conflicto, los conflictos en las redes y cómo pensar un dilema ético.",
     "arranque": {
      "texto": "En esta unidad has visto que sentir, chocar con otros y dudar sobre qué está bien es normal. Lo importante es qué hacemos con ello.",
@@ -6958,7 +8428,7 @@ const CURSO = [
       "diapositivas": [
        {
         "tipo": "contraste",
-        "titulo": "Sesión 38 · Las emociones informan, no mandan",
+        "titulo": "Sesión 48 · Las emociones informan, no mandan",
         "izq": {
          "titulo": "No es así",
          "puntos": [
@@ -6976,7 +8446,7 @@ const CURSO = [
        },
        {
         "tipo": "concepto",
-        "titulo": "Sesión 39 · El conflicto no es una pelea",
+        "titulo": "Sesión 49 · El conflicto no es una pelea",
         "texto": "Un **conflicto** es un choque de intereses o necesidades. Es normal; la pelea es una mala forma de afrontarlo.",
         "puntos": [
          "Cinco actitudes: evitar, ceder, competir, pactar y colaborar",
@@ -6985,7 +8455,7 @@ const CURSO = [
        },
        {
         "tipo": "concepto",
-        "titulo": "Sesión 40 · Conflictos en las redes",
+        "titulo": "Sesión 50 · Conflictos en las redes",
         "texto": "En las redes los conflictos crecen: sin cara, con anonimato, todo queda guardado y lo ve mucha gente.",
         "puntos": [
          "Ciberacoso: hacer daño a propósito y de forma repetida",
@@ -6994,7 +8464,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Sesiones 41 y 42 · Dilemas éticos",
+        "titulo": "Sesiones 51 y 52 · Dilemas éticos",
         "texto": "Un dilema tiene buenas razones para dos respuestas porque chocan dos **valores**.",
         "puntos": [
          "¿Qué valores chocan?",
@@ -7069,10 +8539,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 4) ¿Qué diferencia hay entre convencer y manipular?"
+        "pregunta": "(Repaso de la sesión 9) ¿Qué diferencia hay entre convencer y manipular?"
        },
        {
-        "pregunta": "(Repaso de la sesión 26) ¿Qué es un falso dilema? ¿Qué tiene que ver con los dilemas éticos?"
+        "pregunta": "(Repaso de la sesión 36) ¿Qué es un falso dilema? ¿Qué tiene que ver con los dilemas éticos?"
        }
       ]
      },
@@ -7091,12 +8561,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 8,
+  "unidad": 12,
   "titulo": "Sesgos: la mente también engaña",
   "trimestre": "3.er trimestre · Decidir",
   "sesiones": [
    {
-    "n": 44,
+    "n": 54,
     "titulo": "¿Qué es un sesgo cognitivo?",
     "idea": "Un sesgo cognitivo es un error que se repite de forma predecible. Suele venir de atajos mentales que casi siempre nos ayudan.",
     "arranque": {
@@ -7242,7 +8712,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 42) ¿Qué cuatro preguntas ayudan a pensar un dilema ético?"
+        "pregunta": "(Repaso de la sesión 52) ¿Qué cuatro preguntas ayudan a pensar un dilema ético?"
        }
       ]
      },
@@ -7258,7 +8728,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 45,
+    "n": 55,
     "titulo": "Sesgo de confirmación",
     "idea": "El sesgo de confirmación es buscar, recordar y creer solo lo que nos da la razón, y olvidar lo que nos la quita.",
     "arranque": {
@@ -7342,7 +8812,7 @@ const CURSO = [
          "Mucha gente prueba 8-10-12, 20-22-24… Todas cumplen. «¡La regla es sumar 2!».",
          "Pero la regla era más sencilla: «tres números que van subiendo».",
          "Pocos probaron series que pudieran fallar, como 6-4-2 o 1-5-100.",
-         "Conclusión: buscamos ejemplos que confirman nuestra idea. Es mejor buscar contraejemplos, como en la sesión 17."
+         "Conclusión: buscamos ejemplos que confirman nuestra idea. Es mejor buscar contraejemplos, como en la sesión 22."
         ]
        },
        {
@@ -7401,7 +8871,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 28) ¿Por qué «después de» no es lo mismo que «por culpa de»? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 38) ¿Por qué «después de» no es lo mismo que «por culpa de»? Pon un ejemplo."
        }
       ]
      },
@@ -7417,7 +8887,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 46,
+    "n": 56,
     "titulo": "Efecto halo y primeras impresiones",
     "idea": "El efecto halo es juzgar a una persona entera por un solo rasgo, como su aspecto, su fama o una primera impresión.",
     "arranque": {
@@ -7446,7 +8916,7 @@ const CURSO = [
         "puntos": [
          "Basta ver una cara un instante para juzgar si parece de fiar",
          "Esa primera idea suele costar cambiarla",
-         "Luego buscamos pruebas que la confirmen (sesión 45)",
+         "Luego buscamos pruebas que la confirmen (sesión 55)",
          "Pero una cara o una ropa dicen muy poco de cómo es alguien"
         ]
        },
@@ -7494,7 +8964,7 @@ const CURSO = [
          "¿Qué rasgo veo? Que juega muy bien al fútbol.",
          "¿Qué deduzco? Que sabe de champús. No tiene nada que ver.",
          "Es el efecto halo, y la marca lo sabe: por eso le paga.",
-         "Conclusión: ser bueno en una cosa no te hace experto en otra. Lo vimos en la sesión 8."
+         "Conclusión: ser bueno en una cosa no te hace experto en otra. Lo vimos en la sesión 13."
         ]
        },
        {
@@ -7514,7 +8984,7 @@ const CURSO = [
         "caso": "El primer día de campamento, un chico no saludó a nadie. Algunos decidieron: «Es un borde». En realidad, estaba nervioso.",
         "pasos": [
          "La primera impresión se formó en un momento.",
-         "Después, todo lo que hacía ese chico parecía confirmarla (sesión 45).",
+         "Después, todo lo que hacía ese chico parecía confirmarla (sesión 55).",
          "Nadie pensó en otras explicaciones: nervios, timidez, un mal día.",
          "Conclusión: una primera impresión es una suposición, no un juicio final. Dale tiempo a la persona."
         ]
@@ -7560,7 +9030,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 44) ¿Qué es un atajo mental? ¿Es siempre malo?"
+        "pregunta": "(Repaso de la sesión 54) ¿Qué es un atajo mental? ¿Es siempre malo?"
        }
       ]
      },
@@ -7576,7 +9046,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 47,
+    "n": 57,
     "titulo": "Anclaje y encuadre",
     "idea": "El primer número que oímos (anclaje) y la forma de decir algo (encuadre) cambian nuestra decisión, aunque los datos sean los mismos.",
     "arranque": {
@@ -7713,7 +9183,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 45) ¿Qué es el sesgo de confirmación? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 55) ¿Qué es el sesgo de confirmación? Pon un ejemplo."
        }
       ]
      },
@@ -7729,7 +9199,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 48,
+    "n": 58,
     "titulo": "Exceso de confianza",
     "idea": "El exceso de confianza es creer que sabemos o hacemos algo mejor de lo que de verdad lo sabemos o lo hacemos.",
     "arranque": {
@@ -7745,7 +9215,7 @@ const CURSO = [
         "titulo": "Exceso de confianza",
         "texto": "Es estar más seguro de lo que sabemos, o de lo bien que lo hacemos, de lo que dicen las pruebas.",
         "puntos": [
-         "Sesión 31: sentirse seguro no es lo mismo que saber",
+         "Sesión 41: sentirse seguro no es lo mismo que saber",
          "Nos pasa a casi todos en algún tema",
          "Es más fácil verlo en los demás que en uno mismo"
         ]
@@ -7862,7 +9332,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 46) ¿Por qué el efecto halo hace que muchos anuncios usen famosos?"
+        "pregunta": "(Repaso de la sesión 56) ¿Por qué el efecto halo hace que muchos anuncios usen famosos?"
        }
       ]
      },
@@ -7878,8 +9348,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 49,
-    "titulo": "Repaso y examen de la unidad 8",
+    "n": 59,
+    "titulo": "Repaso y examen de la unidad 12",
     "idea": "Repasamos los sesgos: atajos mentales, confirmación, efecto halo, anclaje, encuadre y exceso de confianza.",
     "arranque": {
      "texto": "«Mi primo es el mejor mecánico: tiene cara de listo. Y sé que tengo razón, porque todo lo que leo me la da.»",
@@ -7887,11 +9357,11 @@ const CURSO = [
     },
     "bloques": [
      {
-      "titulo": "Repaso de la unidad 8",
+      "titulo": "Repaso de la unidad 12",
       "diapositivas": [
        {
         "tipo": "tabla",
-        "titulo": "Sesgo cognitivo (sesión 44)",
+        "titulo": "Sesgo cognitivo (sesión 54)",
         "cabecera": [
          "Idea",
          "En pocas palabras"
@@ -7913,7 +9383,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Los cinco sesgos de la unidad (sesiones 45-48)",
+        "titulo": "Los cinco sesgos de la unidad (sesiones 55-58)",
         "puntos": [
          "**Confirmación:** buscar y recordar solo lo que me da la razón",
          "**Halo:** juzgar a alguien entero por un solo rasgo",
@@ -8019,10 +9489,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la unidad 7) En un conflicto, ¿qué diferencia hay entre la postura y el interés? Pon un ejemplo."
+        "pregunta": "(Repaso de la unidad 11) En un conflicto, ¿qué diferencia hay entre la postura y el interés? Pon un ejemplo."
        },
        {
-        "pregunta": "(Repaso de la unidad 2) ¿Qué es la falacia de autoridad? Pon un ejemplo."
+        "pregunta": "(Repaso de la unidad 4) ¿Qué es la falacia de autoridad? Pon un ejemplo."
        }
       ]
      },
@@ -8041,12 +9511,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 9,
+  "unidad": 13,
   "titulo": "Persuasión y manipulación",
   "trimestre": "3.er trimestre · Decidir",
   "sesiones": [
    {
-    "n": 50,
+    "n": 60,
     "titulo": "Técnicas de la publicidad",
     "idea": "La publicidad puede informar, pero a menudo usa técnicas como urgencia, escasez, simpatía y pertenencia para que decidamos sin pensar.",
     "arranque": {
@@ -8060,7 +9530,7 @@ const CURSO = [
        {
         "tipo": "concepto",
         "titulo": "Técnica publicitaria",
-        "texto": "Es un recurso para que compremos. Muchas usan atajos mentales, como los sesgos de la unidad 8.",
+        "texto": "Es un recurso para que compremos. Muchas usan atajos mentales, como los sesgos de la unidad 12.",
         "puntos": [
          "Un anuncio también puede dar información útil",
          "Muchas no hablan del producto: hablan de nosotros",
@@ -8104,7 +9574,7 @@ const CURSO = [
         "puntos": [
          "**Urgencia y escasez:** tenemos miedo a perder una oportunidad.",
          "**Simpatía:** nos fiamos más de quien nos cae bien.",
-         "**Pertenencia:** queremos encajar en el grupo (sesión 9).",
+         "**Pertenencia:** queremos encajar en el grupo (sesión 14).",
          "Las cuatro pueden hacer que decidas sin pensar en el **producto**."
         ]
        }
@@ -8191,7 +9661,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 46) ¿Qué es el efecto halo? ¿Por qué crees que los anuncios usan a gente guapa y famosa?"
+        "pregunta": "(Repaso de la sesión 56) ¿Qué es el efecto halo? ¿Por qué crees que los anuncios usan a gente guapa y famosa?"
        }
       ]
      },
@@ -8207,7 +9677,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 51,
+    "n": 61,
     "titulo": "Influencers y publicidad encubierta",
     "idea": "Un influencer puede recomendar o vender; la publicidad encubierta esconde que es un anuncio y usa la autenticidad como producto.",
     "arranque": {
@@ -8272,7 +9742,7 @@ const CURSO = [
         "pasos": [
          "¿Por qué funciona? Ese chico confía en ella como en una amiga.",
          "Esa confianza es lo que compra la marca: la **autenticidad** (parecer natural y sincero) se vende.",
-         "Aunque ponga #publi, la simpatía (sesión 50) sigue funcionando.",
+         "Aunque ponga #publi, la simpatía (sesión 60) sigue funcionando.",
          "Conclusión: puedo seguirla y, a la vez, mirar el anuncio como un anuncio."
         ]
        },
@@ -8317,7 +9787,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 8) ¿Qué es la falacia de autoridad? Pon un ejemplo con un famoso."
+        "pregunta": "(Repaso de la sesión 13) ¿Qué es la falacia de autoridad? Pon un ejemplo con un famoso."
        }
       ]
      },
@@ -8333,7 +9803,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 52,
+    "n": 62,
     "titulo": "Diseño que engancha",
     "idea": "Muchas apps y juegos están diseñados para que te cueste parar: scroll infinito, notificaciones y cajas de botín.",
     "arranque": {
@@ -8473,7 +9943,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 48) Un chico dice: «A mí las apps no me enganchan. Yo lo controlo todo». ¿Qué sesgo puede tener? Explícalo."
+        "pregunta": "(Repaso de la sesión 58) Un chico dice: «A mí las apps no me enganchan. Yo lo controlo todo». ¿Qué sesgo puede tener? Explícalo."
        }
       ]
      },
@@ -8489,7 +9959,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 53,
+    "n": 63,
     "titulo": "Algoritmos y burbujas",
     "idea": "Un algoritmo elige lo que ves según lo que te engancha; junto con lo que tú eliges, puede encerrarte en una burbuja.",
     "arranque": {
@@ -8517,7 +9987,7 @@ const CURSO = [
         "puntos": [
          "Idea que hizo famosa el activista Eli Pariser en 2011",
          "Desde dentro no se ve: parece que el mundo es así",
-         "Se junta con el sesgo de confirmación (sesión 45)",
+         "Se junta con el sesgo de confirmación (sesión 55)",
          "Ojo: muchos estudios la ven menos cerrada de lo que se temía"
         ]
        },
@@ -8624,7 +10094,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 45) ¿Qué es el sesgo de confirmación?"
+        "pregunta": "(Repaso de la sesión 55) ¿Qué es el sesgo de confirmación?"
        }
       ]
      },
@@ -8640,8 +10110,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 54,
-    "titulo": "Repaso y examen de la unidad 9",
+    "n": 64,
+    "titulo": "Repaso y examen de la unidad 13",
     "idea": "Repasamos cómo intentan persuadirnos: manipulación, técnicas de la publicidad, influencers, diseño que engancha y algoritmos.",
     "arranque": {
      "texto": "Un día cualquiera: una oferta «solo hoy», un influencer con código de descuento, una notificación, un vídeo detrás de otro.",
@@ -8649,11 +10119,11 @@ const CURSO = [
     },
     "bloques": [
      {
-      "titulo": "Repaso de la unidad 9",
+      "titulo": "Repaso de la unidad 13",
       "diapositivas": [
        {
         "tipo": "contraste",
-        "titulo": "Sesión 4 · Convencer y manipular",
+        "titulo": "Sesión 9 · Convencer y manipular",
         "izq": {
          "titulo": "Manipular",
          "puntos": [
@@ -8674,7 +10144,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 50 · Técnicas de la publicidad",
+        "titulo": "Sesión 60 · Técnicas de la publicidad",
         "cabecera": [
          "Técnica",
          "Qué hace",
@@ -8705,7 +10175,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Sesión 51 · Influencers",
+        "titulo": "Sesión 61 · Influencers",
         "puntos": [
          "Recomendar no es vender: ¿le paga o le regala algo una marca?",
          "**Publicidad encubierta:** un anuncio disfrazado de opinión personal.",
@@ -8715,7 +10185,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Sesión 52 · Diseño que engancha",
+        "titulo": "Sesión 62 · Diseño que engancha",
         "cabecera": [
          "Truco",
          "Qué hace"
@@ -8741,7 +10211,7 @@ const CURSO = [
        },
        {
         "tipo": "concepto",
-        "titulo": "Sesión 53 · Algoritmos y burbujas",
+        "titulo": "Sesión 63 · Algoritmos y burbujas",
         "texto": "El **algoritmo** te enseña sobre todo lo que te engancha. En una **burbuja de filtros** acabas viendo solo lo que ya piensas.",
         "puntos": [
          "No busca la verdad: busca que sigas mirando",
@@ -8815,10 +10285,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la unidad 8) ¿Qué es un sesgo cognitivo?"
+        "pregunta": "(Repaso de la unidad 12) ¿Qué es un sesgo cognitivo?"
        },
        {
-        "pregunta": "(Repaso de la unidad 2) «Todo el mundo lo hace, así que estará bien». ¿Qué falacia es?"
+        "pregunta": "(Repaso de la unidad 4) «Todo el mundo lo hace, así que estará bien». ¿Qué falacia es?"
        }
       ]
      },
@@ -8837,12 +10307,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 10,
+  "unidad": 14,
   "titulo": "Pensar por uno mismo",
   "trimestre": "3.er trimestre · Decidir",
   "sesiones": [
    {
-    "n": 55,
+    "n": 65,
     "titulo": "Autonomía",
     "idea": "Ser autónomo es decidir con tus propias razones; pensar por uno mismo no es pensar solo, sino escuchar a otros y juzgar tú.",
     "arranque": {
@@ -8912,7 +10382,7 @@ const CURSO = [
         "titulo": "Caso 2 · Una chica y la médica",
         "caso": "Una chica tiene tos. Su médica le receta un jarabe y se lo toma. ¿Ha dejado de pensar por sí misma?",
         "pasos": [
-         "Esa chica no sabe de medicina; la médica sí (sesión 7).",
+         "Esa chica no sabe de medicina; la médica sí (sesión 12).",
          "Nadie puede comprobarlo todo: fiarse de un experto en su campo es una buena razón.",
          "Kant criticaba otra cosa: dejar que otros piensen siempre por ti, por pereza o por miedo.",
          "Conclusión: decide ella, con buenas razones. Autonomía no es hacerlo todo solo."
@@ -8933,12 +10403,12 @@ const CURSO = [
       ]
      },
      {
-      "titulo": "Conexión con la unidad 9",
+      "titulo": "Conexión con la unidad 13",
       "diapositivas": [
        {
         "tipo": "lista",
         "titulo": "Quién tira de nosotros",
-        "texto": "En la unidad 9 vimos cosas que pueden decidir por nosotros sin que lo notemos:",
+        "texto": "En la unidad 13 vimos cosas que pueden decidir por nosotros sin que lo notemos:",
         "puntos": [
          "La publicidad y sus técnicas",
          "Los influencers",
@@ -8975,7 +10445,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 51) ¿Qué es la publicidad encubierta?"
+        "pregunta": "(Repaso de la sesión 61) ¿Qué es la publicidad encubierta?"
        }
       ]
      },
@@ -8991,7 +10461,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 56,
+    "n": 66,
     "titulo": "Usar la IA con criterio",
     "idea": "La IA puede ayudar y acertar, pero también inventa datos y fuentes con total seguridad: se comprueba como cualquier otra fuente.",
     "arranque": {
@@ -9042,7 +10512,7 @@ const CURSO = [
         "puntos": [
          "No miente a propósito: escribe lo que suena probable",
          "Por eso suena igual de segura",
-         "Sentirse seguro no es saber (sesión 31)"
+         "Sentirse seguro no es saber (sesión 41)"
         ]
        }
       ]
@@ -9055,7 +10525,7 @@ const CURSO = [
         "titulo": "Cuatro comprobaciones",
         "puntos": [
          "**Busca la fuente:** ¿existe ese libro, ese enlace, esa cita?",
-         "**Lectura lateral:** mira qué dicen otras fuentes fiables (sesión 35).",
+         "**Lectura lateral:** mira qué dicen otras fuentes fiables (sesión 45).",
          "**Datos y fechas:** compruébalos siempre fuera de la IA.",
          "**Pide la fuente** a la IA, y compruébala tú: también puede inventarla."
         ]
@@ -9089,7 +10559,7 @@ const CURSO = [
         "pasos": [
          "Las IA inventan a veces, no siempre. Muchas veces aciertan.",
          "Ese chico lo busca en la web del museo: se inauguró en 1997. Es verdad.",
-         "Rechazarlo por venir de una IA es juzgar el origen, no el dato (como en la sesión 20).",
+         "Rechazarlo por venir de una IA es juzgar el origen, no el dato (como en la sesión 25).",
          "Conclusión: un dato no es verdad ni mentira por venir de una IA. Se comprueba."
         ],
         "pregunta": "Las IA inventan cosas. ¿Entonces el dato es falso?"
@@ -9123,7 +10593,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 52) ¿Qué es el scroll infinito? ¿Por qué engancha?"
+        "pregunta": "(Repaso de la sesión 62) ¿Qué es el scroll infinito? ¿Por qué engancha?"
        }
       ]
      },
@@ -9139,7 +10609,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 57,
+    "n": 67,
     "titulo": "Cambiar de opinión",
     "idea": "Cambiar de opinión por buenas razones cuesta, pero es una virtud: demuestra que piensas, no que pierdes.",
     "arranque": {
@@ -9156,7 +10626,7 @@ const CURSO = [
         "texto": "Es dejar una idea cuando aparecen razones mejores que las que tenías.",
         "puntos": [
          "No es rendirse: es aprender",
-         "Ya lo vimos en la sesión 1: el pensador crítico cambia",
+         "Ya lo vimos en la sesión 6: el pensador crítico cambia",
          "Mantener una idea con buenas razones también es pensar"
         ]
        },
@@ -9165,7 +10635,7 @@ const CURSO = [
         "titulo": "¿Por qué cuesta tanto?",
         "puntos": [
          "**Orgullo:** parece que pierdo o que quedo mal.",
-         "**Sesgo de confirmación:** busco solo lo que me da la razón (sesión 45).",
+         "**Sesgo de confirmación:** busco solo lo que me da la razón (sesión 55).",
          "**Grupo:** mis amigos piensan lo mismo.",
          "**Costumbre:** llevo mucho tiempo creyéndolo."
         ]
@@ -9273,7 +10743,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 55) ¿Pensar por uno mismo es pensar solo? Explícalo."
+        "pregunta": "(Repaso de la sesión 65) ¿Pensar por uno mismo es pensar solo? Explícalo."
        }
       ]
      },
@@ -9289,7 +10759,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 58,
+    "n": 68,
     "titulo": "Entender antes de criticar",
     "idea": "Antes de criticar una idea hay que entenderla en su versión más razonable: eso es el principio de caridad.",
     "arranque": {
@@ -9306,7 +10776,7 @@ const CURSO = [
         "texto": "Es entender la idea del otro en su versión más razonable antes de criticarla.",
         "puntos": [
          "Aquí «caridad» significa generosidad al interpretar",
-         "Es lo contrario del hombre de paja (sesión 21)",
+         "Es lo contrario del hombre de paja (sesión 26)",
          "No es darle la razón: es entenderle bien"
         ]
        },
@@ -9378,7 +10848,7 @@ const CURSO = [
         "caso": "Un chico escribe: «Todos los que juegan a la consola son unos vagos». Una chica contesta: «O sea, que un compañero, que juega y saca sobresalientes, es un vago».",
         "pasos": [
          "¿Qué dijo el chico? «Todos». La chica no cambia sus palabras.",
-         "Saca lo que se sigue de lo que él dijo: es un contraejemplo (sesión 17), no una deformación.",
+         "Saca lo que se sigue de lo que él dijo: es un contraejemplo (sesión 22), no una deformación.",
          "Con caridad podría preguntar: «¿Quieres decir todos o algunos?». Pero no puede inventarse otra idea.",
          "Conclusión: criticar lo que el otro dijo de verdad no es hombre de paja, aunque le deje mal."
         ],
@@ -9438,7 +10908,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 53) ¿Qué es una burbuja de filtros?"
+        "pregunta": "(Repaso de la sesión 63) ¿Qué es una burbuja de filtros?"
        }
       ]
      },
@@ -9454,7 +10924,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 59,
+    "n": 69,
     "titulo": "Caso final",
     "idea": "Para analizar un anuncio o una noticia usamos todo el curso: qué dice, qué razones da, quién lo dice y qué trucos usa.",
     "arranque": {
@@ -9480,11 +10950,11 @@ const CURSO = [
         "tipo": "lista",
         "titulo": "Cinco preguntas de todo el curso",
         "puntos": [
-         "**¿Qué me piden creer?** (unidades 1 y 3)",
-         "**¿Qué razones dan? ¿Son buenas?** (unidades 3, 4 y 5)",
-         "**¿Quién lo dice y qué gana?** (unidades 2 y 6)",
+         "**¿Qué me piden creer?** (unidades 3 y 5)",
+         "**¿Qué razones dan? ¿Son buenas?** (unidades 5, 6 y 9)",
+         "**¿Quién lo dice y qué gana?** (unidades 4 y 10)",
          "**¿Los números dicen lo que parece?**",
-         "**¿Qué trucos y sesgos usan?** (unidades 8 y 9)"
+         "**¿Qué trucos y sesgos usan?** (unidades 12 y 13)"
         ]
        }
       ]
@@ -9508,9 +10978,9 @@ const CURSO = [
         "titulo": "Paso 2 · Quién lo dice",
         "caso": "Un youtuber famoso con bata blanca recomienda la bebida. No aparece #publi.",
         "pasos": [
-         "La bata no lo convierte en experto: creerle por eso es falacia de autoridad (sesión 8).",
-         "Simpatía: nos cae bien y bajamos la guardia (sesión 50).",
-         "Sin #publi: posible publicidad encubierta (sesión 51).",
+         "La bata no lo convierte en experto: creerle por eso es falacia de autoridad (sesión 13).",
+         "Simpatía: nos cae bien y bajamos la guardia (sesión 60).",
+         "Sin #publi: posible publicidad encubierta (sesión 61).",
          "Conclusión: su opinión no es una prueba, y puede que cobre por darla."
         ]
        },
@@ -9521,7 +10991,7 @@ const CURSO = [
         "pasos": [
          "¿Un 40 % más que qué? ¿Medido cómo? Sin esos datos, la cifra no dice nada.",
          "¿9 de cada 10 de quién? ¿A cuántos preguntaron?",
-         "Aunque fuera cierto, que muchos la tomen no prueba que funcione: ad populum (sesión 9).",
+         "Aunque fuera cierto, que muchos la tomen no prueba que funcione: ad populum (sesión 14).",
          "Conclusión: números que suenan bien, pero sin origen ni muestra."
         ]
        },
@@ -9548,7 +11018,7 @@ const CURSO = [
         "pasos": [
          "Sí emociona y sale una bata, como en VITAFOCUS.",
          "Pero ella sabe del tema, y los estudios muestran que el casco reduce las lesiones en la cabeza.",
-         "La emoción acompaña a una razón que se puede comprobar; no la sustituye (sesión 22).",
+         "La emoción acompaña a una razón que se puede comprobar; no la sustituye (sesión 27).",
          "Conclusión: emoción o autoridad no son trampa por sí solas. Mira si hay razones debajo."
         ],
         "pregunta": "Emoción y bata blanca, como VITAFOCUS. ¿También manipula?"
@@ -9582,7 +11052,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 56) Una IA te da un dato y te dice de qué fuente lo ha sacado. ¿Qué debes hacer antes de usarlo?"
+        "pregunta": "(Repaso de la sesión 66) Una IA te da un dato y te dice de qué fuente lo ha sacado. ¿Qué debes hacer antes de usarlo?"
        }
       ]
      },
@@ -9598,7 +11068,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 60,
+    "n": 70,
     "titulo": "Repaso final del curso",
     "idea": "Repasamos las herramientas de todo el curso para razonar, informarnos y decidir por nosotros mismos.",
     "arranque": {
@@ -9618,19 +11088,19 @@ const CURSO = [
         ],
         "filas": [
          [
-          "U1 · Pensar críticamente",
+          "U3 · Pensar críticamente",
           "Pedir razones; convencer no es manipular"
          ],
          [
-          "U2 · Autoridad e influencia",
+          "U4 · Autoridad e influencia",
           "Fiarse del experto en su campo; la fama no es saber"
          ],
          [
-          "U3 · Argumentar",
+          "U5 · Argumentar",
           "¿Es verdad?, ¿viene a cuento?, ¿es suficiente?"
          ],
          [
-          "U4 · Falacias I",
+          "U6 · Falacias I",
           "Atacar, deformar o desviar no son razones; la emoción no basta"
          ]
         ]
@@ -9644,15 +11114,15 @@ const CURSO = [
         ],
         "filas": [
          [
-          "U5 · Falacias II",
+          "U9 · Falacias II",
           "Generalizar, falsos dilemas y causas falsas"
          ],
          [
-          "U6 · Información y fuentes",
+          "U10 · Información y fuentes",
           "Quién lo dice, cómo lo sabe y qué gana"
          ],
          [
-          "U7 · Emociones, conflictos y dilemas",
+          "U11 · Emociones, conflictos y dilemas",
           "Las emociones informan; conflictos y dilemas se piensan con razones"
          ]
         ]
@@ -9666,15 +11136,15 @@ const CURSO = [
         ],
         "filas": [
          [
-          "U8 · Sesgos",
+          "U12 · Sesgos",
           "Atajos mentales que ayudan, pero fallan de forma predecible"
          ],
          [
-          "U9 · Persuasión y manipulación",
+          "U13 · Persuasión y manipulación",
           "Convencer da razones; manipular esquiva tu juicio"
          ],
          [
-          "U10 · Pensar por uno mismo",
+          "U14 · Pensar por uno mismo",
           "Comprobar, cambiar por razones y entender antes de criticar"
          ]
         ]
@@ -9710,9 +11180,9 @@ const CURSO = [
         "titulo": "Caso · Con todo el curso",
         "caso": "«Mañana no hay clase. Lo ha dicho mi primo, que lo ha leído en un grupo de WhatsApp.»",
         "pasos": [
-         "¿Cómo lo sabe mi primo? Solo lo ha leído en un grupo. ¿Quién lo dijo primero? (unidad 6)",
-         "Se comparte rápido y sin origen: puede ser un bulo (sesión 34).",
-         "¿Me lo creo porque quiero que sea verdad? Cuidado con los sesgos (unidad 8).",
+         "¿Cómo lo sabe mi primo? Solo lo ha leído en un grupo. ¿Quién lo dijo primero? (unidad 10)",
+         "Se comparte rápido y sin origen: puede ser un bulo (sesión 44).",
+         "¿Me lo creo porque quiero que sea verdad? Cuidado con los sesgos (unidad 12).",
          "Conclusión: lo compruebo en la web del instituto. Como el primer día: pedir razones."
         ]
        },
@@ -9722,7 +11192,7 @@ const CURSO = [
         "caso": "«Casi todos los médicos del mundo dicen que fumar provoca cáncer.»",
         "pasos": [
          "Parece las dos: «muchos lo dicen» y «lo dicen expertos».",
-         "Pero no es gente cualquiera: son expertos en su campo, y casi todos de acuerdo (consenso, sesión 7).",
+         "Pero no es gente cualquiera: son expertos en su campo, y casi todos de acuerdo (consenso, sesión 12).",
          "Y no piden fe: hay muchísimos estudios que lo muestran.",
          "Conclusión: fiarse del consenso de los expertos es razonable. La falacia es fiarse de quien no sabe."
         ],
@@ -9766,10 +11236,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la unidad 7) Un chico dice: «Ante un conflicto, lo mejor es ceder siempre». ¿Es verdad? ¿Por qué?"
+        "pregunta": "(Repaso de la unidad 11) Un chico dice: «Ante un conflicto, lo mejor es ceder siempre». ¿Es verdad? ¿Por qué?"
        },
        {
-        "pregunta": "(Repaso de la unidad 9) ¿Cuál es la diferencia entre convencer y manipular?"
+        "pregunta": "(Repaso de la unidad 13) ¿Cuál es la diferencia entre convencer y manipular?"
        }
       ]
      },
@@ -9788,12 +11258,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 11,
+  "unidad": 15,
   "titulo": "El arte de dialogar",
   "trimestre": "Ampliación · Convivir y cuidar",
   "sesiones": [
    {
-    "n": 61,
+    "n": 71,
     "titulo": "¿Qué es dialogar?",
     "idea": "Dialogar no es hablar por turnos hasta que uno gana: es pensar juntos para entender mejor un problema.",
     "arranque": {
@@ -9943,7 +11413,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 20) ¿Qué es el ataque a la persona? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 25) ¿Qué es el ataque a la persona? Pon un ejemplo."
        }
       ]
      },
@@ -9959,7 +11429,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 62,
+    "n": 72,
     "titulo": "Escuchar y preguntar",
     "idea": "Escuchar de verdad es poder repetir con tus palabras lo que dice el otro; después, se le piden razones para entenderle.",
     "arranque": {
@@ -10043,8 +11513,8 @@ const CURSO = [
         "caso": "Un chico dice que le gusta una serie. Otro chico le suelta: «¿Por qué? ¿Cómo lo sabes? ¿Seguro? ¿Y eso por qué?», sin esperar las respuestas, para dejarle en ridículo.",
         "pasos": [
          "Parece que sí: pedir razones es una herramienta del diálogo.",
-         "Pero no espera las respuestas: no escucha. Y pregunta para pillar, no para entender (sesión 12).",
-         "Además, «me gusta» es un gusto: habla del primero y no hay que demostrarlo (sesión 2).",
+         "Pero no espera las respuestas: no escucha. Y pregunta para pillar, no para entender (sesión 17).",
+         "Además, «me gusta» es un gusto: habla del primero y no hay que demostrarlo (sesión 7).",
          "Conclusión: preguntar ayuda al diálogo solo si es para entender y escuchas la respuesta."
         ],
         "pregunta": "Ese chico pide razones todo el rato. ¿Está dialogando bien?"
@@ -10061,7 +11531,7 @@ const CURSO = [
          "titulo": "No es",
          "puntos": [
           "Repetir como un loro, palabra por palabra",
-          "Cambiar lo que dijo (hombre de paja, sesión 21)",
+          "Cambiar lo que dijo (hombre de paja, sesión 26)",
           "Darle la razón"
          ]
         },
@@ -10103,7 +11573,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 12) ¿Qué diferencia hay entre una pregunta cerrada y una abierta? Pon un ejemplo de cada una."
+        "pregunta": "(Repaso de la sesión 17) ¿Qué diferencia hay entre una pregunta cerrada y una abierta? Pon un ejemplo de cada una."
        }
       ]
      },
@@ -10119,7 +11589,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 63,
+    "n": 73,
     "titulo": "No estar de acuerdo sin atacar",
     "idea": "Se puede no estar de acuerdo sin atacar: se critica la idea con razones, nunca a la persona, y se puede cambiar de idea.",
     "arranque": {
@@ -10136,9 +11606,9 @@ const CURSO = [
         "puntos": [
          "**Escuchar de verdad:** poder repetir lo que dice el otro.",
          "**Dar razones, no gritar:** cuenta el mejor argumento, no la voz más alta.",
-         "**Responder a la mejor versión** de lo que dice el otro (sesión 58).",
-         "**Criticar la idea, no la persona** (sesión 20).",
-         "**Poder cambiar de idea** si hay razones mejores (sesión 57)."
+         "**Responder a la mejor versión** de lo que dice el otro (sesión 68).",
+         "**Criticar la idea, no la persona** (sesión 25).",
+         "**Poder cambiar de idea** si hay razones mejores (sesión 67)."
         ]
        },
        {
@@ -10183,7 +11653,7 @@ const CURSO = [
         "titulo": "Caso 1 · Del ataque a la idea",
         "caso": "Una chica: «Los videojuegos deberían tener un límite de horas». Un chico: «Lo dices porque eres malísima jugando».",
         "pasos": [
-         "El chico ataca a la chica, no a su idea: es un ataque a la persona (sesión 20).",
+         "El chico ataca a la chica, no a su idea: es un ataque a la persona (sesión 25).",
          "Sin ataque, el chico podría decir: «No lo veo así: prefiero que cada familia decida su límite».",
          "Ahora hay una razón que la chica puede pensar y contestar.",
          "Conclusión: la misma opinión contraria, dicha sin ataque, hace avanzar la conversación."
@@ -10197,7 +11667,7 @@ const CURSO = [
          "La chica no ataca: corrige un dato y da una razón que se puede comprobar.",
          "El chico lo comprueba y cambia de idea.",
          "¿Ha perdido el chico? No: ahora sabe algo que no sabía.",
-         "Conclusión: reconocer «tienes razón» no es perder, es aprender (sesión 57)."
+         "Conclusión: reconocer «tienes razón» no es perder, es aprender (sesión 67)."
         ]
        },
        {
@@ -10282,7 +11752,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 21) ¿Qué es el hombre de paja? ¿Por qué estropea una conversación?"
+        "pregunta": "(Repaso de la sesión 26) ¿Qué es el hombre de paja? ¿Por qué estropea una conversación?"
        }
       ]
      },
@@ -10300,12 +11770,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 12,
+  "unidad": 16,
   "titulo": "Grupo y cohesión",
   "trimestre": "Ampliación · Convivir y cuidar",
   "sesiones": [
    {
-    "n": 64,
+    "n": 74,
     "titulo": "¿Grupo o montón?",
     "idea": "Un montón es gente que está junta sin más; un grupo se relaciona, tiene un objetivo común, normas, roles y un «nosotros».",
     "arranque": {
@@ -10426,7 +11896,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 25) Un chico ve a dos chicos de una cuadrilla gritando en el metro y dice: «Los de esa cuadrilla son todos unos maleducados». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "(Repaso de la sesión 35) Un chico ve a dos chicos de una cuadrilla gritando en el metro y dice: «Los de esa cuadrilla son todos unos maleducados». ¿Qué falacia es? ¿Por qué?"
        }
       ]
      },
@@ -10442,7 +11912,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 65,
+    "n": 75,
     "titulo": "La cohesión",
     "idea": "La cohesión es la fuerza que mantiene unido a un grupo; no es pensar todos igual ni cerrarse a los de fuera.",
     "arranque": {
@@ -10482,7 +11952,7 @@ const CURSO = [
          "titulo": "No es cohesión",
          "puntos": [
           "Que todos piensen igual",
-          "Callar lo que piensas para no desentonar (la conformidad, sesión 10)",
+          "Callar lo que piensas para no desentonar (la conformidad, sesión 15)",
           "Cerrarse a los de fuera",
           "Dejar a alguien fuera"
          ]
@@ -10575,7 +12045,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 10) En el experimento de las líneas, ¿qué pasaba cuando una sola persona del grupo decía la respuesta correcta?"
+        "pregunta": "(Repaso de la sesión 15) En el experimento de las líneas, ¿qué pasaba cuando una sola persona del grupo decía la respuesta correcta?"
        }
       ]
      },
@@ -10591,7 +12061,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 66,
+    "n": 76,
     "titulo": "Nosotros y ellos",
     "idea": "El grupo puede hacernos tratar peor a los de fuera y decidir mal si nadie se atreve a decir «no».",
     "arranque": {
@@ -10609,7 +12079,7 @@ const CURSO = [
         "puntos": [
          "Nuestro grupo: **nosotros**. El de fuera: **ellos**",
          "Aparece muy rápido, incluso con grupos hechos al azar",
-         "Puede acabar en estereotipos: ideas fijas sobre «ellos» (sesión 25)"
+         "Puede acabar en estereotipos: ideas fijas sobre «ellos» (sesión 35)"
         ]
        },
        {
@@ -10635,7 +12105,7 @@ const CURSO = [
         "puntos": [
          "Lo estudió el psicólogo **Irving Janis** (1972)",
          "Todos creen que los demás están de acuerdo",
-         "Recuerda la sesión 10: la conformidad de Asch"
+         "Recuerda la sesión 15: la conformidad de Asch"
         ]
        },
        {
@@ -10661,7 +12131,7 @@ const CURSO = [
          "**Grupo nominal:** cada uno escribe sus ideas en silencio; luego se puntúan todas",
          "Así cuentan también las ideas de quien habla menos, y no mandan siempre los mismos",
          "**Dos columnas:** de cada propuesta, sus ventajas y las consecuencias que no queremos",
-         "Se juzga la propuesta, no a quien la hizo (sesión 20: ad hominem)"
+         "Se juzga la propuesta, no a quien la hizo (sesión 25: ad hominem)"
         ]
        },
        {
@@ -10705,7 +12175,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 20) Una chica propone un plan para la cuadrilla y un chico contesta: «Tú qué vas a saber, si siempre llegas tarde». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "(Repaso de la sesión 25) Una chica propone un plan para la cuadrilla y un chico contesta: «Tú qué vas a saber, si siempre llegas tarde». ¿Qué falacia es? ¿Por qué?"
        }
       ]
      },
@@ -10723,12 +12193,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 13,
+  "unidad": 17,
   "titulo": "Mi huella en el planeta",
   "trimestre": "Ampliación · Convivir y cuidar",
   "sesiones": [
    {
-    "n": 67,
+    "n": 77,
     "titulo": "¿Qué mide la huella ecológica?",
     "idea": "La huella ecológica estima cuánta naturaleza hace falta para lo que consumimos; si pasa de la biocapacidad, gastamos más de lo que el planeta repone.",
     "arranque": {
@@ -10876,7 +12346,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 32) Escribe las tres preguntas que le hacemos a una fuente."
+        "pregunta": "(Repaso de la sesión 42) Escribe las tres preguntas que le hacemos a una fuente."
        }
       ]
      },
@@ -10892,7 +12362,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 68,
+    "n": 78,
     "titulo": "Comparar huellas: total, por persona y quién paga",
     "idea": "Para comparar huellas hay que mirar el total y lo que toca por persona, qué pesa más y quién sufre las consecuencias.",
     "arranque": {
@@ -10925,7 +12395,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Tres formas de comparar países (como en la sesión 87)",
+        "titulo": "Tres formas de comparar países (como en la sesión 97)",
         "cabecera": [
          "Pregunta",
          "Qué cifra es",
@@ -11038,7 +12508,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 88) Un gráfico de barras sobre el CO₂ tiene el eje vertical empezando en 90. ¿Qué efecto produce?"
+        "pregunta": "(Repaso de la sesión 98) Un gráfico de barras sobre el CO₂ tiene el eje vertical empezando en 90. ¿Qué efecto produce?"
        }
       ]
      },
@@ -11054,7 +12524,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 69,
+    "n": 79,
     "titulo": "Greenwashing y responsabilidad",
     "idea": "El greenwashing pinta de verde lo que no lo es; y para reducir la huella cuentan los gestos de cada uno y las decisiones colectivas.",
     "arranque": {
@@ -11078,7 +12548,7 @@ const CURSO = [
        {
         "tipo": "lista",
         "titulo": "Señales de greenwashing",
-        "texto": "Son pistas, no pruebas (como en la sesión 32).",
+        "texto": "Son pistas, no pruebas (como en la sesión 42).",
         "puntos": [
          "**Palabras vagas** sin datos: «eco», «natural», «verde», «sostenible»",
          "**Dibujos** de hojas, árboles o planetas que no dicen nada",
@@ -11136,7 +12606,7 @@ const CURSO = [
         "pasos": [
          "¿Quién lo dice? Una empresa que vende petróleo.",
          "¿Qué gana? Según sus críticos, que miremos los gestos de cada persona más que la energía que vende ella.",
-         "¿Eso hace falsa la huella personal? No: rechazar una idea por quién la dice es un ataque a la persona (sesión 20).",
+         "¿Eso hace falsa la huella personal? No: rechazar una idea por quién la dice es un ataque a la persona (sesión 25).",
          "Conclusión: la huella personal es útil, pero no es toda la historia. Miro también a empresas y gobiernos."
         ]
        }
@@ -11159,7 +12629,7 @@ const CURSO = [
         "tipo": "contraste",
         "titulo": "¿Lo que hago yo o lo que decidimos juntos?",
         "izq": {
-         "titulo": "Falso dilema (sesión 26)",
+         "titulo": "Falso dilema (sesión 36)",
          "puntos": [
           "«Solo cuenta lo que hago yo»",
           "«Lo que hago yo no sirve de nada»",
@@ -11216,7 +12686,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 51) ¿Qué es la publicidad encubierta?"
+        "pregunta": "(Repaso de la sesión 61) ¿Qué es la publicidad encubierta?"
        }
       ]
      },
@@ -11234,12 +12704,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 14,
+  "unidad": 18,
   "titulo": "Decidir y defender mis ideas",
   "trimestre": "Ampliación · Convivir y cuidar",
   "sesiones": [
    {
-    "n": 70,
+    "n": 80,
     "titulo": "¿Lo necesito o lo quiero?",
     "idea": "Una necesidad nos hace falta para vivir bien; un deseo, no. La publicidad disfraza deseos de necesidades, y una compra arrastra a otra.",
     "arranque": {
@@ -11303,7 +12773,7 @@ const CURSO = [
         "caso": "Un chico entra en clase con zapatillas nuevas y todos le miran. Texto: «Sé el que todos miran. Ya las tiene medio instituto».",
         "pasos": [
          "«Sé el que todos miran»: **publicidad aspiracional**. Te vende cómo serás, no las zapatillas.",
-         "«Ya las tiene medio instituto»: **FOMO**. Te da miedo quedarte fuera, como la pertenencia (sesión 50).",
+         "«Ya las tiene medio instituto»: **FOMO**. Te da miedo quedarte fuera, como la pertenencia (sesión 60).",
          "¿Qué pasa si no las compro? Mis zapatillas siguen sirviendo. Es un **deseo**.",
          "Conclusión: el anuncio disfraza un deseo de necesidad. Quererlas no es malo, pero sé qué estoy comprando."
         ]
@@ -11387,7 +12857,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 50) Escribe los tres frenos antes de comprar."
+        "pregunta": "(Repaso de la sesión 60) Escribe los tres frenos antes de comprar."
        }
       ]
      },
@@ -11403,7 +12873,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 71,
+    "n": 81,
     "titulo": "Construir tu propio argumento",
     "idea": "Para defender una opinión: conclusión clara, dos o tres razones, un ejemplo y la objeción previsible con su respuesta.",
     "arranque": {
@@ -11420,7 +12890,7 @@ const CURSO = [
         "texto": "Hoy construyes el tuyo: tú solo y por escrito.",
         "puntos": [
          "**1. Conclusión:** lo que defiendo, dicho claro y en una frase.",
-         "**2. Razones:** dos o tres, que pasen las tres preguntas (sesión 15).",
+         "**2. Razones:** dos o tres, que pasen las tres preguntas (sesión 20).",
          "**3. Ejemplo:** un caso que muestre lo que digo.",
          "**4. Objeción y respuesta:** qué diría quien no está de acuerdo, y mi respuesta."
         ]
@@ -11503,8 +12973,8 @@ const CURSO = [
         "caso": "Un chico defiende el móvil en el recreo y escribe: «Alguien dirá que los que quieren prohibirlo odian la tecnología. Pero eso es ridículo».",
         "pasos": [
          "Parece que sí: tiene la pieza 4.",
-         "Pero esa objeción está deformada: nadie ha dicho eso. Es un hombre de paja (sesión 21).",
-         "Con el principio de caridad (sesión 58), busca la objeción más fuerte: «el móvil aísla y se deja de jugar juntos».",
+         "Pero esa objeción está deformada: nadie ha dicho eso. Es un hombre de paja (sesión 26).",
+         "Con el principio de caridad (sesión 68), busca la objeción más fuerte: «el móvil aísla y se deja de jugar juntos».",
          "Conclusión: responder a una objeción débil es trampa. La buena objeción es la mejor versión del otro."
         ],
         "pregunta": "Ese chico ha escrito una objeción y la ha respondido. ¿Su argumento está completo?"
@@ -11522,7 +12992,7 @@ const CURSO = [
          "¿Cada razón es verdad, viene a cuento y es suficiente?",
          "¿El ejemplo muestra de verdad lo que digo?",
          "¿He respondido a la objeción más fuerte, no a una deformada?",
-         "Si no sé responderla, quizá toca cambiar de opinión (sesión 57)."
+         "Si no sé responderla, quizá toca cambiar de opinión (sesión 67)."
         ]
        }
       ]
@@ -11554,7 +13024,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 17) ¿Qué es un contraejemplo? ¿Cuántos hacen falta para tumbar un «todos»?"
+        "pregunta": "(Repaso de la sesión 22) ¿Qué es un contraejemplo? ¿Cuántos hacen falta para tumbar un «todos»?"
        }
       ]
      },
@@ -11572,12 +13042,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 15,
+  "unidad": 19,
   "titulo": "¿Quién soy?",
   "trimestre": "Ampliación · Crecer y convivir",
   "sesiones": [
    {
-    "n": 72,
+    "n": 82,
     "titulo": "¿Qué es la identidad?",
     "idea": "La identidad es lo que nos hace ser quienes somos; la forman factores internos y externos, elegidos y no elegidos, y ninguna etiqueta la resume.",
     "arranque": {
@@ -11677,7 +13147,7 @@ const CURSO = [
         "caso": "Un chico suspende un examen de mates. Esa tarde dice: «Soy malo en mates. Yo soy así y no voy a cambiar».",
         "pasos": [
          "¿Cómo lo sabes? Ese chico solo tiene un examen.",
-         "Es una generalización **apresurada** (sesión 25): de un caso pasa a «siempre».",
+         "Es una generalización **apresurada** (sesión 35): de un caso pasa a «siempre».",
          "Además, las habilidades se entrenan: no son una marca fija.",
          "Conclusión: «He suspendido este examen» es un hecho. «Soy malo en mates» es una etiqueta que se pone él mismo."
         ]
@@ -11688,7 +13158,7 @@ const CURSO = [
         "caso": "En el equipo todos llaman a un chico «el gracioso». Un día llega serio y callado. Le dicen: «¿Qué te pasa? Tú no eres así».",
         "pasos": [
          "Una **etiqueta** es una palabra que resume a alguien y deja fuera casi todo.",
-         "Pasa como en el efecto halo (sesión 46): un rasgo tapa todo lo demás.",
+         "Pasa como en el efecto halo (sesión 56): un rasgo tapa todo lo demás.",
          "Ese chico también puede estar triste, tener miedo o hablar en serio.",
          "Conclusión: el «yo» no es una etiqueta. Una persona es muchas cosas a la vez."
         ]
@@ -11699,7 +13169,7 @@ const CURSO = [
         "caso": "Una chica dice: «Mi música favorita la he elegido yo, libremente. Nadie me ha influido».",
         "pasos": [
          "Parece que sí: nadie la obliga a escuchar nada.",
-         "Pero esa música la ha oído en casa, en su cuadrilla y en lo que le enseña el algoritmo (sesión 53).",
+         "Pero esa música la ha oído en casa, en su cuadrilla y en lo que le enseña el algoritmo (sesión 63).",
          "Eso no la hace falsa: sigue siendo su gusto, y ella decide qué hace con él.",
          "Conclusión: casi nada es elegido del todo ni impuesto del todo. Casi todo es mezcla."
         ],
@@ -11734,7 +13204,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 66) ¿Qué es el favoritismo hacia el propio grupo? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 76) ¿Qué es el favoritismo hacia el propio grupo? Pon un ejemplo."
        }
       ]
      },
@@ -11750,7 +13220,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 73,
+    "n": 83,
     "titulo": "Identidad individual y colectiva",
     "idea": "Tenemos una identidad individual y varias colectivas a la vez; reducir a alguien a un solo grupo es injusto y peligroso.",
     "arranque": {
@@ -11777,7 +13247,7 @@ const CURSO = [
         "puntos": [
          "Responde a la pregunta: **¿con quiénes soy «nosotros»?**",
          "Cuadrilla, equipo, lengua, barrio, origen, religión",
-         "Como vimos en la sesión 64: un grupo siente un «nosotros»"
+         "Como vimos en la sesión 74: un grupo siente un «nosotros»"
         ]
        },
        {
@@ -11817,7 +13287,7 @@ const CURSO = [
         "caso": "Tras un derbi, en el grupo del equipo alguien escribe sobre un compañero: «Es de la Real. No os fieis de él para nada».",
         "pasos": [
          "Se reduce a ese compañero a **una sola** pertenencia: su equipo.",
-         "Es «nosotros y ellos» (sesión 66): tratar peor a los de fuera por ser de fuera.",
+         "Es «nosotros y ellos» (sesión 76): tratar peor a los de fuera por ser de fuera.",
          "¿Viene a cuento? Ser de la Real no dice nada de si es de fiar.",
          "Conclusión: reducir a alguien a un solo grupo es injusto y abre la puerta al desprecio."
         ]
@@ -11825,12 +13295,12 @@ const CURSO = [
        {
         "tipo": "trampa",
         "titulo": "Mejor no ser de ningún grupo",
-        "caso": "Después de la sesión 66, una chica piensa: «Si los grupos crean el “nosotros y ellos”, lo mejor es no sentirse parte de ninguno».",
+        "caso": "Después de la sesión 76, una chica piensa: «Si los grupos crean el “nosotros y ellos”, lo mejor es no sentirse parte de ninguno».",
         "pasos": [
          "Parece lógico: sin grupos, no habría rivalidades.",
          "Pero pertenecer da apoyo, compañía y sentido. Todos lo necesitamos.",
          "El problema no es tener un «nosotros», sino despreciar a «ellos» o reducirlos a una sola cosa.",
-         "Conclusión: es un falso **dilema** (sesión 26). Se puede pertenecer a grupos y tratar bien a los de fuera."
+         "Conclusión: es un falso **dilema** (sesión 36). Se puede pertenecer a grupos y tratar bien a los de fuera."
         ],
         "pregunta": "¿Es buena idea no pertenecer a ningún grupo?"
        }
@@ -11863,7 +13333,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 70) ¿Qué diferencia hay entre una necesidad y un deseo?"
+        "pregunta": "(Repaso de la sesión 80) ¿Qué diferencia hay entre una necesidad y un deseo?"
        }
       ]
      },
@@ -11879,7 +13349,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 74,
+    "n": 84,
     "titulo": "Cambiamos al crecer",
     "idea": "La identidad cambia al crecer; una teoría, la de Kohlberg, describe cómo cambia nuestra forma de razonar sobre el bien y el mal.",
     "arranque": {
@@ -12032,7 +13502,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 72) ¿Qué diferencia hay entre factores internos y externos de la identidad? Pon un ejemplo de cada."
+        "pregunta": "(Repaso de la sesión 82) ¿Qué diferencia hay entre factores internos y externos de la identidad? Pon un ejemplo de cada."
        }
       ]
      },
@@ -12050,12 +13520,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 16,
+  "unidad": 20,
   "titulo": "Amistad, amor y familias",
   "trimestre": "Ampliación · Crecer y convivir",
   "sesiones": [
    {
-    "n": 75,
+    "n": 85,
     "titulo": "¿Qué es un amigo?",
     "idea": "Aristóteles distingue amistades por utilidad, por placer y por virtud; un buen amigo quiere tu bien, aunque a veces eso sea decir que no.",
     "arranque": {
@@ -12138,7 +13608,7 @@ const CURSO = [
         "titulo": "Caso 2 · La presión del grupo",
         "caso": "La cuadrilla de una chica se ríe en el grupo de un árbitro que se equivocó. Ella no quiere, pero piensa: «Si no me río, me dejan fuera». (Ejemplo inventado.)",
         "pasos": [
-         "Es **presión del grupo**: hacer algo para no quedarte fuera, como en el experimento de Asch (sesión 10).",
+         "Es **presión del grupo**: hacer algo para no quedarte fuera, como en el experimento de Asch (sesión 15).",
          "Pregunta útil: ¿me quieren a mí, o solo que haga lo que hace el grupo?",
          "En el experimento de Asch, con un solo **aliado** casi todos resistían. Un «no» ayuda a otros a decirlo.",
          "Conclusión: un amigo de verdad no te pide hacer daño a alguien para seguir siendo tu amigo."
@@ -12185,7 +13655,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 10) ¿Qué es la conformidad?"
+        "pregunta": "(Repaso de la sesión 15) ¿Qué es la conformidad?"
        }
       ]
      },
@@ -12201,7 +13671,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 76,
+    "n": 86,
     "titulo": "Los mitos del amor romántico",
     "idea": "Los mitos del amor romántico son creencias falsas o exageradas sobre el amor, como que los celos prueban amor; pueden disfrazar el control de cariño.",
     "arranque": {
@@ -12218,7 +13688,7 @@ const CURSO = [
         "texto": "Un **mito** del amor romántico es una creencia sobre el amor que mucha gente da por verdadera, pero es falsa o exagerada.",
         "puntos": [
          "Lo aprendemos de películas, canciones, series y redes",
-         "Lo creemos por **costumbre** y por el grupo (sesión 3)",
+         "Lo creemos por **costumbre** y por el grupo (sesión 8)",
          "La idea de la «otra mitad» ya sale en «El banquete», de Platón",
          "El psicólogo Carlos Yela los estudió y clasificó en España"
         ]
@@ -12261,7 +13731,7 @@ const CURSO = [
         "puntos": [
          "«Él protege y decide; ella espera y cede»",
          "«Si un chico llora o pide ayuda, es débil»",
-         "Son **estereotipos** (sesión 46): no describen a las personas reales",
+         "Son **estereotipos** (sesión 56): no describen a las personas reales",
          "Hay muchas formas de relación, y no tener pareja también es una opción"
         ]
        },
@@ -12364,7 +13834,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 3) Escribe dos de los cuatro caminos por los que creemos cosas sin razones."
+        "pregunta": "(Repaso de la sesión 8) Escribe dos de los cuatro caminos por los que creemos cosas sin razones."
        }
       ]
      },
@@ -12380,7 +13850,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 77,
+    "n": 87,
     "titulo": "Familias diversas",
     "idea": "Hay muchos modelos de familia; lo común es el cuidado y el vínculo. Tomar la mía como «la normal» es generalizar deprisa.",
     "arranque": {
@@ -12433,7 +13903,7 @@ const CURSO = [
         "caso": "Un chico vive con su madre y su abuela. En clase oye: «Las familias normales son padre, madre e hijos». Se siente raro. (Ejemplo inventado.)",
         "pasos": [
          "¿Cómo lo sabe quien lo dice? Seguramente mira su casa y la de sus amigos.",
-         "Pocos casos y poco variados: es una **generalización apresurada** (sesión 25).",
+         "Pocos casos y poco variados: es una **generalización apresurada** (sesión 35).",
          "En cualquier instituto de Bilbao hay familias de muchos tipos.",
          "Conclusión: la familia de ese chico no es menos familia. Hay cuidado y hay vínculo."
         ]
@@ -12464,7 +13934,7 @@ const CURSO = [
          "titulo": "Pensar mejor",
          "puntos": [
           "Mi familia es **una** de muchas",
-          "¿Cuántos casos he mirado? (sesión 25)",
+          "¿Cuántos casos he mirado? (sesión 35)",
           "Lo común: cuidado y vínculo"
          ]
         }
@@ -12510,7 +13980,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 46) ¿Qué es el efecto halo?"
+        "pregunta": "(Repaso de la sesión 56) ¿Qué es el efecto halo?"
        }
       ]
      },
@@ -12528,12 +13998,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 17,
+  "unidad": 21,
   "titulo": "Diferentes, pero iguales",
   "trimestre": "Ampliación · Crecer y convivir",
   "sesiones": [
    {
-    "n": 78,
+    "n": 88,
     "titulo": "Sexo y género",
     "idea": "Solemos distinguir el sexo, que es biológico, del género: los roles y expectativas que cada sociedad asocia a ser hombre o mujer.",
     "arranque": {
@@ -12607,8 +14077,8 @@ const CURSO = [
         "titulo": "Estereotipo de género",
         "texto": "Un estereotipo de género es una idea fija y simplificada sobre cómo son o deben ser hombres o mujeres.",
         "puntos": [
-         "Nace de **generalizar** deprisa, como vimos en la sesión 25",
-         "Se parece al **efecto halo** (sesión 46): un rasgo decide todo",
+         "Nace de **generalizar** deprisa, como vimos en la sesión 35",
+         "Se parece al **efecto halo** (sesión 56): un rasgo decide todo",
          "Pregunta que lo desmonta: «¿**cómo lo sabes**? ¿Todas? ¿Todos?»"
         ]
        },
@@ -12675,7 +14145,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 46) ¿Qué es el efecto halo? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 56) ¿Qué es el efecto halo? Pon un ejemplo."
        }
       ]
      },
@@ -12691,7 +14161,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 79,
+    "n": 89,
     "titulo": "La desigualdad de género",
     "idea": "Ser diferentes no es lo mismo que ser desiguales; los datos muestran desigualdades de género, y cada diferencia pide preguntar por qué.",
     "arranque": {
@@ -12764,7 +14234,7 @@ const CURSO = [
         "titulo": "Caso 1 · ¿Cobran menos por el mismo trabajo?",
         "caso": "Una chica lee: «Las mujeres cobran de media menos que los hombres». Concluye: «Entonces a mi madre le pagan menos que a su compañero por hacer lo mismo».",
         "pasos": [
-         "La media compara a **todas** las mujeres con **todos** los hombres, no el mismo puesto (sesión 91).",
+         "La media compara a **todas** las mujeres con **todos** los hombres, no el mismo puesto (sesión 101).",
          "Pagar distinto por el mismo trabajo está **prohibido** por ley en España. Si pasa, se puede denunciar.",
          "La diferencia de media sale de varias causas: más jornada parcial, trabajos peor pagados, parones para cuidar… y a veces discriminación.",
          "Conclusión: el dato es real y muestra desigualdad. Pero no dice qué pasa en un caso concreto."
@@ -12775,7 +14245,7 @@ const CURSO = [
         "titulo": "Caso 2 · Una diferencia pide un porqué",
         "caso": "En un instituto, 9 de cada 10 alumnos del ciclo de Informática son chicos (ejemplo inventado).",
         "pasos": [
-         "El dato no se explica solo. Como en las sesiones 28 y 90: ¿cuál es la **causa**?",
+         "El dato no se explica solo. Como en las sesiones 38 y 100: ¿cuál es la **causa**?",
          "¿Que a las chicas «no se les da»? Eso sería un estereotipo, sin pruebas.",
          "Otras causas posibles: pocas informáticas conocidas, comentarios en casa, miedo a ser «la única».",
          "Conclusión: ante una diferencia, no saltes a la primera explicación. Pregunta por qué y busca pruebas."
@@ -12822,7 +14292,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 28) Cuando dos cosas van juntas, ¿qué tres explicaciones olvida la causa falsa?"
+        "pregunta": "(Repaso de la sesión 38) Cuando dos cosas van juntas, ¿qué tres explicaciones olvida la causa falsa?"
        }
       ]
      },
@@ -12838,7 +14308,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 80,
+    "n": 90,
     "titulo": "Diversidad y respeto",
     "idea": "Las personas son diversas en su orientación y su identidad; respetar es no burlarse ni excluir, y en las relaciones solo sí es sí.",
     "arranque": {
@@ -12905,7 +14375,7 @@ const CURSO = [
          "**LGTBI:** lesbianas, gais, trans, bisexuales e intersexuales",
          "**Intersexual:** cuerpo no del todo típico de hombre ni de mujer",
          "Es una forma de **exclusión**: dejar a alguien fuera",
-         "Como vimos en la sesión 66: «**nosotros**» frente a «**ellos**»"
+         "Como vimos en la sesión 76: «**nosotros**» frente a «**ellos**»"
         ]
        },
        {
@@ -12937,7 +14407,7 @@ const CURSO = [
         "pasos": [
          "¿Qué dice la frase sin decirlo? Que ser gay es algo malo, algo de lo que reírse.",
          "¿A quién hace daño? A ese chico y a cualquier persona gay que lo oiga, aunque calle.",
-         "Que todos se rían no lo hace bueno: recuerda «todo el mundo lo hace» (sesión 9).",
+         "Que todos se rían no lo hace bueno: recuerda «todo el mundo lo hace» (sesión 14).",
          "Conclusión: una broma que usa a un grupo como insulto es una burla. Y deja a ese grupo fuera."
         ]
        },
@@ -12947,7 +14417,7 @@ const CURSO = [
         "caso": "Un chico ve un vídeo de un cantante con las uñas pintadas y comenta: «Se nota que es gay».",
         "pasos": [
          "Parece una pista: «los chicos no se pintan las uñas».",
-         "Pero eso es un **rol de género** (sesión 78). Y el rol no dice nada de la orientación.",
+         "Pero eso es un **rol de género** (sesión 88). Y el rol no dice nada de la orientación.",
          "La orientación es hacia quién siente atracción alguien. No se ve en la ropa ni en las uñas: ¿cómo lo sabes?",
          "Conclusión: la orientación no se adivina por la apariencia. Y además es asunto de cada persona."
         ],
@@ -12982,7 +14452,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 66) ¿Qué es el favoritismo hacia el propio grupo? Pon un ejemplo."
+        "pregunta": "(Repaso de la sesión 76) ¿Qué es el favoritismo hacia el propio grupo? Pon un ejemplo."
        }
       ]
      },
@@ -13000,12 +14470,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 18,
+  "unidad": 22,
   "titulo": "Glocal: culturas y migraciones",
   "trimestre": "Ampliación · Crecer y convivir",
   "sesiones": [
    {
-    "n": 81,
+    "n": 91,
     "titulo": "¿Qué es una cultura?",
     "idea": "Una cultura es la forma de vivir que un grupo aprende y comparte; respetarla no obliga a aceptar lo que daña a las personas.",
     "arranque": {
@@ -13172,7 +14642,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 3) Nombra dos causas por las que creemos cosas sin haberlas pensado."
+        "pregunta": "(Repaso de la sesión 8) Nombra dos causas por las que creemos cosas sin haberlas pensado."
        }
       ]
      },
@@ -13188,7 +14658,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 82,
+    "n": 92,
     "titulo": "Globalización y migraciones",
     "idea": "El mundo está cada vez más conectado y las personas siempre han migrado; sobre los migrantes circulan bulos y generalizaciones que hay que comprobar.",
     "arranque": {
@@ -13260,8 +14730,8 @@ const CURSO = [
         "titulo": "Caso 1 · Un mensaje en la familia",
         "caso": "Al grupo de la familia de un chico llega: «¡URGENTE! A los inmigrantes les dan miles de euros solo por llegar. Lo ha dicho un amigo que trabaja en el ayuntamiento. ¡Pásalo!».",
         "pasos": [
-         "Tiene los ingredientes de un bulo (sesión 34): urgencia, emoción fuerte y fuente vaga.",
-         "¿Quién lo dice? «Un amigo». ¿Cómo lo sabe? No lo explica. No hay fuente fiable (sesión 32).",
+         "Tiene los ingredientes de un bulo (sesión 44): urgencia, emoción fuerte y fuente vaga.",
+         "¿Quién lo dice? «Un amigo». ¿Cómo lo sabe? No lo explica. No hay fuente fiable (sesión 42).",
          "Da una cifra sin decir de dónde sale. Antes de creerla, hay que buscarla en fuentes fiables.",
          "Conclusión: son señales de bulo. No se reenvía hasta comprobarlo."
         ]
@@ -13271,9 +14741,9 @@ const CURSO = [
         "titulo": "Caso 2 · «Lo que yo decía»",
         "caso": "Frase inventada, de las que se oyen por ahí. Vamos a ver por qué falla. Un chico lee una noticia sobre un robo. El detenido nació en otro país. Ese chico comenta: «Lo que yo decía: los de fuera vienen a robar».",
         "pasos": [
-         "De un caso saca una conclusión sobre todos: generalización apresurada (sesión 25).",
+         "De un caso saca una conclusión sobre todos: generalización apresurada (sesión 35).",
          "¿Cuántos casos ha mirado? Uno. En Bilbao viven muchísimas personas de fuera que trabajan y estudian.",
-         "«Lo que yo decía»: se fija en lo que confirma su idea (sesión 45).",
+         "«Lo que yo decía»: se fija en lo que confirma su idea (sesión 55).",
          "Conclusión: un caso no dice nada de todo un grupo. Cada persona responde de lo que hace."
         ]
        },
@@ -13284,7 +14754,7 @@ const CURSO = [
         "pasos": [
          "Parece que sí: su intención es buena y no ataca a nadie.",
          "Pero dice «todos»: habla de millones de personas distintas como si fueran una sola.",
-         "Es otra generalización apresurada, aunque sea positiva (sesión 25).",
+         "Es otra generalización apresurada, aunque sea positiva (sesión 35).",
          "Conclusión: los migrantes son personas variadas, como todas. Ni «todos malos» ni «todos buenos»."
         ],
         "pregunta": "Esa chica defiende a los migrantes. ¿Está razonando bien?"
@@ -13318,7 +14788,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 32) Escribe las tres preguntas para saber si una fuente es fiable."
+        "pregunta": "(Repaso de la sesión 42) Escribe las tres preguntas para saber si una fuente es fiable."
        }
       ]
      },
@@ -13334,7 +14804,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 83,
+    "n": 93,
     "titulo": "Aporofobia, racismo y otras exclusiones",
     "idea": "Un prejuicio es juzgar a alguien por su grupo antes de conocerle; así nacen la aporofobia, el racismo y otras formas de exclusión.",
     "arranque": {
@@ -13365,7 +14835,7 @@ const CURSO = [
         ],
         "filas": [
          [
-          "**Estereotipo** (sesión 46)",
+          "**Estereotipo** (sesión 56)",
           "Una idea fija sobre un grupo",
           "«Los de ese barrio son conflictivos»"
          ],
@@ -13438,8 +14908,8 @@ const CURSO = [
         "titulo": "Caso 2 · Por qué no se va",
         "caso": "Un chico cree que los de un barrio inventado son conflictivos. Si uno hace algo mal, lo recuerda durante meses. Los cien que no hacen nada malo, ni los ve.",
         "pasos": [
-         "Ese chico se fija solo en lo que confirma su idea: sesgo de confirmación (sesión 45).",
-         "Además, ve a «los de ese barrio» como un bloque: nosotros y ellos (sesión 66).",
+         "Ese chico se fija solo en lo que confirma su idea: sesgo de confirmación (sesión 55).",
+         "Además, ve a «los de ese barrio» como un bloque: nosotros y ellos (sesión 76).",
          "Así, cada caso nuevo parece darle la razón, y el prejuicio crece.",
          "Conclusión: el prejuicio se mantiene porque solo mira los casos que le convienen."
         ]
@@ -13466,8 +14936,8 @@ const CURSO = [
         "titulo": "Cuatro preguntas contra un prejuicio",
         "puntos": [
          "**¿Cómo lo sabes?** ¿Lo has comprobado o lo has oído?",
-         "**¿Cuántos casos has mirado?** Uno no basta (sesión 25).",
-         "**¿Busco solo lo que me da la razón?** (sesión 45).",
+         "**¿Cuántos casos has mirado?** Uno no basta (sesión 35).",
+         "**¿Busco solo lo que me da la razón?** (sesión 55).",
          "**¿Veo a la persona o solo su grupo?**"
         ]
        }
@@ -13500,7 +14970,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 66) ¿Qué es el favoritismo hacia el propio grupo? ¿Qué mostró el experimento de los grupos hechos a suertes?"
+        "pregunta": "(Repaso de la sesión 76) ¿Qué es el favoritismo hacia el propio grupo? ¿Qué mostró el experimento de los grupos hechos a suertes?"
        }
       ]
      },
@@ -13518,12 +14988,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 19,
+  "unidad": 23,
   "titulo": "Modas, ocio y futuro",
   "trimestre": "Ampliación · Crecer y convivir",
   "sesiones": [
    {
-    "n": 84,
+    "n": 94,
     "titulo": "¿Por qué seguimos las modas?",
     "idea": "Seguimos las modas para pertenecer y para distinguirnos; pensar bien es ver por qué las sigo y separar lo que se lleva de lo bueno.",
     "arranque": {
@@ -13564,7 +15034,7 @@ const CURSO = [
          "**Gasto:** pedir lo que la familia no puede pagar",
          "**Cuerpos retocados** en fotos y anuncios: nadie es así de verdad",
          "**Roles:** «esto es de chicos», «esto es de chicas»",
-         "Publicidad e influencers también empujan: lo vimos en las sesiones 50 y 51"
+         "Publicidad e influencers también empujan: lo vimos en las sesiones 60 y 61"
         ]
        }
       ]
@@ -13588,7 +15058,7 @@ const CURSO = [
         "titulo": "Caso 2 · «Si todos las llevan, serán las mejores»",
         "caso": "Un chico va a correr la carrera del instituto con unas zapatillas de moda: «Las lleva todo el mundo, así que serán las mejores para correr».",
         "pasos": [
-         "Es la **prueba social** (sesión 9): copiar a los demás cuando no sabemos qué hacer.",
+         "Es la **prueba social** (sesión 14): copiar a los demás cuando no sabemos qué hacer.",
          "Pero la moda dice qué **se lleva**, no qué es **bueno** para correr.",
          "¿Cómo lo sabe? Mejor preguntar a alguien que corre o buscar pruebas.",
          "Conclusión: que algo esté de moda es una pista de que gusta, no de que funcione."
@@ -13599,7 +15069,7 @@ const CURSO = [
         "titulo": "Caso 3 · ¿El rosa es de chicas?",
         "caso": "Un chico dice: «El rosa siempre ha sido de chicas y el azul, de chicos. Es natural».",
         "pasos": [
-         "¿Cómo lo sabe? Mira a su alrededor y generaliza (sesión 25).",
+         "¿Cómo lo sabe? Mira a su alrededor y generaliza (sesión 35).",
          "La historiadora Jo Paoletti cuenta que hace unos cien años algunas tiendas de EE. UU. recomendaban rosa para niños.",
          "Y azul para niñas. Los colores «de chico» y «de chica» han cambiado con el tiempo.",
          "Conclusión: muchos roles de la moda son **costumbres**, no naturaleza. Cada uno puede vestir como quiera."
@@ -13646,7 +15116,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 50) En publicidad, ¿qué es la técnica de la pertenencia?"
+        "pregunta": "(Repaso de la sesión 60) En publicidad, ¿qué es la técnica de la pertenencia?"
        }
       ]
      },
@@ -13662,7 +15132,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 85,
+    "n": 95,
     "titulo": "Ocio, drogas y adicciones",
     "idea": "El ocio es tiempo libre elegido; una adicción es perder el control. Ante los mitos sobre drogas, pregunto: ¿cómo lo sabes y quién lo dice?",
     "arranque": {
@@ -13743,7 +15213,7 @@ const CURSO = [
         "titulo": "Caso 1 · El vídeo del vaper",
         "caso": "El vídeo del principio: «Es solo vapor de agua con sabor a fresa». Lo publica una cuenta que vende vapers. (Ejemplo inventado.)",
         "pasos": [
-         "¿Quién lo dice? Una cuenta que vende vapers. ¿Qué gana? Vender más (sesión 32).",
+         "¿Quién lo dice? Una cuenta que vende vapers. ¿Qué gana? Vender más (sesión 42).",
          "¿Cómo lo sabe? No da ninguna prueba: solo lo afirma.",
          "Contrasto con fuentes sanitarias, como el Ministerio de Sanidad o la OMS: dicen que no es solo vapor.",
          "Conclusión: el mito cae con las preguntas de siempre. No hace falta un sermón: hace falta mirar la fuente."
@@ -13754,7 +15224,7 @@ const CURSO = [
         "titulo": "Caso 2 · «Si lo hace todo el mundo»",
         "caso": "En Aste Nagusia, alguien de la cuadrilla le pasa un vaper a un chico: «Venga, si lo hace todo el mundo». (Ejemplo inventado.)",
         "pasos": [
-         "Es una apelación a la mayoría (sesión 9): «si todos lo hacen, estará bien».",
+         "Es una apelación a la mayoría (sesión 14): «si todos lo hacen, estará bien».",
          "¿Es verdad? Muchos estudios encuentran que creemos que los demás consumen **más** de lo que consumen.",
          "Y aunque fuera verdad, que muchos lo hagan no dice si es bueno para mí.",
          "Conclusión: «todo el mundo» no es una razón. Y, como en Asch, un solo aliado ayuda a resistir."
@@ -13782,7 +15252,7 @@ const CURSO = [
         "titulo": "Ocio saludable",
         "texto": "Una forma de verlo: el ocio saludable es el que…",
         "puntos": [
-         "Eliges tú, no el grupo ni la app (sesión 52)",
+         "Eliges tú, no el grupo ni la app (sesión 62)",
          "Es **variado**: deporte, música, monte, leer, quedar con la cuadrilla",
          "No te quita el sueño, los estudios ni la salud",
          "Puedes dejarlo cuando quieres: sigues teniendo el **control**"
@@ -13817,7 +15287,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 52) ¿Qué es una recompensa variable? ¿Qué máquina de apuestas la usa?"
+        "pregunta": "(Repaso de la sesión 62) ¿Qué es una recompensa variable? ¿Qué máquina de apuestas la usa?"
        }
       ]
      },
@@ -13833,7 +15303,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 86,
+    "n": 96,
     "titulo": "¿Y después de la ESO?",
     "idea": "Tras 4.º de ESO hay varios caminos que se cruzan; lo que cuenta es elegir con buenas razones, conociendo derechos y deberes.",
     "arranque": {
@@ -13960,7 +15430,7 @@ const CURSO = [
         "tipo": "contraste",
         "titulo": "¿Escalera o mapa?",
         "izq": {
-         "titulo": "Falso dilema (sesión 26)",
+         "titulo": "Falso dilema (sesión 36)",
          "puntos": [
           "«O universidad o fracaso»",
           "«La FP es para los que no valen»",
@@ -14006,7 +15476,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 84) Según Simmel, ¿qué dos ganas junta la moda?"
+        "pregunta": "(Repaso de la sesión 94) Según Simmel, ¿qué dos ganas junta la moda?"
        }
       ]
      },
@@ -14024,12 +15494,12 @@ const CURSO = [
   ]
  },
  {
-  "unidad": 20,
+  "unidad": 24,
   "titulo": "Números que engañan",
   "trimestre": "Ampliación · Informarse",
   "sesiones": [
    {
-    "n": 87,
+    "n": 97,
     "titulo": "Porcentajes y cifras",
     "idea": "Una cifra sola puede engañar: «el doble» de casi nada sigue siendo casi nada, así que hay que preguntar «¿de cuántos?».",
     "arranque": {
@@ -14166,7 +15636,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 33) ¿Qué diferencia suele haber entre un titular clickbait y la noticia que hay detrás?"
+        "pregunta": "(Repaso de la sesión 43) ¿Qué diferencia suele haber entre un titular clickbait y la noticia que hay detrás?"
        }
       ]
      },
@@ -14182,7 +15652,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 88,
+    "n": 98,
     "titulo": "Gráficos engañosos",
     "idea": "Un gráfico puede engañar aunque los datos sean verdad: con el eje cortado, una escala rara, colores que asustan o fechas recortadas.",
     "arranque": {
@@ -14246,7 +15716,7 @@ const CURSO = [
          "¿Dónde empieza el eje?",
          "¿Qué fechas o datos faltan?",
          "¿Qué dicen los números, no el dibujo?",
-         "¿Quién ha hecho el gráfico y qué gana? (sesión 32)"
+         "¿Quién ha hecho el gráfico y qué gana? (sesión 42)"
         ]
        }
       ]
@@ -14328,7 +15798,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 36) Nombra dos formas de manipular una imagen o un vídeo."
+        "pregunta": "(Repaso de la sesión 46) Nombra dos formas de manipular una imagen o un vídeo."
        }
       ]
      },
@@ -14344,7 +15814,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 89,
+    "n": 99,
     "titulo": "Encuestas y muestras",
     "idea": "Una encuesta es más fiable si la muestra se parece a la población; muchas respuestas no arreglan una muestra sesgada.",
     "arranque": {
@@ -14437,7 +15907,7 @@ const CURSO = [
          "La pregunta ya dice lo que piensa quien pregunta: «demasiado corto».",
          "Empuja a contestar que sí.",
          "Una pregunta neutral sería: «¿Qué te parece la duración del recreo?»",
-         "Conclusión: además de a quién se pregunta, importa cómo se pregunta. Lo vimos en la sesión 12."
+         "Conclusión: además de a quién se pregunta, importa cómo se pregunta. Lo vimos en la sesión 17."
         ]
        },
        {
@@ -14481,7 +15951,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 87) En el instituto A aprueban 18 de 30 alumnos y en el instituto B, 12 de 15. ¿Qué instituto tiene mejor resultado? Calcula los porcentajes."
+        "pregunta": "(Repaso de la sesión 97) En el instituto A aprueban 18 de 30 alumnos y en el instituto B, 12 de 15. ¿Qué instituto tiene mejor resultado? Calcula los porcentajes."
        }
       ]
      },
@@ -14497,7 +15967,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 90,
+    "n": 100,
     "titulo": "Correlación y causa, con datos",
     "idea": "Que dos datos cambien juntos (correlación) no basta para saber que uno causa el otro; si se descartan otras explicaciones, sí puede ser prueba.",
     "arranque": {
@@ -14515,7 +15985,7 @@ const CURSO = [
         "puntos": [
          "**Causa:** una cosa **produce** la otra",
          "Sola, la correlación es una pista, no una prueba",
-         "Sesión 28: «después de» no es «por culpa de»"
+         "Sesión 38: «después de» no es «por culpa de»"
         ]
        },
        {
@@ -14634,7 +16104,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 88) ¿Por qué hay que mirar dónde empieza el eje de un gráfico?"
+        "pregunta": "(Repaso de la sesión 98) ¿Por qué hay que mirar dónde empieza el eje de un gráfico?"
        }
       ]
      },
@@ -14650,7 +16120,7 @@ const CURSO = [
     ]
    },
    {
-    "n": 91,
+    "n": 101,
     "titulo": "Medias y anécdotas",
     "idea": "La media resume, pero puede esconder diferencias (la mediana ayuda); una anécdota no prueba una regla general, aunque puede tumbar un «siempre».",
     "arranque": {
@@ -14812,7 +16282,7 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la sesión 89) ¿Qué preguntas le haces a una encuesta para saber si es fiable?"
+        "pregunta": "(Repaso de la sesión 99) ¿Qué preguntas le haces a una encuesta para saber si es fiable?"
        }
       ]
      },
@@ -14828,8 +16298,8 @@ const CURSO = [
     ]
    },
    {
-    "n": 92,
-    "titulo": "Repaso y examen de la unidad 20",
+    "n": 102,
+    "titulo": "Repaso y examen de la unidad 24",
     "idea": "Repasamos cómo engañan los números: porcentajes, gráficos, encuestas, correlaciones, medias y anécdotas.",
     "arranque": {
      "texto": "Un anuncio (inventado): «¡El 80 % duerme mejor con la almohada Nube!». En letra pequeña: «Encuesta a 10 clientes». Y un gráfico con el eje cortado.",
@@ -14837,11 +16307,11 @@ const CURSO = [
     },
     "bloques": [
      {
-      "titulo": "Repaso de la unidad 20",
+      "titulo": "Repaso de la unidad 24",
       "diapositivas": [
        {
         "tipo": "tabla",
-        "titulo": "Porcentajes y cifras (sesión 87)",
+        "titulo": "Porcentajes y cifras (sesión 97)",
         "cabecera": [
          "Idea",
          "Qué preguntar"
@@ -14867,7 +16337,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Gráficos engañosos (sesión 88)",
+        "titulo": "Gráficos engañosos (sesión 98)",
         "puntos": [
          "**Eje cortado en barras:** exagera las diferencias (en temperaturas puede estar bien)",
          "**Escala y dibujos:** estiran o agrandan la impresión",
@@ -14877,7 +16347,7 @@ const CURSO = [
        },
        {
         "tipo": "tabla",
-        "titulo": "Encuestas y muestras (sesión 89)",
+        "titulo": "Encuestas y muestras (sesión 99)",
         "cabecera": [
          "Pregunta",
          "Qué buscar"
@@ -14899,7 +16369,7 @@ const CURSO = [
        },
        {
         "tipo": "lista",
-        "titulo": "Correlación y causa (sesión 90)",
+        "titulo": "Correlación y causa (sesión 100)",
         "texto": "Si dos datos suben juntos, puede ser que…",
         "puntos": [
          "A cause B (se sabe si se descartan las demás)",
@@ -14910,7 +16380,7 @@ const CURSO = [
        },
        {
         "tipo": "contraste",
-        "titulo": "Medias y anécdotas (sesión 91)",
+        "titulo": "Medias y anécdotas (sesión 101)",
         "izq": {
          "titulo": "No es suficiente",
          "puntos": [
@@ -14992,10 +16462,10 @@ const CURSO = [
       "puntos": 2,
       "items": [
        {
-        "pregunta": "(Repaso de la unidad 6) Escribe dos preguntas para saber si una fuente es fiable."
+        "pregunta": "(Repaso de la unidad 10) Escribe dos preguntas para saber si una fuente es fiable."
        },
        {
-        "pregunta": "(Repaso de la unidad 5) ¿Qué es la falacia de causa falsa?"
+        "pregunta": "(Repaso de la unidad 9) ¿Qué es la falacia de causa falsa?"
        }
       ]
      },
