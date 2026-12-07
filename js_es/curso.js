@@ -1065,10 +1065,7 @@ const CURSO = [
         "pregunta": "Escribe al lado H (hecho), G (gusto) u O (opinión): a) «El recreo dura 30 minutos». b) «Me encanta el recreo». c) «Habría que poner el recreo más tarde». d) «El Athletic juega en Anoeta»."
        },
        {
-        "pregunta": "Completa: Un hecho puede ser verdadero o ______. Los ______ no se discuten. Las opiniones se defienden con ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una opinión sobre el comedor o el recreo, con su razón. Modelo: «Deberían poner más fruta en el comedor porque es más sana». La tuya: ______ porque ______. 3b) Rodea la opinión que trae una razón: «Deberían quitar los deberes» / «Deberían poner más fuentes porque en verano pasamos sed» / «Me gusta el patio»."
+        "pregunta": "«Los gatos tienen cinco patas» es falso. ¿Es un hecho, un gusto o una opinión? Explica por qué (empieza: «Creo que es… porque…»)."
        }
       ]
      },
@@ -1234,10 +1231,7 @@ const CURSO = [
         "pregunta": "¿Qué camino es? Escribe costumbre, grupo, autoridad o emoción: a) «Lo dice un youtuber famoso». b) «Siempre se ha hecho así». c) «Lo cree mi cuadrilla». d) «No es falta: es mi equipo»."
        },
        {
-        "pregunta": "Un chico dice: «Ese videojuego es malísimo: lo dice toda mi clase». Completa: Es el camino del ______ porque ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Algo que creías o hacías por costumbre o por tu grupo y luego cambiaste. 3b) Rodea la costumbre: «Lo dice mi médica» / «En casa siempre comemos a las dos» / «Me da miedo»."
+        "pregunta": "«Lo dijo mi youtuber favorito, así que es verdad.» ¿Es una buena razón? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -1393,10 +1387,7 @@ const CURSO = [
         "pregunta": "Escribe C (convence) o M (manipula): a) «La batería dura dos días». b) «¡Corre! Quedan 2 unidades». c) «Puedes devolverlo en 30 días». d) «Si no lo tienes, eres un pringado»."
        },
        {
-        "pregunta": "Completa: Convencer es dar ______ que el otro puede comprobar. Manipular es meter ______, esconder información o usar el miedo para que no pienses."
-       },
-       {
-        "pregunta": "Haz una: 3a) Convence a tu familia de algo con una razón que se pueda comprobar. Modelo: «Necesito un móvil nuevo porque el mío tiene 5 años y la batería dura 2 horas». La tuya: ______ porque ______. 3b) Rodea el mensaje que convence: «Solo hoy: si no lo compras, te arrepentirás» / «Cuesta 15 €; mira las opiniones y decide cuando quieras»."
+        "pregunta": "«¡Si no compras este jarabe HOY, enfermarás!» ¿Convence o manipula? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -1554,10 +1545,10 @@ const CURSO = [
         "pregunta": "Completa: Convencer es dar ______ que el otro puede comprobar. Manipular es ______ su juicio: con prisa, miedo o escondiendo información."
        },
        {
-        "pregunta": "Un anuncio dice: «¡Solo quedan 2! Oferta válida 10 minutos». Rodea el truco que usa: mete prisa / da razones / enseña los datos."
+        "pregunta": "Un anuncio dice: «¡Solo quedan 2! Oferta válida 10 minutos». ¿Convence o manipula? Explica por qué (empieza: «Creo que… porque…»)."
        },
        {
-        "pregunta": "Una chica cree que un champú es muy bueno porque lo anuncia su cantante favorita. Rodea el camino (costumbre / grupo / autoridad / emoción) y completa: Es el camino de la ______ porque ______."
+        "pregunta": "Una chica cree que un champú es muy bueno porque lo anuncia su cantante favorita. Rodea el camino: costumbre / grupo / autoridad / emoción. Explica por qué (empieza: «Es el camino de… porque…»)."
        }
       ]
      },
@@ -1722,10 +1713,7 @@ const CURSO = [
         "pregunta": "Escribe P (poder), S (saber) o PS (las dos): a) El árbitro en el partido. b) La mecánica del taller de bicis. c) La directora del instituto. d) El socorrista en la playa."
        },
        {
-        "pregunta": "Completa: La autoridad por poder me pide que ______. La autoridad por saber me pide que me ______ lo que dice. Tener poder no es tener ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Una autoridad por saber a la que haces caso, y por qué. Modelo: «Le hago caso a la mecánica porque arregla bicis cada día y me enseña la cadena gastada». La tuya: ______ porque ______. 3b) Un chico dice: «El entrenador dice que el agua con gas engorda, y es el entrenador». Rodea: le sirve su cargo / no le sirve su cargo para este tema."
+        "pregunta": "«El agua con gas engorda. Lo sé, soy el entrenador.» ¿Te fías? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -1874,10 +1862,7 @@ const CURSO = [
         "pregunta": "Escribe 1 (campo), 2 (consenso), 3 (intereses) o 4 (pruebas): a) Web que vende pastillas: «Nuestro médico las recomienda». b) Un futbolista explica cómo invertir tus ahorros. c) «Es así porque lo digo yo»."
        },
        {
-        "pregunta": "Completa: El ______ es cuando casi todos los expertos de un tema están de acuerdo tras mirar las pruebas. Un experto sabe de su ______, no de todos."
-       },
-       {
-        "pregunta": "Haz una: 3a) ¿De quién te fías? Modelo: «Me fío de mi dentista porque habla de su campo». La tuya: ______ porque ______. 3b) Rodea de quién fiarse más: un Nobel de Física sobre el ajo y el resfriado / tu profe de EF sobre calentar antes de correr."
+        "pregunta": "Una dentista, en un anuncio pagado: «Es el mejor dentífrico del mundo». ¿Te fías del todo? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -2019,10 +2004,7 @@ const CURSO = [
         "pregunta": "Escribe F (falacia) o B (buena razón): a) «Lo dice un futbolista: es sano». b) «Mi médica me ha mirado la garganta». c) «Los expertos dicen que funciona». d) «Lo dicen casi todos los médicos»."
        },
        {
-        "pregunta": "Completa: Los tres trucos de la falacia de autoridad son el ______, la ______ blanca y «los expertos dicen». Fiarse de un experto de verdad, en su campo, no es ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Inventa un anuncio con el truco del famoso. Modelo: «Un futbolista anuncia cereales: es falacia porque no sabe de alimentación». El tuyo: ______ porque ______. 3b) Rodea el truco: una mujer con bata, sin nombre, anuncia un champú → el famoso / la bata blanca / «los expertos dicen»."
+        "pregunta": "«Tiene 2 millones de seguidores, así que lo que dice es verdad.» ¿Es una buena razón? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -2165,10 +2147,7 @@ const CURSO = [
         "pregunta": "Escribe F (falacia ad populum) o P (pista razonable): a) «Tiene diez millones de \"me gusta\": es verdad». b) «2.000 personas comieron allí y lo cuentan». c) «Todos copian: no está mal». d) «Casi todos los médicos lo recomiendan»."
        },
        {
-        "pregunta": "Completa: La prueba ______ es copiar lo que hacen los demás cuando no sabemos qué hacer. Que muchos hagan algo puede ser una ______, pero no una prueba."
-       },
-       {
-        "pregunta": "Haz una: 3a) Un ejemplo tuyo de prueba social. Modelo: «Vi ese vídeo porque tenía muchas visitas». El tuyo: ______ porque ______. 3b) Un chico dice: «Todos mis amigos copian, así que no está mal». Rodea: es una buena razón / es ad populum."
+        "pregunta": "«En Londres se conduce por la izquierda: allí lo hace todo el mundo.» ¿Es una falacia? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -2336,10 +2315,7 @@ const CURSO = [
         "pregunta": "Escribe C (conformidad) u O (obediencia): a) Me río de un chiste que no me hace gracia. b) El líder del clan: «Échale, te lo ordeno». c) Doy «me gusta» porque todos lo dan. d) La capitana lo manda y nadie pregunta."
        },
        {
-        "pregunta": "Completa: La ______ es cambiar lo que decimos o hacemos para coincidir con el grupo. En el experimento de las líneas, con un solo ______ casi todos resistían."
-       },
-       {
-        "pregunta": "Haz una: 3a) Un ejemplo tuyo de conformidad. Modelo: «Me reí del chiste porque se reían todos». El tuyo: ______ porque ______. 3b) El líder del clan ordena a una chica: «Échale del grupo». Ella no quiere, pero lo hace. Rodea: conformidad / obediencia."
+        "pregunta": "Suena la alarma y el profesor dice: «En fila, por la escalera B». Todos obedecen. ¿Está mal obedecer aquí? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -2535,13 +2511,13 @@ const CURSO = [
         "pregunta": "«Esta crema quita los granos: la anuncia un actor vestido de médico». Rodea el truco: el famoso / la bata blanca / «los expertos dicen»."
        },
        {
-        "pregunta": "«Esta canción tiene mil millones de visitas: su letra tiene que ser verdad». Rodea lo que es: falacia de autoridad / ad populum / una buena razón."
+        "pregunta": "«Esta canción tiene mil millones de visitas: su letra tiene que ser verdad». ¿Es una buena razón? Explica por qué (empieza: «Creo que… porque…»)."
        },
        {
         "pregunta": "Completa: En el experimento de las líneas, los compañeros eran ______. Con un solo ______ que decía la verdad, casi todos resistían."
        },
        {
-        "pregunta": "La capitana manda a un chico: «No le pases el balón a la nueva». Él no quiere, pero lo hace. Rodea (conformidad / obediencia) y completa: Es ______ porque ______."
+        "pregunta": "La capitana manda a un chico: «No le pases el balón a la nueva». Él no quiere, pero lo hace. Rodea: conformidad / obediencia. Explica por qué (empieza: «Es… porque…»)."
        }
       ]
      },
@@ -2726,10 +2702,7 @@ const CURSO = [
         "pregunta": "Escribe C (cerrada) o A (abierta): a) «¿Has traído el libro?». b) «¿Cómo lo sabes?». c) «¿A qué hora sale el autobús?». d) «¿Qué te ha parecido la película?»."
        },
        {
-        "pregunta": "Completa: Una pregunta ______ se contesta con sí, no o un dato corto. «¿Cómo lo sabes?» pide la ______ y las razones."
-       },
-       {
-        "pregunta": "Haz una: 3a) Convierte en abierta una pregunta cerrada. Modelo: «¿Te gusta el fútbol?» → «¿Qué te gusta del fútbol?». La tuya: «¿Te lo has pasado bien?» → ______. 3b) Rodea la pregunta abierta: «¿Es buena esa serie?» / «¿Por qué te gusta esa serie?»."
+        "pregunta": "Una pregunta: «¿Por qué los hermanos pequeños son tan pesados?». ¿Qué da por hecho? Explica por qué (empieza: «Da por hecho que… y tiene trampa porque…»)."
        }
       ]
      },
@@ -2899,10 +2872,7 @@ const CURSO = [
         "pregunta": "Escribe A (argumento) o N (no lo es): a) «¡Cállate ya!». b) «Ven al cine hoy: mañana quitan la peli». c) «El fútbol es lo mejor». d) «Paró tres penaltis, así que debería jugar de portera»."
        },
        {
-        "pregunta": "Completa: Un argumento es una ______ apoyada en una o más premisas. Las premisas son las ______ que doy para que la aceptes."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe un argumento tuyo. Modelo: «Deberíamos cenar pizza porque es el cumpleaños de mi hermana». El tuyo: ______ porque ______. 3b) Rodea la conclusión: «Como mañana hay examen, hoy no voy al entrenamiento»."
+        "pregunta": "Una chica entra mojada: «Estoy empapada porque me ha pillado la tormenta». ¿Es un argumento o una explicación? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -3060,10 +3030,7 @@ const CURSO = [
         "pregunta": "Escribe a o b: ¿cuál es la premisa oculta de «Hoy no hay entrenamiento: el campo está inundado»? a) En Bilbao llueve mucho. b) En un campo inundado no se puede entrenar."
        },
        {
-        "pregunta": "Completa: Reconstruir un argumento es escribirlo ordenado: premisas arriba y ______ abajo. Una premisa ______ no se dice, pero hace falta para llegar a la conclusión."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe la premisa oculta. Modelo: «No puede ser portero: lleva gafas» → «quien lleva gafas no puede ser portero». La tuya: «Sabe mucho de ordenadores: juega todo el día» → ______. 3b) Rodea lo que sobra: «Tío, en serio, trae la autorización, que sin ella no subes al autobús»."
+        "pregunta": "«Un chico no puede llevar la moto de su tío: tiene 13 años.» ¿Qué premisa se calla quien habla? Explica por qué (empieza: «Se calla que… porque…»)."
        }
       ]
      },
@@ -3229,10 +3196,7 @@ const CURSO = [
         "pregunta": "Escribe qué pregunta falla, 1 (¿es verdad?), 2 (¿viene a cuento?) o 3 (¿es suficiente?): a) «Con cuatro horas de sueño tienes de sobra». b) «Debe ser delegado: es el más alto». c) «Ese restaurante es malísimo: una vez me sirvieron la sopa fría»."
        },
        {
-        "pregunta": "Completa: Una buena razón pasa tres preguntas: ¿es ______?, ¿viene a ______?, ¿es suficiente?"
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una buena razón. Modelo: «Hoy no pongas deberes porque mañana tenemos examen». La tuya: «Debería ser el capitán porque ______». 3b) Rodea la que no es una razón: «Vótame o no te paso los apuntes» / «Vótame porque escucho a todos»."
+        "pregunta": "«Debería ser el portero: es el más alto de la clase.» ¿La razón viene a cuento? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -3406,10 +3370,7 @@ const CURSO = [
         "pregunta": "Escribe D (deducción) o I (inducción): a) «Todos los triángulos tienen tres lados. Esto es un triángulo: tiene tres lados». b) «Diez veces fui al dentista y esperé. La próxima también»."
        },
        {
-        "pregunta": "Completa: En una deducción bien hecha, si las premisas son verdad, la conclusión es ______. En una inducción, la conclusión solo es ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una inducción tuya: ______; por tanto, ______. 3b) Rodea: «La pizza siempre llega fría; hoy también» es una conclusión segura / probable."
+        "pregunta": "«Todos los de 2.º B tienen Inglés. Él tiene Inglés. Por tanto, es de 2.º B.» ¿Es segura la conclusión? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -3557,10 +3518,7 @@ const CURSO = [
         "pregunta": "Escribe E (ejemplo), C (contraejemplo) o A (analogía): a) «Todos los gatos odian el agua». «Pues el mío nada». b) «El casco protege en la bici: también protegerá en el patinete». c) «Hacer deporte sienta bien: yo duermo mejor»."
        },
        {
-        "pregunta": "Completa: Un ______ es un caso que va en contra de una afirmación general. Para tumbar un «todos», ______ uno."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe un contraejemplo de «Todos los deportes se juegan con balón»: ______. 3b) Rodea la frase que un solo caso sí puede tumbar: «Nadie de mi clase lee» / «A los perros les suele gustar pasear»."
+        "pregunta": "«A los perros les suele gustar pasear.» Pero hay un perro que se esconde. ¿Cae la frase? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -3733,7 +3691,7 @@ const CURSO = [
         "pregunta": "Completa: Una buena razón pasa tres preguntas: ¿es ______?, ¿viene a ______?, ¿es suficiente?"
        },
        {
-        "pregunta": "«Tiene que ser buena persona: tiene un perro muy bonito». Rodea la pregunta que falla: ¿es verdad? / ¿viene a cuento? / ¿es suficiente?"
+        "pregunta": "«Tiene que ser buena persona: tiene un perro muy bonito». ¿Es una buena razón? Explica por qué (empieza: «Creo que… porque…»)."
        },
        {
         "pregunta": "«Los tres últimos años ha llovido en Aste Nagusia. Este año también lloverá». Rodea: es una deducción / inducción; su conclusión es segura / probable."
@@ -3742,7 +3700,7 @@ const CURSO = [
         "pregunta": "Escribe un contraejemplo para: «Todos los animales que vuelan son pájaros»."
        },
        {
-        "pregunta": "«Una chica no puede jugar bien al baloncesto: es bajita». Rodea la premisa oculta: las personas bajitas no pueden jugar bien / el baloncesto es difícil / ella no entrena nunca."
+        "pregunta": "«Una chica no puede jugar bien al baloncesto: es bajita». ¿Qué premisa se calla? ¿Es verdad? (Empieza: «Se calla que… y creo que es… porque…».)"
        }
       ]
      },
@@ -3911,10 +3869,7 @@ const CURSO = [
         "pregunta": "Escribe F (falacia) o N (no es una falacia): a) «El batido es el mejor: lo toma un futbolista famoso». b) «Me llevo el paraguas: la app da un 90 % de lluvia». c) «Bilbao es la capital de Francia»."
        },
        {
-        "pregunta": "Completa: Una falacia es un argumento que ______ bueno, pero no lo es: sus razones no sostienen la ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una falacia que hayas oído en un anuncio, en casa o en redes: ______. 3b) Una chica dice: «No me gusta tu opinión, así que es una falacia». Rodea: tiene razón / no tiene razón."
+        "pregunta": "«Dormir poco sienta mal: lo dice mi youtuber de videojuegos favorito.» La conclusión es verdad. ¿El argumento es bueno? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -4085,10 +4040,7 @@ const CURSO = [
         "pregunta": "Escribe P (ataque a la persona), T («tú también») o V (viene a cuento): a) «No le hagas caso, es un friki». b) «Pues tú también llegas tarde, así que calla». c) «Lo vende él: pidamos pruebas»."
        },
        {
-        "pregunta": "Completa: El ataque a la persona habla de quien lo dice, no de la ______. Que alguien no cumpla un consejo no lo hace ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Un chico propone jugar al baloncesto en el recreo. Una chica: «Tú no opinas, que eres nuevo». Contesta tú a la idea: «Me parece ______ porque ______». 3b) Rodea el «tú también»: «Pues tú también lo haces» / «Eres un crío, qué sabrás»."
+        "pregunta": "Un vídeo dice que unas pastillas quitan los granos. Quien lo dice es el dueño de la marca. ¿Viene a cuento saber quién lo dice? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -4257,10 +4209,7 @@ const CURSO = [
         "pregunta": "Escribe P (hombre de paja) o R (resumen justo): a) «Tenía demasiados anuncios». «O sea, que los creadores deberían trabajar gratis». b) «Los viernes, deberes cortos». «Propones menos deberes el fin de semana»."
        },
        {
-        "pregunta": "Completa: El hombre de paja consiste en ______ la idea del otro para atacarla más fácil. Pregunta que lo desmonta: ¿es eso ______ lo que he dicho?"
-       },
-       {
-        "pregunta": "Haz una: 3a) Fabrica un muñeco de paja. Modelo: «Me gusta el reguetón» → «O sea, que odias el resto de la música». El tuyo: «Hoy no salgo, estoy cansada» → ______. 3b) Una chica: «Deberíamos entrenar un día más». Un chico: «Tú quieres que no tengamos vida». Rodea lo que hace él: exagera / resume bien."
+        "pregunta": "«Hay que quitar todos los deberes.» «Quiere quitar todos los deberes, y no estoy de acuerdo.» ¿Es un hombre de paja? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -4434,10 +4383,7 @@ const CURSO = [
         "pregunta": "Escribe M (miedo), P (pena) o N (no es falacia): a) «Sin esta funda, perderás todas tus fotos». b) «Apruébame, que si no me castigan». c) «Lleva casco: en una caída protege la cabeza»."
        },
        {
-        "pregunta": "Completa: La apelación al miedo intenta convencer ______. Las emociones valen si ______ a las razones, no si las sustituyen."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una apelación a la pena que se pueda oír en el instituto: ______. 3b) Anuncio: «Cada día sin nuestra alarma, tu casa está en peligro». Rodea la pregunta que lo desmonta: ¿ese peligro es real? / ¿quién lo dice?"
+        "pregunta": "Un chico, al profesor: «No me pongas el parte: mi madre me dejará sin partido». ¿Da una razón? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -4588,10 +4534,7 @@ const CURSO = [
         "pregunta": "Escribe F (pista falsa) o R (responde): a) «¿Quién ha roto el vaso?». «¡Mira, está nevando!». b) «¿A qué hora vuelves?». «A las ocho»."
        },
        {
-        "pregunta": "Completa: La pista falsa consiste en cambiar de ______ para no responder. Pregunta que la desmonta: ¿qué tiene que ______ esto con lo que hablábamos?"
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe una pista falsa: «¿Has hecho los deberes?» → ______. 3b) Tutora: «¿Por qué no has entregado el trabajo?». Un chico: «En otros institutos no mandan trabajos». Rodea: responde / cambia de tema."
+        "pregunta": "«¿Has hecho los deberes de Mates?» «La profe está de baja toda la semana.» ¿Es una pista falsa? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -4765,7 +4708,7 @@ const CURSO = [
         "pregunta": "Completa: Una falacia es un argumento que parece ______, pero sus razones no sostienen la ______."
        },
        {
-        "pregunta": "«No hagas caso a un compañero sobre el reciclaje: si ni siquiera sabe sumar». Rodea la falacia: ataque a la persona / hombre de paja / pista falsa."
+        "pregunta": "«No hagas caso a un compañero sobre el reciclaje: si ni siquiera sabe sumar». ¿Qué falacia es? Explica por qué (empieza: «Es… porque…»)."
        },
        {
         "pregunta": "Un chico: «Deberíamos tener menos deberes». Una chica: «Claro, tú quieres no estudiar nunca». Rodea: el chico dijo «menos» / «nunca»; la chica usa un hombre de paja / una pista falsa."
@@ -4777,7 +4720,7 @@ const CURSO = [
         "pregunta": "«¿Quién ha roto el vaso?». Rodea la respuesta que es una pista falsa: «He sido yo, perdón» / «¡Mira, está nevando!» / «No lo sé, yo no estaba»."
        },
        {
-        "pregunta": "«No comas tantas chuches». «Pues tú también comes». Rodea: la respuesta contesta al consejo / ataca a quien lo da; el consejo sigue siendo bueno / ya no vale."
+        "pregunta": "«No comas tantas chuches». «Pues tú también comes». ¿El consejo deja de ser bueno? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },

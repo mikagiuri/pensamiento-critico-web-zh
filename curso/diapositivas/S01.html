@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>假说：一个可以验证的观点</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>批判性思维</b> · 提问，不上当</div><div class="guino">🙃</div><h1>假说：一个可以验证的观点</h1><div class="idea">假说就是我认为会发生的事，或者我认为是真的事，而且说法要能够被验证。</div><div class="foot"><span>批判性思维 · 初中二年级</span><span>1/12</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开场</b></div><div class="quote">一个女孩说：“如果我用汽水浇这株植物，它会长得更快。”她的哥哥说：“橙子味的汽水是最好的。”</div><p class="q">这两句话，哪一句可以验证？怎么验证？</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>2/12</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>什么是假说</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>3/12</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>什么是假说</b></div><h2>假说</h2><div class="def">它是一个<strong>假设</strong>：我还不知道它是不是真的，但是它可以<strong>验证</strong>。</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>它来自一个<strong>问题</strong></div><div>它说出我认为会发生什么</div><div>结果可能是<strong>真的</strong>，也可能是<strong>假的</strong></div></div><div class="foot"><span>批判性思维 · 初中二年级</span><span>4/12</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>什么是假说</b></div><h2>喜好、观点和假说</h2><table><tr><th>句子</th><th>是什么</th><th>能验证吗？</th></tr><tr><td>“蓝色是最好看的颜色”</td><td><strong>喜好</strong></td><td>不能：它说的是我自己</td></tr><tr><td>“课堂上应该禁止用手机”</td><td><strong>观点</strong></td><td>要用理由来讨论</td></tr><tr><td>“课堂上不用手机，成绩会提高”</td><td><strong>假说</strong></td><td>能：可以测量</td></tr></table><div class="foot"><span>批判性思维 · 初中二年级</span><span>5/12</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>什么是假说</b></div><h2>怎样验证一个假说</h2><ul><li><strong>问题：</strong>植物听音乐会长得更快吗？</li><li><strong>假说：</strong>听音乐长得更快</li><li><strong>证明：</strong>两株一样的植物，一株听音乐，一株不听</li><li><strong>结果：</strong>我看一看，量一量。出来什么结果，我都接受</li></ul><div class="foot"><span>批判性思维 · 初中二年级</span><span>6/12</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>已解决的案例</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>7/12</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例1 · 考试和睡眠</h2><div class="caso">一个男孩说：“我认为考试前睡八个小时的人，比只睡五个小时的人成绩好。”</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">这是喜好吗？不是：他说的不是自己喜欢什么。</li><li class="frag">能验证吗？能：把睡八个小时和睡五个小时的人的成绩比一比。</li><li class="frag">他已经知道这是不是真的吗？还不知道。</li><li class="frag">结论：这是一个假说。它是一个可以验证的假设。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>8/12</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例2 · 最好的球队</h2><div class="caso">一个女孩说：“我的假说是：Athletic 是球迷最棒的球队。”</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">她用了“假说”这个词。这样就够了吗？不够。</li><li class="frag">“球迷最棒”要怎么测量？没有办法：要看是谁在看。</li><li class="frag">结论：这不是假说。这是一个披着科学外衣的喜好。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>9/12</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>陷阱案例</b> · 已解决的案例</div><h2>⚠ 失败的假说</h2><div class="caso">一个男孩认为：“植物用汽水浇比用水浇长得快。”他做了试验，用汽水浇的那株植物枯死了。</div><p class="q">他的假说是假的。那它是一个不好的假说吗？</p><ol class="pasos"><li class="frag">看起来是：他错了。</li><li class="frag">但是它很清楚，而且可以验证。所以他才能知道它是假的。</li><li class="frag">现在他知道了以前不知道的东西。</li><li class="frag">结论：这是一个好的假说，只是结果是假的。不好的假说是不能验证的假说。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>10/12</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>三句话总结今天的内容</b></div><h2>先自己写，不看笔记</h2><ol class="resumen"><li class="frag">假说是一个可以验证的假设。</li><li class="frag">验证要靠证明：观察、测量或者做实验。</li><li class="frag">一个假说结果是假的，也可以是好的假说：不好的是没办法验证。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>11/12</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>现在做今天的练习单</b></div><h2>20 分钟 · 独立完成 · 保持安静</h2><div class="pel"><div><b>台阶1 · 人人都做</b><span>6 分 · 3 道题</span></div><div><b>台阶2 · 复习</b><span>2 分 · 1 道题</span></div><div><b>台阶3 · 挑战</b><span>2 分 · 1 道题</span></div></div><p class="q pasadas"><b>第一遍：</b>不看笔记，用圆珠笔写。<b>第二遍：</b>看笔记，用另一种颜色订正或补充。在每个答案旁边标出<b>确定</b>或<b>不确定</b>。</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>12/12</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+ else if(e.key==='n'||e.key==='N'){const n=document.getElementById('notes');n.style.display=n.style.display==='block'?'none':'block'}});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

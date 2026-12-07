@@ -13,7 +13,7 @@ const known = store.get("aula-known", {});   // (v205) restaurada: la borró c88
 
 const cardEl = document.getElementById("card");
 
-const DECK_SUBJECTS = { fil: "高一哲学", hf: "哲学史", ipc: "批判性思维", mat: "数学 I", bio: "生物学" };   // (01-11) mat y bio: Refuerzos
+const DECK_SUBJECTS = { fil: "高一哲学", hf: "哲学史", ipc: "批判性思维", mat: "数学 I", bio: "生物学", psi: "Psicología 2.º" };   // (05-12) psi: solo web local   // (01-11) mat y bio: Refuerzos
 const DECK_EPOCAS = { ant: "古代", med: "中世纪", mod: "近代", ilu: "启蒙运动", con: "当代" };
 /* (12-10) criterio del profesor: en 1.º Tarjetas se elige PRIMERO el tema en un desplegable (no una fila de
    veinte barajas); cada tema del curso es su ámbito. En HF y en la web local no hay desplegable (27 temas: demasiados).
@@ -46,7 +46,7 @@ function renderDeckFilter(){
   const tipoBtns = hayFrases ? ["all", "conceptos", "frases"].map(t =>
     '<button class="fbtn" data-tipo="' + t + '" aria-pressed="' + (t === deckTipo) + '">' +
     (t === "all" ? "全部" : DECK_TIPOS[t]) + '</button>').join("") : "";
-  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["mat", "bio"].filter(s => Object.values(DECKS).some(x => x && x.subject === s))).map(s =>   // (01-11) mat y bio: solo si hay (maestra y Refuerzos)
+  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["psi", "mat", "bio"].filter(s => Object.values(DECKS).some(x => x && x.subject === s))).map(s =>   // (01-11) mat y bio: solo si hay (maestra y Refuerzos)
     '<button class="fbtn" data-subj="' + s + '" aria-pressed="' + (s === deckSubject) + '">' +
     (s === "all" ? "全部" : DECK_SUBJECTS[s]) + '</button>'
   ).join("");

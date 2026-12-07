@@ -54,8 +54,34 @@ let clasesKey = null;   // sesión abierta, o null = índice
 let clTrim = null;      // trimestre elegido en el índice ("*" = Todo); no se persiste
 
 function clEsc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-function clMd(s){ return clEsc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); }
-function clPlain(s){ return String(s == null ? "" : s).replace(/\*\*/g, ""); }
+function clMd(s){ return clEsc(clSinNum(s)).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); }
+/* (05-12) Orden del profesor: el alumnado no ve números de sesión ni de unidad. Los datos (curso.js) no cambian:
+   se quitan aquí, al pintar. Mismas reglas que sin_num en tools/build_ipc_curso.py (castellano y chino). */
+function clSinNum(s){
+  const N = "\\d+(?:(?:, | y |[–-])\\d+)*", R = (x, f) => new RegExp(x, f || "g");
+  return String(s == null ? "" : s)
+    .replace(/\(Repaso de la (?:sesión|unidad) \d+\)/g, "(Repaso)")
+    .replace(/\(Sesi[oó]n(?:es)? [\d y,]+\) ?/g, "")
+    .replace(/ ?\((?:sesi[oó]n(?:es)?|unidad(?:es)?) [\d y,–-]+\)/g, "")
+    .replace(/de la unidad \d+/g, "de este bloque")
+    .replace(R("Sesi[oó]n(?:es)? " + N + " · "), "")
+    .replace(R("\\b([Ee])n las sesiones " + N), "$1n clases anteriores")
+    .replace(R("\\b([Ee])n la sesión " + N), "$1n una clase anterior")
+    .replace(R("\\b([Ee])n la unidad " + N), "$1n otro bloque")
+    .replace(R("\\bcon la unidad " + N), "con otro bloque")
+    .replace(R("Sesiones " + N), "Clases anteriores")
+    .replace(R("\\(sesión " + N + ": "), "(")
+    .replace(R(", sesión " + N + "\\)"), ")")
+    .replace(R("Recuerda la sesión " + N + ":"), "Recuerda:")
+    .replace(R("Sesión " + N + ": "), "")
+    .replace(R("\\bla sesión " + N), "una clase anterior")
+    .replace(/[（(](?:第 ?\d+ ?[节课](?:的)?复习|复习第 ?\d+ ?[课节]|第 ?\d+ ?单元(?:的)?复习|复习第 ?\d+ ?单元)[）)]/g, "（复习）")
+    .replace(/[（(]第 ?\d+(?:[、和]\d+)* ?[课节][）)]/g, "")
+    .replace(/第 ?\d+ ?单元/g, "本单元")
+    .replace(/第 ?\d+(?:[、和至到–-]\d+)* ?[课节] · /g, "")
+    .replace(/第 ?\d+(?:[、和至到–-]\d+)* ?[课节]/g, "前面的课");
+}
+function clPlain(s){ return clSinNum(s).replace(/\*\*/g, ""); }
 function clTxt(key, vars){ return String(CLASES_TXT[key] || "").replace(/\{(\w+)\}/g, (m, k) => vars && k in vars ? String(vars[k]) : m); }
 function clSid(n){ return "S" + String(n).padStart(2, "0"); }
 function clUid(u){ return "U" + String(u).padStart(2, "0"); }
@@ -83,7 +109,7 @@ function clTrims(){ const out = []; if (typeof CURSO !== "undefined") CURSO.forE
     CLASES_IDX[key] = {
       key: key, n: s.n, titulo: titulo, idea: clPlain(s.idea), examen: !!s.examen,
       unidad: u.unidad, utitulo: utitulo, trimestre: u.trimestre, subject: "ipc", i: CL_ORDEN.length,
-      label: s.n + " · " + titulo, meta: CLASES_TXT.unidad + " " + u.unidad + " · " + utitulo, s: s, u: u
+      label: titulo, meta: utitulo, s: s, u: u
     };
     CL_ORDEN.push(key);
   }));
@@ -102,13 +128,13 @@ function clUnidadCard(u, ultima){
   const rows = (u.sesiones || []).map(s => {
     const key = clSid(s.n);
     return '<li><button class="cl-seslink" type="button" data-go-clase="' + key + '" aria-current="' + (key === ultima) + '" title="' + clEsc(clPlain(s.idea)) + '">' +
-      '<span class="cl-n">' + s.n + '</span><span class="cl-t">' + clMd(s.titulo) +
+      '<span class="cl-n" aria-hidden="true">›</span><span class="cl-t">' + clMd(s.titulo) +
       (s.examen ? ' <span class="cl-badge">' + clEsc(CLASES_TXT.examenBadge) + '</span>' : '') + '</span></button>' +
-      '<a class="cl-play" href="' + clEsc(clUrl("diapositivas/" + key + ".html")) + '" target="_blank" rel="noopener" aria-label="' + clEsc(clTxt("ariaProyectar", { n: s.n })) + '" title="' + clEsc(CLASES_TXT.proyectarT) + '">▶</a>' +
+      '<a class="cl-play" href="' + clEsc(clUrl("diapositivas/" + key + ".html")) + '" target="_blank" rel="noopener" aria-label="' + clEsc(CLASES_TXT.proyectarT + ": " + clPlain(s.titulo)) + '" title="' + clEsc(CLASES_TXT.proyectarT) + '">▶</a>' +
       '<a class="cl-play cl-pdf" href="' + clEsc(clUrl("fotocopias/" + key + ".pdf")) + '" target="_blank" rel="noopener" aria-label="PDF · ' + clEsc(CLASES_TXT.fotocopiasT) + '" title="' + clEsc(CLASES_TXT.fotocopiasT) + '">PDF</a></li>';
   }).join("");
   return '<article class="course cl-unidad" style="--c:var(--ipc)">' +
-    '<span class="kick">' + clEsc(CLASES_TXT.unidad + " " + u.unidad) + '</span><h3>' + clMd(u.titulo) + '</h3>' +
+    '<span class="kick">' + clEsc(CLASES_TXT.unidad) + '</span><h3>' + clMd(u.titulo) + '</h3>' +
     '<ol class="cl-ses">' + rows + '</ol>' +
     '<div class="meta"><a href="' + clEsc(clUrl("fotocopias/" + clUid(u.unidad) + ".pdf")) + '" target="_blank" rel="noopener">' + clEsc(CLASES_TXT.fotocopiasPdf) + '</a>' +
     '<span><b>' + (u.sesiones || []).length + '</b> ' + clEsc(CLASES_TXT.sesiones) + '</span></div></article>';
@@ -131,9 +157,9 @@ function renderClasesIndex(){
     html += '<div class="resume cl-resume"><div class="resume-txt"><span class="resume-kick">' + clEsc(CLASES_TXT.sigue) + '</span>' +
       '<button class="resume-go" type="button" data-go-clase="' + it.key + '">' + clEsc(it.label) + '</button></div>' +
       '<div class="toolrow cl-resume-acts">' +
-      (nx ? '<button class="btn" type="button" data-go-clase="' + nx.key + '">' + clEsc(clTxt("sigNext", { n: nx.n, titulo: (nx.unidad !== it.unidad ? clUid(nx.unidad) + " · " : "") + nx.titulo })) + '</button>' : '') +
-      '<a class="btn ghost" href="' + clEsc(clUrl("diapositivas/" + tgt.key + ".html")) + '" target="_blank" rel="noopener">' + clEsc(clTxt("proyectarN", { n: tgt.n })) + '</a>' +
-      '<a class="btn ghost" href="' + clEsc(clUrl("fotocopias/" + tgt.key + ".pdf")) + '" target="_blank" rel="noopener">' + clEsc(clTxt("fotocopiasU", { n: tgt.n })) + '</a>' +
+      (nx ? '<button class="btn" type="button" data-go-clase="' + nx.key + '">' + clEsc(clTxt("sigNext", { n: nx.utitulo, titulo: nx.titulo })) + '</button>' : '') +
+      '<a class="btn ghost" href="' + clEsc(clUrl("diapositivas/" + tgt.key + ".html")) + '" target="_blank" rel="noopener">' + clEsc(CLASES_TXT.proyectar) + '</a>' +
+      '<a class="btn ghost" href="' + clEsc(clUrl("fotocopias/" + tgt.key + ".pdf")) + '" target="_blank" rel="noopener">' + clEsc(CLASES_TXT.fotocopias) + '</a>' +
       '</div></div>';
   }
   html += '<div class="chips" id="cltrim" role="group" aria-label="' + clEsc(CLASES_TXT.ariaTrim) + '">' +
@@ -143,7 +169,7 @@ function renderClasesIndex(){
   trims.filter(t => clTrim === "*" || t === clTrim).forEach(t => {
     const us = CURSO.filter(u => u.trimestre === t);
     const n = us.reduce((a, u) => a + (u.sesiones || []).length, 0);
-    html += '<div class="sec-head"><h2 class="sec">' + clEsc(t) + '</h2><p>' + clEsc(clTxt("unidades", { a: us[0].unidad, b: us[us.length - 1].unidad, n: n })) + '</p></div>' +
+    html += '<div class="sec-head"><h2 class="sec">' + clEsc(t) + '</h2><p>' + clEsc(n + " " + CLASES_TXT.sesiones) + '</p></div>' +
       '<div class="courses">' + us.map(u => clUnidadCard(u, ultima)).join("") + '</div>';
   });
   root.innerHTML = html;
@@ -211,7 +237,7 @@ function clRepasoUnidad(u, s){
   return (u.sesiones || []).filter(x => x.n < s.n).map(x => {
     const key = clSid(x.n);
     return '<div class="cl-card cl-repaso"><h3><button class="cl-seslink" type="button" data-go-clase="' + key + '">' +
-      '<span class="cl-n">' + x.n + '</span><span class="cl-t">' + clMd(x.titulo) + '</span></button></h3>' +
+      '<span class="cl-n" aria-hidden="true">›</span><span class="cl-t">' + clMd(x.titulo) + '</span></button></h3>' +
       '<ul>' + (x.resumen || []).map(r => '<li>' + clMd(r) + '</li>').join("") + '</ul></div>';
   }).join("");
 }
@@ -233,8 +259,7 @@ function loadClase(k){
   let body = h2(CLASES_TXT.empezar) +
     '<div class="cl-card cl-arranque"><p class="cl-quote">' + clMd(ar.texto) + '</p>' + (ar.pregunta ? '<p class="cl-q">' + clMd(ar.pregunta) + '</p>' : '') + '</div>';
   (s.bloques || []).forEach((b, i) => {
-    const num = clTxt("bloque", { i: i + 1 });
-    body += h2(num + " · " + clPlain(b.titulo), '<span class="cl-blq">' + clEsc(num) + '</span>' + clMd(b.titulo)) +
+    body += h2(clPlain(b.titulo), clMd(b.titulo)) +   // (05-12) sin «Bloque N»
       (b.diapositivas || []).map(clDiapo).join("");
   });
   body += h2(CLASES_TXT.tres) + '<div class="cl-card cl-resumen"><ol>' + (s.resumen || []).map(r => '<li>' + clMd(r) + '</li>').join("") + '</ol></div>';
@@ -251,7 +276,7 @@ function loadClase(k){
     '<div class="toolrow cl-nav"><button class="btn ghost" type="button" data-back>' + clEsc(CLASES_TXT.todas) + '</button>' +
       '<span class="cl-pn">' + pn(prev, CLASES_TXT.anterior) + pn(next, CLASES_TXT.siguiente) + '</span></div>' +
     '<div class="cl-head"><div class="theory-head cl-headin">' +
-      '<span class="kick">' + clEsc(CLASES_TXT.sesion + " " + s.n + " · " + CLASES_TXT.unidad + " " + u.unidad + " · " + clPlain(u.titulo)) + '</span>' +
+      '<span class="kick">' + clEsc(clPlain(u.titulo)) + '</span>' +
       '<h1 tabindex="-1">' + clMd(s.titulo) + '</h1></div>' +
       '<p class="cl-idea">' + clMd(s.idea) + '</p>' +
       '<div class="toolrow cl-links">' +
