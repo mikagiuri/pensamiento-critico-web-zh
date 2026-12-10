@@ -4873,10 +4873,7 @@ const CURSO = [
         "pregunta": "Une cada frase con su trampa (exagerar, cambiar de tema, atacar a la persona): a) «Tú cállate, que no tienes ni idea». b) «O sea, que quieres que cierren el instituto». c) «¿Y lo que hiciste tú ayer?»."
        },
        {
-        "pregunta": "Completa: Se puede ______ una discusión sin tener ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe qué contestarías a: «O sea, que según tú los profes no sirven para nada». 3b) Rodea la mejor defensa: gritar más / «Eso no es lo que he dicho» / irse."
+        "pregunta": "Dos chicos discuten quién tiene que recoger. Uno da tres razones. El otro grita: «¡He ganado yo, se acabó!», y se va. ¿Ha ganado de verdad? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -5022,10 +5019,7 @@ const CURSO = [
         "pregunta": "Rodea en cuál toca negociar: a) ¿Cuál es la capital de Francia? b) ¿A qué hora vuelvo el sábado? c) ¿Cuánto mide el campo de San Mamés?"
        },
        {
-        "pregunta": "Completa: Negociar es buscar un ______ en el que cada parte ______ algo."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe algo que hayas negociado y qué cedió cada parte. 3b) Rodea la trampa: «Te lo cambio por dos» / «Si no me lo das, lo cuento todo» / «¿Qué necesitas tú?»."
+        "pregunta": "Un chico cambia un cromo diciendo que es «muy difícil de conseguir», y sabe que es mentira. ¿Ha negociado bien? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -5161,10 +5155,7 @@ const CURSO = [
         "pregunta": "Rodea la crítica constructiva: a) «Tu redacción es una basura». b) «La idea es buena; le falta un final. ¿Y si cuentas qué pasó después?». c) «Tú no vales para escribir»."
        },
        {
-        "pregunta": "Completa: La crítica constructiva dice qué ______ y cómo ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Convierte en constructiva esta crítica: «Tu dibujo es feísimo». 3b) Rodea de qué habla una crítica destructiva: del trabajo / de la persona / de la mejora."
+        "pregunta": "Un chico dice: «Te lo digo por tu bien: eres un desastre y nunca vas a aprobar». ¿Es una crítica constructiva? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
