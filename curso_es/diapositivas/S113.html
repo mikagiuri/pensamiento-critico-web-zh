@@ -1,0 +1,90 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Las redes, un escaparate</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>Pensamiento crítico</b> · Compararse</div><div class="guino">🙃</div><h1>Las redes, un escaparate</h1><div class="idea">En las redes se suele enseñar lo mejor: se elige, se recorta y se repite. Compararse con eso es compararse con un escaparate.</div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>1/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Escribe en tu hoja las palabras que faltan</h2><ol class="recupera"><li>Decir «compararse siempre es malo» es una generalización ______.</li><li>Hace daño comparar mis ______ con lo mejor de los demás.</li><li>La media resume, pero ______ cómo son los datos por dentro.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>2/15</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Corrige con otro color</h2><ol class="recupera"><li>Decir «compararse siempre es malo» es una generalización <strong>apresurada</strong>.</li><li>Hace daño comparar mis <strong>fallos</strong> con lo mejor de los demás.</li><li>La media resume, pero <strong>esconde</strong> cómo son los datos por dentro.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>3/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Para empezar</b></div><div class="quote">Una chica ve un vídeo en el que alguien hace un truco de monopatín perfecto. Parece que le sale a la primera.</div><p class="q">¿Crees que salió a la primera? ¿Qué no se ve en el vídeo?</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>4/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Lo que se ve y lo que no</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>5/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Lo que se ve y lo que no</b></div><h2>Un escaparate</h2><div class="def">El escaparate de una tienda enseña lo mejor, bien colocado. Muchas publicaciones en redes funcionan igual.</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>Se <strong>elige</strong> qué enseñar y qué no</div><div>Se <strong>recorta</strong>: se quitan los fallos y los ratos aburridos</div><div>Se <strong>repite</strong> hasta que sale bien</div></div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>6/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Lo que se ve y lo que no</b></div><h2>Lo que se ve y lo que no se ve</h2><table><tr><th>Se ve</th><th>A menudo no se ve</th></tr><tr><td>El truco que sale bien</td><td>Los <strong>intentos</strong> que fallaron</td></tr><tr><td>El plato bonito</td><td>Los platos que salieron mal</td></tr><tr><td>Diez segundos de una tarde</td><td>Las otras horas del día</td></tr><tr><td>La foto elegida</td><td>Las otras fotos que se descartaron</td></tr></table><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>7/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Lo que se ve y lo que no</b></div><h2>Preguntas ante una publicación</h2><ul><li>¿Qué se ha <strong>elegido</strong> enseñar? ¿Qué se ha podido quitar?</li><li>¿Quién lo publica, qué sabe de esto y qué <strong>busca</strong>? (gustar, tener seguidores, ganar dinero…)</li><li>Enseñar lo mejor es normal: no hace falta suponer mala intención</li><li>¿Estoy comparando mi día entero con un escaparate?</li></ul><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>8/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Casos resueltos</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>9/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 1 · El truco de monopatín</h2><div class="caso">Volvemos al vídeo del principio: un truco perfecto en diez segundos. (Ejemplo inventado.)</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">Diez segundos no dicen cuánto tiempo estuvo grabando.</li><li class="frag">Quizá hubo muchos intentos antes. Esos no se suben.</li><li class="frag">Lo que se recorta no se ve, pero existió.</li><li class="frag">Conclusión: un vídeo es una parte <strong>elegida</strong>, no todo lo que pasó.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>10/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 2 · Planes geniales cada día</h2><div class="caso">Un chico sigue a una cuenta que sube cada día fotos de planes geniales. Piensa: «Su vida es mucho más divertida que la mía».</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">Solo ve los mejores ratos de esa persona: los que ha elegido enseñar.</li><li class="frag">Él compara su día entero, con los ratos aburridos, con esos ratos elegidos.</li><li class="frag">¿Quién lo publica y qué busca? Quizá quiere gustar o tener más seguidores. Es normal enseñar lo mejor.</li><li class="frag">Conclusión: compara su vida entera con un escaparate. Esa comparación no es justa.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>11/15</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>Caso trampa</b> · Casos resueltos</div><h2>⚠ «Sin filtro»</h2><div class="caso">Una chica ve un vídeo con la etiqueta «sin filtro». En él, alguien cocina y todo le sale perfecto. Piensa: «No lleva filtro, así que esto es la vida real».</div><p class="q">Si un vídeo no lleva filtro, ¿enseña la vida real?</p><ol class="pasos"><li class="frag">Parece que sí: no se han cambiado los colores ni la cara.</li><li class="frag">Pero un vídeo sin filtro también se puede elegir, repetir y recortar.</li><li class="frag">Puede ser el mejor de veinte intentos, con la cocina recogida antes de grabar.</li><li class="frag">Conclusión: «sin filtro» habla de la imagen, no de lo que se eligió enseñar. Sigue siendo un escaparate.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>12/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Lo de hoy en tres líneas</b></div><h2>Escríbelo tú primero, sin mirar</h2><ol class="resumen"><li class="frag">En las redes se suele enseñar lo mejor: se elige, se recorta y se repite.</li><li class="frag">Ante una publicación, pregunto qué se ha quitado y quién lo publica, qué sabe y qué busca.</li><li class="frag">Comparar mi día entero con un escaparate no es justo; «sin filtro» no quiere decir «sin elegir».</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>13/15</span></div></section>
+<section class="slide video" data-notes=""><div class="top"><b>Vídeo</b></div><h2>Cómo se preparan las publicaciones en redes: lo que se elige, se repite y se recorta</h2><p class="q">Ver todo lo que hay detrás de unos segundos publicados: intentos, cortes y elección.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>14/15</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>Ahora, la hoja del día</b></div><h2>20 minutos · individual · en silencio</h2><div class="pel"><div><b>Peldaño 1 · Todos</b><span>6 puntos · 2 preguntas</span></div><div><b>Peldaño 2 · Repaso</b><span>2 puntos · 1 pregunta</span></div><div><b>Peldaño 3 · Reto</b><span>2 puntos · 1 pregunta</span></div></div><p class="q pasadas"><b>1.ª pasada:</b> sin apuntes, con bolígrafo. <b>2.ª pasada:</b> con los apuntes, corrige o completa en otro color. Junto a cada respuesta, marca <b>seguro</b> o <b>dudo</b>.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>15/15</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

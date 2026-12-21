@@ -5279,13 +5279,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Verdadero o falso (rodea): «Si muchos vídeos dicen que la firma muestra el carácter, es que está comprobado». V / F. Porque ______"
+        "pregunta": "Rodea la frase que vale para cualquiera: «Mides 1,62» / «A veces te cuesta decidirte» / «Naciste en marzo»."
        },
        {
-        "pregunta": "Completa: Una pseudociencia ______ ciencia, pero no tiene ______ que la confirmen."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe un contraejemplo de «quien tiene la letra fea es desordenado». 3b) Rodea la frase que vale para cualquiera: «Mides 1,62» / «A veces te cuesta decidirte» / «Naciste en marzo»."
+        "pregunta": "Un test de firmas le dice a una chica: «Eres alegre, pero a veces te sientes insegura». Ella piensa: «¡Me ha acertado!». ¿Le ha acertado de verdad? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -5435,13 +5432,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "Verdadero o falso (rodea): «Si todo el mundo dice que ha sido él, ya está demostrado». V / F. Porque ______"
+        "pregunta": "Rodea la condición que falta: «Le castigaron sin dejarle explicarse» → pruebas / defensa / juez imparcial."
        },
        {
-        "pregunta": "Completa: Un juicio justo necesita ______ y un juez ______."
-       },
-       {
-        "pregunta": "Haz una: 3a) Escribe un ejemplo de alguien que no sería imparcial para decidir un conflicto y por qué. 3b) Rodea la condición que falta: «Le castigaron sin dejarle explicarse» → pruebas / defensa / juez."
+        "pregunta": "En la final de un torneo, el árbitro es el padre de un jugador. Pita un penalti dudoso a favor del equipo de su hijo. ¿Podemos fiarnos de su decisión? Explica por qué (empieza: «Creo que… porque…»)."
        }
       ]
      },
@@ -5615,13 +5609,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es una generalización apresurada?"
+        "pregunta": "Escribe A (apresurada) o B (bien hecha): a) «Un día el metro llegó tarde: el metro nunca es puntual». b) «En una encuesta a 500 alumnos de 20 institutos, la mayoría usa el móvil para estudiar». c) «Dos chicos de esa clase se copian: son todos unos copiones»."
        },
        {
-        "pregunta": "Escribe un ejemplo de generalización apresurada sobre un videojuego, una comida o una tienda."
-       },
-       {
-        "pregunta": "El monitor de judo de una chica es muy estricto. «Los monitores de judo son todos estrictos». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "El monitor de judo de una chica es muy estricto. Ella dice: «Los monitores de judo son todos estrictos». ¿Qué falacia es? Explica por qué (empieza: «Es… porque…»)."
        }
       ]
      },
@@ -16414,6 +16405,4765 @@ const CURSO = [
      }
     ],
     "examen": true
+   }
+  ]
+ },
+ {
+  "unidad": 25,
+  "titulo": "Confiar en mí",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 103,
+    "titulo": "¿Qué es confiar en uno mismo?",
+    "idea": "Confiar en uno mismo es pensar, con razones, que puedes intentar algo y aprender de ello; no es creerse el mejor. Está entre la inseguridad y la chulería.",
+    "arranque": {
+     "texto": "Mañana hay prueba para entrar en el equipo de baloncesto del barrio. Un chico dice: «Lo voy a hacer fatal, mejor no voy». Otro dice: «Yo soy el mejor, ni necesito calentar».",
+     "pregunta": "¿Alguno de los dos confía en sí mismo de verdad?"
+    },
+    "bloques": [
+     {
+      "titulo": "Confiar en uno mismo",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Confiar en uno mismo",
+        "texto": "Es pensar que puedes **intentar** algo, hacerlo razonablemente bien y aprender si sale mal.",
+        "puntos": [
+         "No es creerse **el mejor**",
+         "Se apoya en **razones**: lo que ya has hecho",
+         "Se puede confiar en una cosa y no en otra: en patinar, pero no en cantar"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Dos extremos",
+        "izq": {
+         "titulo": "**Inseguridad**",
+         "puntos": [
+          "«No voy a poder»",
+          "Se fija solo en lo que puede salir mal",
+          "No intenta cosas que sí podría hacer"
+         ]
+        },
+        "der": {
+         "titulo": "**Chulería**",
+         "puntos": [
+          "«Yo no necesito practicar»",
+          "Se fija solo en lo que le sale bien",
+          "No ve sus fallos y no aprende de ellos"
+         ]
+        }
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Tres maneras de ver una prueba de patinaje",
+        "cabecera": [
+         "Actitud",
+         "Lo que dice",
+         "Qué le pasa"
+        ],
+        "filas": [
+         [
+          "Inseguridad",
+          "«Seguro que me caigo»",
+          "No se presenta"
+         ],
+         [
+          "**Confianza justa**",
+          "«He practicado; puede salir bien o mal»",
+          "Lo intenta y aprende"
+         ],
+         [
+          "Chulería",
+          "«Me sale todo sin entrenar»",
+          "No se prepara y el fallo le pilla por sorpresa"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La exposición",
+        "caso": "Una chica tiene que exponer en clase un trabajo sobre volcanes. Lo ha ensayado tres veces en casa. Dice: «Estoy algo nerviosa, pero creo que me saldrá bien».",
+        "pasos": [
+         "¿Tiene razones? Sí: lo ha ensayado tres veces.",
+         "Estar nerviosa no le quita la confianza: reconoce los nervios y sigue adelante.",
+         "No dice «lo haré perfecto»; dice «creo que me saldrá bien».",
+         "Conclusión: es confianza justa. Se apoya en lo que ha hecho y no exagera."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Yo no necesito entrenar»",
+        "caso": "Un chico juega muy bien al tenis de mesa. Antes de un torneo dice: «No necesito entrenar. Gano a todos». Pierde en la primera ronda con alguien a quien no conocía.",
+        "pasos": [
+         "¿Qué pruebas tenía? Que ganaba a sus amigos de siempre.",
+         "Pero en el torneo había rivales nuevos: esas pruebas no bastaban.",
+         "Como no dudaba de nada, tampoco se preparó.",
+         "Conclusión: era chulería, no confianza. Sacó una conclusión muy grande de pocos casos."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Nunca dudo de nada",
+        "caso": "En un concurso de cocina del barrio, un chico dice: «Yo nunca dudo. Sé que mi tarta es la mejor». Una chica dice: «Creo que la mía está rica, pero no sé si el bizcocho ha subido bien».",
+        "pasos": [
+         "Parece que sí: el chico suena muy seguro.",
+         "Pero no dudar nunca no es lo mismo que confiar. Puede ser, sencillamente, no mirar.",
+         "La chica confía en su tarta y, a la vez, revisa qué puede fallar. Así puede arreglarlo a tiempo.",
+         "Conclusión: la confianza justa deja sitio a la **duda**. Quien nunca duda no se corrige."
+        ],
+        "pregunta": "¿El que nunca duda de nada es el que más confía en sí mismo?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Confiar en uno mismo es pensar, con razones, que puedes intentar algo y aprender si sale mal.",
+     "No es creerse el mejor: la confianza justa está entre la inseguridad y la chulería.",
+     "La confianza justa deja sitio a la duda; quien nunca duda no se corrige."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (confianza justa) o B (chulería): a) «He entrenado y creo que puedo hacerlo bien». b) «Soy el mejor, no hace falta que practique». c) «Puede salirme mal, pero lo voy a intentar»."
+       },
+       {
+        "pregunta": "Una chica toca la guitarra desde hace dos años. La invitan a tocar una canción en la fiesta del barrio y dice: «Ni de broma, lo haría fatal». Nunca ha tocado delante de gente. ¿Le falta confianza o tiene razones para decir que no? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 35) ¿Qué es una generalización apresurada? Pon un ejemplo sobre un personaje inventado."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que va a aprender a patinar. Escribe una frase suya insegura, una chulesca y una de confianza justa. ¿Qué tiene de distinto la última?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 104,
+    "titulo": "De dónde sale la confianza",
+    "idea": "La confianza sale sobre todo de hacer cosas, practicar y comprobar que salen; que te repitan «vales mucho» ayuda poco si no hay pruebas.",
+    "arranque": {
+     "texto": "Un chico quiere aprender a hacer malabares con tres pelotas. Su tía le dice cada día: «Tú puedes, eres un crack». Él nunca ha cogido las pelotas.",
+     "pregunta": "¿Le saldrán los malabares? ¿Qué le daría más confianza?"
+    },
+    "bloques": [
+     {
+      "titulo": "De dónde sale",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "La confianza se construye",
+        "texto": "No viene de serie. Se va **construyendo** con lo que haces y compruebas.",
+        "puntos": [
+         "**Practicar**: hacer algo muchas veces",
+         "Comprobar: ver qué sale y qué no",
+         "Empezar por pasos **pequeños** que puedas lograr"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Albert Bandura",
+        "texto": "Psicólogo nacido en Canadá que trabajó en Estados Unidos. En 1977 propuso la idea de **autoeficacia**: creer que eres capaz de hacer una tarea concreta.",
+        "puntos": [
+         "No es «valgo para todo»: es «puedo hacer **esto**»",
+         "Según él, influye en lo que intentamos y en cuánto insistimos",
+         "Propuso de dónde sale esa creencia"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Cuatro fuentes de confianza, según Bandura",
+        "cabecera": [
+         "Fuente",
+         "Ejemplo",
+         "¿Cuánto pesa?"
+        ],
+        "filas": [
+         [
+          "**Hacerlo** tú y que salga",
+          "Logras tres malabares seguidos",
+          "La que más, según Bandura"
+         ],
+         [
+          "Ver a otros parecidos a ti",
+          "Una chica de tu edad aprende y piensas «yo también»",
+          "Ayuda"
+         ],
+         [
+          "Que te **animen**",
+          "«Tú puedes»",
+          "Ayuda menos; se cae si luego fallas"
+         ],
+         [
+          "Cómo está tu cuerpo",
+          "Nervios, cansancio",
+          "Cambia cómo lo vives"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Los malabares",
+        "caso": "Volvemos al chico de los malabares. Su tía le anima cada día, pero él nunca ha cogido las pelotas.",
+        "pasos": [
+         "Las palabras de su tía son bonitas, pero no son pruebas: él no lo ha probado.",
+         "Si practica diez minutos al día, empezando con una pelota, luego con dos…",
+         "… cada paso que le sale es una prueba nueva de que puede.",
+         "Conclusión: la confianza llega con la práctica y con lo que comprueba, no solo con las frases."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · La rampa del skatepark",
+        "caso": "Una chica quiere bajar la rampa grande del skatepark. Con casco y protecciones, baja la pequeña muchas veces, luego la mediana. Un día se siente lista para la grande.",
+        "pasos": [
+         "No ha empezado por lo más difícil: ha ido por pasos.",
+         "En cada rampa ha comprobado que podía.",
+         "Su confianza en la rampa grande tiene razones: las bajadas anteriores.",
+         "Conclusión: los pasos pequeños dan **pruebas**, y las pruebas dan confianza."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Si me lo dicen mucho, me lo creeré",
+        "caso": "Un chico va a cantar en el concurso del instituto. No ensaya, pero pide a sus amigos que le repitan «cantas genial». Dice: «Si me lo dicen mucho, acabaré creyéndomelo y ya está».",
+        "pasos": [
+         "Parece que sí: oírlo muchas veces anima.",
+         "Pero creérselo no cambia cómo canta. Sin ensayar, no tiene pruebas.",
+         "Además: ¿quién se lo dice, qué sabe de canto y qué busca? Sus amigos quieren animarle, no juzgar cómo canta.",
+         "Conclusión: los ánimos ayudan, pero no sustituyen a la **práctica**. Una confianza sin pruebas se cae al primer fallo."
+        ],
+        "pregunta": "¿Basta con que te lo repitan para tener confianza?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La confianza no viene de serie: se construye practicando y comprobando lo que sale.",
+     "Albert Bandura propuso que la fuente que más pesa es hacerlo uno mismo y que salga.",
+     "Los ánimos ayudan, pero no sustituyen a la práctica: sin pruebas, la confianza se cae."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (es una prueba) o B (solo son palabras): a) «Esta semana he hecho el truco cinco veces seguidas». b) «Mi primo dice que soy un genio». c) «Ayer toqué la canción entera sin fallos»."
+       },
+       {
+        "pregunta": "Una chica quiere aprender a dibujar caras. Un amigo le dice: «Si te repites cada día “soy buena dibujando”, te saldrán bien». Ella prefiere dibujar una cara cada día y comparar las de la primera semana con las de la última. ¿Quién tiene más razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 82) ¿Qué es una etiqueta? ¿Por qué decir «soy malo en esto» tras un solo intento es un error?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que quiere aprender algo (nadar a crol, tocar el ukelele, hacer una tortilla…). Escribe un plan de tres pasos pequeños para que gane confianza con pruebas. ¿Cómo comprobará cada paso?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 105,
+    "titulo": "Lo que me digo a mí mismo",
+    "idea": "Todos nos hablamos por dentro. Conviene hablarse de forma justa: «esta vez me ha salido mal» en vez de «soy un desastre», como le hablaríamos a un amigo.",
+    "arranque": {
+     "texto": "Un chico falla un penalti en un partido. Por dentro piensa: «Soy un desastre. Nunca hago nada bien».",
+     "pregunta": "Si ese penalti lo fallara su mejor amigo, ¿le diría lo mismo?"
+    },
+    "bloques": [
+     {
+      "titulo": "La voz de dentro",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "La voz de dentro",
+        "texto": "Es lo que nos decimos por dentro cuando hacemos algo. A veces ayuda y a veces **exagera**.",
+        "puntos": [
+         "Le pasa a todo el mundo",
+         "Se puede **examinar**, como cualquier otra afirmación",
+         "Pregunta clave: ¿qué pruebas tengo?"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Dos maneras de hablarme",
+        "izq": {
+         "titulo": "Me **machaco**",
+         "puntos": [
+          "«Soy un desastre»",
+          "«Nunca hago nada bien»",
+          "Habla de todo yo y de siempre",
+          "No dice qué cambiar"
+         ]
+        },
+        "der": {
+         "titulo": "Soy **justo**",
+         "puntos": [
+          "«Esta vez me ha salido mal»",
+          "«He fallado el penalti; los pases me han salido bien»",
+          "Habla de un hecho concreto",
+          "Dice qué puedo cambiar"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Hablarme como a un amigo",
+        "texto": "Un truco sencillo: ¿qué le diría a un **amigo** al que le pasa lo mismo?",
+        "puntos": [
+         "Le diría la verdad, sin insultarle",
+         "Le recordaría lo que sí ha hecho bien",
+         "Le ayudaría a pensar qué hacer la próxima vez",
+         "Si algo te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El penalti",
+        "caso": "Volvemos al chico del penalti: «Soy un desastre. Nunca hago nada bien».",
+        "pasos": [
+         "«Soy un desastre» habla de todo él, pero solo ha fallado un penalti.",
+         "«Nunca hago nada bien» es una generalización **apresurada**: de un fallo pasa a «nunca».",
+         "Más justo: «He fallado este penalti. Puedo practicar los lanzamientos».",
+         "Conclusión: un fallo es un hecho concreto, no un retrato de quién eres."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El dibujo del concurso",
+        "caso": "Una chica presenta un dibujo a un concurso del barrio y no gana. Piensa: «Mi dibujo es una porquería. No vale nada».",
+        "pasos": [
+         "¿Qué pruebas tiene? Que no ha ganado. Pero no ganar no es lo mismo que «no vale nada».",
+         "En un concurso gana uno; los demás no ganan, y muchos de esos dibujos son buenos.",
+         "Más justo: «No he ganado. Me gustan los colores; las manos me han salido raras».",
+         "Conclusión: hablarse con justicia ayuda a ver qué está bien y qué se puede mejorar."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Hablarse bien, ¿es mentirse?",
+        "caso": "Un chico ha oído que hay que hablarse bien. Tras tocar fatal en un ensayo de su banda, se dice: «He tocado perfecto. Soy el mejor de la banda».",
+        "pasos": [
+         "Parece que sí: es lo contrario de machacarse.",
+         "Pero si no es verdad, se está mintiendo. Y así no ve lo que tiene que ensayar.",
+         "Hablarse bien es hablarse con **justicia**: sin exagerar ni para mal ni para bien.",
+         "Conclusión: «Hoy me he equivocado en el estribillo; lo ensayaré» es justo. «Soy un desastre» y «he tocado perfecto» exageran los dos."
+        ],
+        "pregunta": "¿Hablarse bien es decirse cosas bonitas aunque no sean verdad?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Todos nos hablamos por dentro, y esa voz se puede examinar pidiendo pruebas.",
+     "«Esta vez me ha salido mal» es más justo que «soy un desastre»: habla de un hecho concreto.",
+     "Hablarse bien no es mentirse: es ser justo, sin exagerar ni para mal ni para bien."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (es justo) o B (exagera): a) «Hoy se me ha quemado la tortilla; la próxima vez bajaré el fuego». b) «Soy un desastre en la cocina». c) «Soy el mejor cocinero del mundo»."
+       },
+       {
+        "pregunta": "Una chica se cae tres veces aprendiendo a patinar. Su amiga le dice: «Al empezar nos caemos todos; hoy has aguantado más que ayer». La chica piensa: «Me lo dice para quedar bien, es mentira». ¿Miente la amiga? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 103) ¿Qué diferencia hay entre la confianza justa y la chulería?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que falla en algo sin importancia (una canción, un truco de magia, una receta). Escribe lo que se diría si se machaca, lo que se diría si se miente y lo que se diría si es justo."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 26,
+  "titulo": "Equivocarse",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 106,
+    "titulo": "El error, una pista",
+    "idea": "Un error da información: dice qué ha fallado y qué cambiar. Quien casi nunca se equivoca quizá no está intentando nada difícil.",
+    "arranque": {
+     "texto": "Una chica sigue una receta de bizcocho. Sale plano como una galleta.",
+     "pregunta": "¿Ha perdido el tiempo o ha aprendido algo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Lo que dice un error",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Un error es una pista",
+        "texto": "Cuando algo sale mal, el error nos da **información**: algo no ha funcionado.",
+        "puntos": [
+         "¿**Qué** ha fallado?",
+         "¿Por qué puede haber fallado?",
+         "¿Qué cambio la próxima vez?"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Del error a la pista",
+        "cabecera": [
+         "Error",
+         "Pista",
+         "Qué cambiar"
+        ],
+        "filas": [
+         [
+          "El bizcocho sale plano",
+          "Quizá faltó levadura o se abrió el horno antes de tiempo",
+          "Medir la levadura; no abrir el horno"
+         ],
+         [
+          "El balón se va siempre por encima",
+          "Me echo hacia atrás al chutar",
+          "Inclinarme hacia delante"
+         ],
+         [
+          "Me quedo en blanco en la parte del medio de la exposición",
+          "Esa parte la he ensayado menos",
+          "Ensayarla en voz alta"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Errores y dificultad",
+        "texto": "Si algo es **difícil**, es normal equivocarse más.",
+        "puntos": [
+         "Lo muy fácil sale casi siempre: se aprende poco",
+         "Lo muy difícil sale casi nunca: cuesta saber qué cambiar",
+         "Muchos profesores y psicólogos piensan que se aprende mucho con **retos** un poco por encima de lo que ya sabes"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El bizcocho",
+        "caso": "Volvemos a la chica del bizcocho plano.",
+        "pasos": [
+         "El error dice algo: el bizcocho no ha subido.",
+         "Pistas posibles: poca levadura, el horno poco caliente o abrirlo antes de tiempo.",
+         "Puede cambiar **una** cosa cada vez y comparar. Si cambia tres a la vez, no sabrá cuál ha servido.",
+         "Conclusión: el error no es un fracaso total; es información para la próxima vez."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El salto del videojuego",
+        "caso": "Un chico no logra pasar un nivel de un videojuego. Siempre cae en el mismo salto. Dice: «Este juego está mal hecho».",
+        "pasos": [
+         "Puede que ese salto sea difícil, pero culpar al juego no le da ninguna pista.",
+         "El error se repite siempre en el mismo sitio: eso ya es una pista.",
+         "Puede mirar qué hace justo antes: ¿salta tarde? ¿coge poca carrerilla?",
+         "Conclusión: un error que se repite señala dónde mirar. Echar la culpa a otro cierra la búsqueda."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Casi nunca me equivoco",
+        "caso": "Un chico toca el piano. Dice: «Casi nunca me equivoco, así que aprendo muchísimo». Lleva un año tocando solo las tres canciones que ya se sabe.",
+        "pasos": [
+         "Parece que sí: no fallar suena a ir bien.",
+         "Pero no falla porque solo toca lo que ya sabe. No intenta nada **difícil**.",
+         "Sin retos nuevos hay pocos errores… y poco que aprender.",
+         "Conclusión: equivocarse poco puede ser buena señal, o puede ser que no intento nada nuevo. Hay que mirar qué estoy intentando."
+        ],
+        "pregunta": "Si casi nunca se equivoca, ¿es que aprende mucho?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Un error da información: dice que algo no ha funcionado y da pistas sobre qué cambiar.",
+     "Para saber qué falla, conviene cambiar una cosa cada vez y comparar.",
+     "Equivocarse casi nunca puede significar que no intento nada difícil."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (busca la pista) o B (no aprende del error): a) «He fallado el tiro; creo que he soltado el balón tarde». b) «He fallado por mala suerte, y ya está». c) «Se me ha desafinado la nota alta; voy a ensayarla sola»."
+       },
+       {
+        "pregunta": "Una chica hace un puzle de mil piezas. Al final le queda un hueco y una pieza que no encaja en él. Dice: «Lo dejo, este puzle está mal». ¿Qué pista le da ese error? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 104) Según Albert Bandura, ¿qué fuente de confianza pesa más? Pon un ejemplo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que aprende algo (malabares, una receta, un truco de skate) y se equivoca tres veces de la misma manera. ¿Qué pista le da el error? ¿Qué cambiaría? Si cambiara tres cosas a la vez, ¿sabría cuál ha funcionado?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 107,
+    "titulo": "Errores que salieron bien",
+    "idea": "Algunos errores han llevado a grandes descubrimientos, como la penicilina; pero hizo falta alguien que se fijara, y la mayoría de los errores no esconden ningún tesoro.",
+    "arranque": {
+     "texto": "En 1928, un científico vuelve de vacaciones y encuentra estropeada una de sus placas con bacterias: le ha crecido moho.",
+     "pregunta": "¿Tú la habrías tirado a la basura?"
+    },
+    "bloques": [
+     {
+      "titulo": "Errores con suerte",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "La penicilina",
+        "texto": "En 1928, **Alexander Fleming**, en Londres, vio que alrededor del moho de una placa contaminada no crecían las bacterias.",
+        "puntos": [
+         "La placa se había **contaminado** por accidente",
+         "Fleming se fijó y lo estudió, en vez de tirarla",
+         "Años después, Howard Florey y Ernst Chain lograron convertirla en un medicamento",
+         "En 1945, los tres recibieron el Premio Nobel"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Un pegamento que pegaba poco",
+        "texto": "En 1968, el químico Spencer Silver buscaba un pegamento muy fuerte. Le salió uno que pegaba **poco** y se despegaba sin dejar marca.",
+        "puntos": [
+         "Durante años no le encontraron utilidad",
+         "Un compañero suyo, Art Fry, lo usó para marcar páginas sin romperlas",
+         "Así nacieron las **notas adhesivas**"
+        ]
+       },
+       {
+        "tipo": "cita",
+        "texto": "En el campo de la observación, el azar solo favorece a las mentes preparadas.",
+        "autor": "Louis Pasteur, científico francés, en un discurso en Lille (1854)"
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · ¿Pura suerte?",
+        "caso": "Una chica dice: «Lo de Fleming fue pura suerte. Le podía haber pasado a cualquiera».",
+        "pasos": [
+         "Es verdad que hubo azar: la placa se contaminó por accidente.",
+         "Pero Fleming sabía mucho de bacterias y se fijó en algo raro: alrededor del moho no había bacterias.",
+         "Otra persona quizá la habría tirado sin mirarla.",
+         "Conclusión: el error dio una oportunidad, pero hizo falta alguien preparado que observara y se preguntara por qué."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Solo oímos los que salieron bien",
+        "caso": "Un chico lee varias historias de inventos que nacieron de un error. Piensa: «Los errores suelen acabar en grandes inventos».",
+        "pasos": [
+         "¿Cuántos errores no acabaron en nada? Muchísimos, pero esos no salen en los libros.",
+         "Solo se cuentan los que salieron bien: los demás no son noticia.",
+         "Con unos pocos casos famosos no se puede decir «suelen».",
+         "Conclusión: es una generalización **apresurada**. La mayoría de los errores solo son errores: sirven si aprendemos de ellos."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Equivocarse es bueno, así que da igual",
+        "caso": "Un chico tiene que pintar el decorado de la obra de teatro del barrio. No mide nada ni hace bocetos. Dice: «Equivocarse es bueno, mira Fleming. Así que da igual si me sale mal».",
+        "pasos": [
+         "Parece lógico: si el error enseña, ¿para qué evitarlo?",
+         "Pero Fleming no buscaba equivocarse: trabajaba con cuidado y se fijó en lo inesperado.",
+         "Un error sirve si lo miras y aprendes de él. Y algunos tienen costes: aquí, rehacer el decorado y hacer esperar a los demás.",
+         "Conclusión: no hay que tener miedo a equivocarse, pero eso no significa que dé **igual**. Se intenta hacerlo bien y, si falla, se aprende."
+        ],
+        "pregunta": "Si los errores pueden ser útiles, ¿da igual equivocarse?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Algunos errores llevaron a grandes descubrimientos, como la penicilina de Fleming en 1928.",
+     "Hizo falta alguien preparado que se fijara: el azar favorece a las mentes preparadas.",
+     "La mayoría de los errores no esconden un tesoro; no temer equivocarse no es lo mismo que «da igual»."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (es verdad) o B (es falso): a) «Fleming encontró la penicilina gracias a una placa contaminada». b) «Casi todos los errores acaban en un gran invento». c) «Para aprovechar un error hay que fijarse en lo que ha pasado»."
+       },
+       {
+        "pregunta": "Una chica, por despiste, echa canela en vez de orégano a unos macarrones. Le gustan. Dice: «A partir de ahora echaré cosas al azar a todas mis recetas, porque los errores salen bien». ¿Es buena idea? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 36) ¿Qué es un falso dilema? Pon un ejemplo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un chico (personaje inventado) dice: «Fleming tuvo un error y ganó el Nobel. Así que, cuanto más me equivoque, más cerca estaré de ser un genio». Busca dos errores en su razonamiento."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 108,
+    "titulo": "El miedo al ridículo",
+    "idea": "El miedo al ridículo es normal, pero a menudo exagera: los demás se fijan en nosotros menos de lo que creemos. Si no lo intento, no fallo… pero tampoco aprendo.",
+    "arranque": {
+     "texto": "En la fiesta de fin de curso hay karaoke. A una chica le encanta cantar, pero piensa: «Si desafino, se acordarán toda la vida».",
+     "pregunta": "¿De verdad se acordarán toda la vida?"
+    },
+    "bloques": [
+     {
+      "titulo": "Miedo a quedar mal",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "El miedo al ridículo",
+        "texto": "Es el miedo a quedar mal delante de otros: a que se rían o piensen mal de nosotros.",
+        "puntos": [
+         "Es **normal**: le pasa a casi todo el mundo",
+         "Avisa de algo: me importa lo que piensan",
+         "El problema es cuando **exagera** y no me deja intentar nada"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Nos miran menos de lo que creemos",
+        "texto": "En el año 2000, el psicólogo estadounidense Thomas Gilovich y su equipo pidieron a unos estudiantes que entraran en una sala con otros estudiantes llevando una camiseta que les daba vergüenza.",
+        "puntos": [
+         "Creían que se fijaría en la camiseta mucha gente",
+         "En realidad se fijaron **bastantes menos**",
+         "Lo llamaron **efecto foco**: creer que todos nos miran, como si nos iluminara un foco"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Preguntas para examinar el miedo",
+        "puntos": [
+         "¿Qué es lo **peor** que puede pasar? ¿Es tan grave?",
+         "¿Me acuerdo yo de los fallos de los demás?",
+         "¿Qué gano si lo intento?",
+         "Si alguien se ríe: ¿quién es, qué sabe de esto y qué busca?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El karaoke",
+        "caso": "Volvemos a la chica del karaoke: «Si desafino, se acordarán toda la vida».",
+        "pasos": [
+         "«Se acordarán toda la vida» es una predicción exagerada.",
+         "¿Se acuerda ella de quién desafinó en el karaoke del año pasado? Seguramente no.",
+         "Por el **efecto foco**, cree que la miran más de lo que la miran.",
+         "Conclusión: el miedo es real, pero su predicción no tiene pruebas. Puede intentarlo."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · La duda en el taller",
+        "caso": "En un taller de robótica, un chico no entiende cómo conectar un cable. Quiere preguntar, pero piensa: «Pensarán que no me entero de nada».",
+        "pasos": [
+         "¿Qué pruebas tiene de que pensarán eso? Ninguna: es una suposición.",
+         "Es probable que otros tengan la misma duda y no se atrevan a preguntar.",
+         "Si no pregunta, se queda sin entenderlo; si pregunta, lo más probable es que se lo expliquen.",
+         "Conclusión: preguntar cuesta un momento de vergüenza; no preguntar cuesta seguir sin saber."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Si no lo intento, no fallo",
+        "caso": "Una chica quiere salir en la obra de teatro del barrio, pero no se presenta a la prueba. Dice: «Si no lo intento, no fallo. Así nunca hago el ridículo».",
+        "pasos": [
+         "Parece lógico: quien no se presenta no puede hacerlo mal en la prueba.",
+         "Pero no presentarse también tiene un resultado: seguro que no sale en la obra. Y no gana pruebas nuevas de lo que puede hacer.",
+         "Otra cosa es no presentarse porque no le apetece: eso es decidir, no huir. Aquí ella sí quiere.",
+         "Conclusión: no intentarlo no evita perder; asegura perder la **oportunidad**. Es el miedo el que decide por ella."
+        ],
+        "pregunta": "¿Es una buena forma de no fallar?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "El miedo al ridículo es normal, pero a menudo exagera lo que puede pasar.",
+     "Por el efecto foco, creemos que los demás se fijan en nosotros más de lo que se fijan.",
+     "Si no lo intento, no fallo, pero tampoco aprendo: el miedo decide por mí."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (examina el miedo) o B (deja que el miedo decida): a) «Me da vergüenza, pero lo peor es que me equivoque un poco: lo intento». b) «Seguro que todos se ríen; mejor no voy». c) «¿Me acuerdo yo de quién falló el año pasado? No. Pues adelante»."
+       },
+       {
+        "pregunta": "Un chico sabe hacer un truco de magia con cartas. En una fiesta le piden que lo haga, pero dice: «No, que si me sale mal haré el ridículo y todos se acordarán». ¿Tiene razones para pensarlo? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 27) ¿Qué pregunta desmonta la apelación al miedo? ¿Sirve también ante el miedo al ridículo?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Piensa en algo sin importancia que dé un poco de vergüenza hacer delante de otros (cantar, bailar, preguntar una duda), o inventa un personaje. Escribe qué teme, qué pruebas tiene, qué es lo peor que puede pasar y qué ganaría si lo intenta."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 27,
+  "titulo": "La autocrítica",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 109,
+    "titulo": "¿Qué es la autocrítica?",
+    "idea": "La autocrítica es examinar lo que hago con razones, como examinaría el trabajo de otra persona; no es insultarse.",
+    "arranque": {
+     "texto": "Has dibujado un cómic de una página. Un amigo te enseña el suyo y te pide tu opinión sincera.",
+     "pregunta": "¿Lo mirarías igual si el cómic fuera tuyo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Mirarme con lupa",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Autocrítica",
+        "texto": "Es examinar lo que hago, con razones, como examinaría el trabajo de otra persona.",
+        "puntos": [
+         "**Criticar** viene de una palabra griega que significa «separar» y «juzgar»",
+         "Mira lo que **hago**, no quién soy",
+         "Busca qué está bien y qué se puede **mejorar**"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Examinarme o insultarme",
+        "izq": {
+         "titulo": "Autocrítica",
+         "puntos": [
+          "Mira algo **concreto**: «el final del cómic va con prisa»",
+          "Da razones: «he metido tres escenas en una viñeta»",
+          "Sirve para cambiar algo"
+         ]
+        },
+        "der": {
+         "titulo": "Insultarme",
+         "puntos": [
+          "Habla de mí **entero**: «soy malísimo»",
+          "No da razones",
+          "No dice qué cambiar"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Tres preguntas para examinarme",
+        "puntos": [
+         "¿Qué quería conseguir?",
+         "¿Qué ha salido bien y qué no? ¿Qué **pruebas** tengo?",
+         "¿Qué diría si fuera el trabajo de **otra persona**?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El penalti fallado",
+        "caso": "Un chico falla un penalti en un partido. Después piensa: «He mirado al lado donde iba a chutar y el portero lo ha visto. Además, he chutado flojo». (Ejemplo inventado.)",
+        "pasos": [
+         "Habla de algo **concreto**: dónde miró y cómo chutó.",
+         "Da razones: lo que vio que hizo el portero.",
+         "Le sirve para practicar: mirar al balón y chutar más fuerte.",
+         "Conclusión: es autocrítica. Examina lo que hizo, no quién es."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Las magdalenas",
+        "caso": "Una chica hace magdalenas y le salen duras. Todos lo notan. Ella dice: «Bah, me han quedado perfectas».",
+        "pasos": [
+         "¿Qué pruebas tiene? Las magdalenas dicen otra cosa.",
+         "No examina lo que ha hecho: tapa el fallo.",
+         "Podría preguntarse: ¿mucho rato en el horno? ¿Las medidas estaban bien?",
+         "Conclusión: no hacer autocrítica también es un error. Si no miro qué falló, no puedo mejorar."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Soy malísimo»",
+        "caso": "Un chico toca una canción con la guitarra y se equivoca en dos acordes. Dice: «Soy malísimo. Es que soy muy autocrítico».",
+        "pasos": [
+         "Parece que sí: se juzga con dureza.",
+         "Pero no da razones ni dice qué ha fallado en concreto.",
+         "Además, generaliza: de dos acordes pasa a «soy malísimo».",
+         "La autocrítica diría: «el cambio de un acorde a otro me sale tarde; lo practicaré despacio».",
+         "Conclusión: ser duro con uno mismo no es examinarse. La autocrítica busca razones, no insultos."
+        ],
+        "pregunta": "Decir «soy malísimo», ¿es hacer autocrítica?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La autocrítica es examinar lo que hago con razones, como examinaría el trabajo de otro.",
+     "Mira algo concreto, da razones y sirve para cambiar algo.",
+     "Insultarse («soy malísimo») no es autocrítica: no da razones ni dice qué mejorar."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (autocrítica) o B (insultarse): a) «Soy un desastre con el monopatín». b) «Al girar, pongo el pie demasiado atrás». c) «En la exposición hablé muy rápido al principio»."
+       },
+       {
+        "pregunta": "Una chica pierde una partida de ajedrez y dice: «He perdido porque soy tonta». Un amigo le dice que eso no es autocrítica. ¿Tiene razón el amigo? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 32) ¿Qué diferencia hay entre la crítica constructiva y la crítica destructiva?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un chico (personaje inventado) dice: «Yo nunca me critico: así no me desanimo». Una chica dice: «Yo siempre me critico: me digo que soy una inútil». ¿Qué error comete cada uno? ¿Qué les dirías?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 110,
+    "titulo": "Autocrítica sana y machacarse",
+    "idea": "La autocrítica sana sigue una receta: algo que está bien, qué falla en concreto y qué haré la próxima vez. Machacarse no ayuda a mejorar.",
+    "arranque": {
+     "texto": "Una chica patina por primera vez sin agarrarse a nada. Aguanta un rato, pero se cae dos veces.",
+     "pregunta": "¿Qué puede decirse a sí misma? ¿Qué le ayudaría a volver a intentarlo mañana?"
+    },
+    "bloques": [
+     {
+      "titulo": "Una receta en tres pasos",
+      "diapositivas": [
+       {
+        "tipo": "lista",
+        "titulo": "La receta de la autocrítica sana",
+        "puntos": [
+         "**1. Algo que está bien:** «he aguantado diez metros sin caerme»",
+         "**2. Qué falla, en concreto:** «llevo las rodillas rectas»",
+         "**3. Qué haré la próxima vez:** «doblaré más las rodillas»"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Autocrítica sana o machacarse",
+        "izq": {
+         "titulo": "Autocrítica sana",
+         "puntos": [
+          "Mira un **fallo** concreto",
+          "Reconoce también lo que está bien",
+          "Termina en un **plan**"
+         ]
+        },
+        "der": {
+         "titulo": "Machacarse",
+         "puntos": [
+          "Repite el fallo una y otra vez",
+          "Solo ve lo malo",
+          "Termina en «no vale la pena»"
+         ]
+        }
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "¿Por qué no sirve machacarse?",
+        "texto": "Machacarse es repetirse un fallo una y otra vez, con dureza, sin buscar qué cambiar.",
+        "puntos": [
+         "No da **información** nueva: no dice qué hacer",
+         "Quita las ganas de volver a intentarlo",
+         "Si algo te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La exposición de los volcanes",
+        "caso": "Un chico hace una exposición en clase sobre los volcanes. Al terminar piensa: «Las fotos estaban bien elegidas. Me he quedado en blanco en la parte de la lava, porque no la había ensayado. La próxima vez la ensayaré entera en voz alta». (Ejemplo inventado.)",
+        "pasos": [
+         "Paso 1, algo que está bien: las fotos.",
+         "Paso 2, qué falla en concreto: la parte de la lava. Y además ve la causa: no la ensayó.",
+         "Paso 3, qué hará: ensayar entera la exposición en voz alta.",
+         "Conclusión: es autocrítica sana. Sigue los tres pasos de la receta y termina en un plan."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El bizcocho hundido",
+        "caso": "Una chica hace un bizcocho y se le hunde en el centro. Toda la tarde se repite: «Lo hago todo mal. Lo hago todo mal».",
+        "pasos": [
+         "No dice qué ha fallado: solo repite la misma frase.",
+         "Generaliza: de un bizcocho pasa a «todo».",
+         "Con la receta diría: «El sabor está bien. Abrí el horno antes de tiempo. La próxima vez esperaré».",
+         "Conclusión: machacarse cansa y no enseña nada. La receta convierte el fallo en un plan."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Nunca estoy contento»",
+        "caso": "Un chico que dibuja cómics dice: «Nunca estoy contento con lo que hago. Por eso mejoro tanto».",
+        "pasos": [
+         "Parece que sí: siempre encuentra algo que mejorar.",
+         "Pero si nunca ve nada bueno, no sabe qué debe mantener.",
+         "Y a la larga puede quedarse sin ganas de dibujar.",
+         "Si mejora, será por lo que practica y por ver fallos concretos, no por estar descontento.",
+         "Conclusión: exigirse no es estar siempre descontento. La autocrítica sana ve también lo que está bien."
+        ],
+        "pregunta": "¿No estar nunca contento es lo que le hace mejorar?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La autocrítica sana tiene tres pasos: algo que está bien, qué falla en concreto y qué haré la próxima vez.",
+     "Machacarse es repetirse un fallo con dureza, sin buscar qué cambiar.",
+     "Machacarse no da información y quita las ganas; la receta termina en un plan."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (autocrítica sana) o B (machacarse): a) «He marcado un gol, pero en defensa me quedo quieto; mañana practicaré los desplazamientos». b) «Otra vez igual. Siempre igual. Soy un caso perdido». c) «El estribillo me sale bien; en la estrofa desafino; la ensayaré más despacio»."
+       },
+       {
+        "pregunta": "Un chico aprende a tocar la flauta. Cada vez que falla una nota, para y se dice: «No sirvo para esto». Lleva una semana así y ya no quiere tocar. ¿Le ayuda su forma de criticarse? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 105) Cambia esta frase por otra más justa, como se la dirías a un amigo: «Soy un desastre»."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Piensa en algo que estés aprendiendo (o inventa un personaje que aprende a hacer malabares). Escribe la receta completa: algo que está bien, qué falla en concreto y qué hará la próxima vez."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 111,
+    "titulo": "Pedir que me critiquen",
+    "idea": "Pedir que otros critiquen lo que hago ayuda a mejorar; conviene preguntar a quien sabe de eso y quiere ayudar, y examinar también lo que nos dice.",
+    "arranque": {
+     "texto": "Vas a tocar la batería en la fiesta del barrio. Antes quieres saber si tu ritmo está bien.",
+     "pregunta": "¿A quién le pedirías opinión? ¿Por qué a esa persona?"
+    },
+    "bloques": [
+     {
+      "titulo": "A quién preguntar",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Pedir una crítica",
+        "texto": "Es pedir a otra persona que mire lo que hago y me diga qué está bien y qué falla.",
+        "puntos": [
+         "Otra persona ve cosas que yo **no veo**",
+         "Pedirla no es debilidad: es querer mejorar",
+         "Lo que me digan también se **examina**"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "¿A quién le pregunto?",
+        "cabecera": [
+         "Pregunta",
+         "Por qué importa"
+        ],
+        "filas": [
+         [
+          "¿**Sabe** de esto?",
+          "Quien sabe de batería nota fallos que otros no notan"
+         ],
+         [
+          "¿**Quiere ayudar**?",
+          "Quien quiere ayudar dice la verdad, y con cuidado"
+         ],
+         [
+          "¿Qué **busca**?",
+          "Quien solo quiere animarme o caerme bien puede decir solo lo bonito"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo pedirla y cómo recibirla",
+        "puntos": [
+         "Pregunta algo **concreto**: «¿el ritmo se mantiene?»",
+         "Escucha hasta el final, sin defenderte enseguida",
+         "Pide **razones**: «¿en qué lo notas?»",
+         "Después decide tú qué te sirve y qué no"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El cartel del concurso",
+        "caso": "Una chica va a presentar un cartel a un concurso. Se lo enseña a una amiga que dibuja muy bien. La amiga le dice: «El fondo está genial, pero las letras son pequeñas: desde lejos no se leen». (Ejemplo inventado.)",
+        "pasos": [
+         "¿Sabe de esto? Sí: dibuja y ha visto muchos carteles.",
+         "¿Quiere ayudar? Parece que sí: dice algo bueno y algo concreto que falla.",
+         "Además, se puede **comprobar**: basta con mirar el cartel desde lejos.",
+         "Conclusión: es una buena crítica. Viene de alguien que sabe, quiere ayudar y dice algo que se puede comprobar."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Así no vas a llegar a nada»",
+        "caso": "Un chico practica trucos con el balón en el parque. Un chico mayor, que juega en un equipo, pasa y le dice: «Así no vas a llegar a nada». No le explica nada más.",
+        "pasos": [
+         "Puede que ese chico sepa de fútbol.",
+         "Pero no dice qué falla ni cómo mejorarlo: no da razones.",
+         "¿Qué busca? No lo sabemos: quizá tenía prisa. No hace falta suponer mala intención.",
+         "Lo útil: preguntarle «¿qué hago mal?», o pedir opinión a su entrenador.",
+         "Conclusión: saber de algo no basta. Una crítica útil dice qué falla en concreto."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Todo genial»",
+        "caso": "Un chico compone canciones con el ordenador. Solo se las enseña a un amigo que siempre le contesta: «¡Todo genial!». Él dice: «Yo pido opinión, así que hago autocrítica».",
+        "pasos": [
+         "Parece que sí: pide opinión a otra persona.",
+         "Pero si la respuesta es siempre la misma, no le da ninguna información.",
+         "Quizá ese amigo quiere animarlo, o no sabe de música. Animar está bien, pero no basta.",
+         "Para mejorar también necesita a alguien que sepa y le diga qué falla.",
+         "Conclusión: preguntar solo a quien siempre dice «todo genial» es casi como no preguntar."
+        ],
+        "pregunta": "Pedir opinión así, ¿le ayuda a mejorar?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Pedir que nos critiquen ayuda, porque otros ven lo que nosotros no vemos.",
+     "Conviene preguntar a quien sabe de eso y quiere ayudar, y preguntarse qué busca quien opina.",
+     "Una crítica útil es concreta y se puede comprobar; luego decido yo qué me sirve."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (sirve para mejorar) o B (no sirve mucho): a) «Está todo perfecto, como siempre». b) «El principio engancha, pero el final es muy largo: yo quitaría la última parte». c) «No me gusta», sin decir por qué."
+       },
+       {
+        "pregunta": "Una chica quiere mejorar su saque de voleibol. Puede preguntar a su entrenadora o a una amiga que nunca ha jugado. Pregunta a la entrenadora. ¿Ha elegido bien? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 109) ¿Por qué decir «soy malísimo» no es autocrítica?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un chico (personaje inventado) va a hacer una tortilla para una comida con amigos y quiere opinión antes. Puede preguntar a un amigo que siempre dice que todo está buenísimo, a su abuelo, que cocina muy bien y dice las cosas claras pero con cariño, o a alguien que nunca ha cocinado. ¿A quién debería preguntar? ¿Qué le preguntaría en concreto?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 28,
+  "titulo": "Compararse",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 112,
+    "titulo": "Compararse con los demás",
+    "idea": "Compararse con otros puede servir para aprender de ellos; hace daño cuando comparo mis fallos con lo mejor de los demás.",
+    "arranque": {
+     "texto": "En el entrenamiento de natación, una compañera nada mucho más rápido que tú.",
+     "pregunta": "¿Qué puedes hacer con eso? ¿Te desanima o te da ideas?"
+    },
+    "bloques": [
+     {
+      "titulo": "Mirar a los demás",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Compararse",
+        "texto": "Es poner lo que hago yo al lado de lo que hacen otras personas.",
+        "puntos": [
+         "Lo hacemos muy a menudo, casi sin darnos cuenta",
+         "El psicólogo **Leon Festinger** propuso en 1954 que nos comparamos con otros para saber cómo lo hacemos",
+         "Puede **ayudar** o puede **hacer daño**"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Comparaciones que ayudan y que hacen daño",
+        "izq": {
+         "titulo": "Ayuda",
+         "puntos": [
+          "Me fijo en **cómo** lo hace el otro",
+          "Busco algo que pueda copiar o practicar",
+          "Comparo cosas parecidas"
+         ]
+        },
+        "der": {
+         "titulo": "Hace daño",
+         "puntos": [
+          "Comparo mis **fallos** con lo mejor del otro",
+          "Solo miro el resultado, no el camino",
+          "Me comparo con quien lleva años practicando"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Preguntas antes de compararme",
+        "puntos": [
+         "¿Comparo cosas **parecidas**? (edad, tiempo practicando)",
+         "¿Veo todo lo del otro o solo lo mejor?",
+         "¿Qué puedo **aprender** de esa persona?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El saque de tenis",
+        "caso": "Un chico juega al tenis. Ve que un compañero de su edad saca mucho mejor. Se fija en cómo lo hace: lanza la bola más alta. Al día siguiente lo prueba. (Ejemplo inventado.)",
+        "pasos": [
+         "Compara cosas parecidas: misma edad, mismo club.",
+         "No se queda en «saca mejor que yo»: mira **cómo** lo hace.",
+         "Saca de ahí algo que puede practicar.",
+         "Conclusión: es una comparación que ayuda. Le sirve para aprender del otro."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El concierto de fin de curso",
+        "caso": "Una chica lleva tres meses aprendiendo piano. En un concierto escucha a otra chica que lleva ocho años. Piensa: «Yo nunca tocaré así. No vale la pena».",
+        "pasos": [
+         "No compara cosas parecidas: tres meses frente a ocho años.",
+         "Compara su principio con el resultado de años de práctica.",
+         "«Nunca» no lo puede saber: es una generalización apresurada.",
+         "Una pregunta mejor: ¿cómo tocaba esa chica en sus primeros meses? ¿Qué practica?",
+         "Conclusión: es una comparación injusta. Le quita las ganas y no le enseña nada."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Compararse siempre es malo»",
+        "caso": "Un chico ha oído que compararse hace daño. Decide: «Nunca más me compararé con nadie. Compararse siempre es malo».",
+        "pasos": [
+         "Parece prudente: así no se sentirá mal.",
+         "Pero aprendemos mucho mirando a otros: cómo sacan, cómo dibujan, cómo cocinan.",
+         "El problema no es comparar, sino comparar de forma injusta.",
+         "Además, «siempre» pasa de algunos casos a todos: otra generalización apresurada.",
+         "Conclusión: compararse no es siempre bueno ni siempre malo. Depende de cómo y para qué."
+        ],
+        "pregunta": "¿Tiene razón?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Compararse es poner lo que hago al lado de lo que hacen otros; lo hacemos muy a menudo.",
+     "Ayuda si me fijo en cómo lo hace el otro y comparo cosas parecidas.",
+     "Hace daño si comparo mis fallos con lo mejor de los demás."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (comparación que ayuda) o B (comparación que hace daño): a) «Ella dibuja mejor las manos; voy a mirar cómo empieza el trazo». b) «Él lleva cinco años en el equipo y yo uno: soy el peor del mundo». c) «Su tortilla queda más jugosa; le preguntaré cuánto tiempo la deja al fuego»."
+       },
+       {
+        "pregunta": "Un chico empieza a jugar al ajedrez. Juega contra su primo, que lleva años en un club, y pierde todas las partidas. Dice: «Soy malísimo al ajedrez». ¿Es justa esa comparación? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 35) ¿Qué es una generalización apresurada? Pon un ejemplo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Piensa en algo que te guste hacer (o inventa un personaje que aprende a patinar). Escribe una comparación con otra persona que le haría daño. Después cámbiala por una que le ayude."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 113,
+    "titulo": "Las redes, un escaparate",
+    "idea": "En las redes se suele enseñar lo mejor: se elige, se recorta y se repite. Compararse con eso es compararse con un escaparate.",
+    "arranque": {
+     "texto": "Una chica ve un vídeo en el que alguien hace un truco de monopatín perfecto. Parece que le sale a la primera.",
+     "pregunta": "¿Crees que salió a la primera? ¿Qué no se ve en el vídeo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Lo que se ve y lo que no",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Un escaparate",
+        "texto": "El escaparate de una tienda enseña lo mejor, bien colocado. Muchas publicaciones en redes funcionan igual.",
+        "puntos": [
+         "Se **elige** qué enseñar y qué no",
+         "Se **recorta**: se quitan los fallos y los ratos aburridos",
+         "Se **repite** hasta que sale bien"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Lo que se ve y lo que no se ve",
+        "cabecera": [
+         "Se ve",
+         "A menudo no se ve"
+        ],
+        "filas": [
+         [
+          "El truco que sale bien",
+          "Los **intentos** que fallaron"
+         ],
+         [
+          "El plato bonito",
+          "Los platos que salieron mal"
+         ],
+         [
+          "Diez segundos de una tarde",
+          "Las otras horas del día"
+         ],
+         [
+          "La foto elegida",
+          "Las otras fotos que se descartaron"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Preguntas ante una publicación",
+        "puntos": [
+         "¿Qué se ha **elegido** enseñar? ¿Qué se ha podido quitar?",
+         "¿Quién lo publica, qué sabe de esto y qué **busca**? (gustar, tener seguidores, ganar dinero…)",
+         "Enseñar lo mejor es normal: no hace falta suponer mala intención",
+         "¿Estoy comparando mi día entero con un escaparate?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El truco de monopatín",
+        "caso": "Volvemos al vídeo del principio: un truco perfecto en diez segundos. (Ejemplo inventado.)",
+        "pasos": [
+         "Diez segundos no dicen cuánto tiempo estuvo grabando.",
+         "Quizá hubo muchos intentos antes. Esos no se suben.",
+         "Lo que se recorta no se ve, pero existió.",
+         "Conclusión: un vídeo es una parte **elegida**, no todo lo que pasó."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Planes geniales cada día",
+        "caso": "Un chico sigue a una cuenta que sube cada día fotos de planes geniales. Piensa: «Su vida es mucho más divertida que la mía».",
+        "pasos": [
+         "Solo ve los mejores ratos de esa persona: los que ha elegido enseñar.",
+         "Él compara su día entero, con los ratos aburridos, con esos ratos elegidos.",
+         "¿Quién lo publica y qué busca? Quizá quiere gustar o tener más seguidores. Es normal enseñar lo mejor.",
+         "Conclusión: compara su vida entera con un escaparate. Esa comparación no es justa."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Sin filtro»",
+        "caso": "Una chica ve un vídeo con la etiqueta «sin filtro». En él, alguien cocina y todo le sale perfecto. Piensa: «No lleva filtro, así que esto es la vida real».",
+        "pasos": [
+         "Parece que sí: no se han cambiado los colores ni la cara.",
+         "Pero un vídeo sin filtro también se puede elegir, repetir y recortar.",
+         "Puede ser el mejor de veinte intentos, con la cocina recogida antes de grabar.",
+         "Conclusión: «sin filtro» habla de la imagen, no de lo que se eligió enseñar. Sigue siendo un escaparate."
+        ],
+        "pregunta": "Si un vídeo no lleva filtro, ¿enseña la vida real?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "En las redes se suele enseñar lo mejor: se elige, se recorta y se repite.",
+     "Ante una publicación, pregunto qué se ha quitado y quién lo publica, qué sabe y qué busca.",
+     "Comparar mi día entero con un escaparate no es justo; «sin filtro» no quiere decir «sin elegir»."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (se ve en el vídeo publicado) o B (normalmente no se ve): a) «El truco que salió bien». b) «Los intentos que fallaron». c) «Las horas de práctica de toda la semana»."
+       },
+       {
+        "pregunta": "Un chico ve un vídeo de alguien que encesta diez triples seguidos. Piensa: «Ese chico nunca falla». ¿Puede saber eso por el vídeo? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 111) ¿Qué tres preguntas sirven para elegir a quién pedir una crítica?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa una publicación (un vídeo o una foto) de un personaje inventado que cocina, dibuja o juega a algo. Escribe qué se ve en ella y tres cosas que podrían haberse quedado fuera."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 114,
+    "titulo": "Compararme con quien era",
+    "idea": "Compararme con quien era hace un tiempo me deja ver mi progreso; para saber si mejoro hacen falta varios datos, no un solo día.",
+    "arranque": {
+     "texto": "Un chico encuentra un dibujo que hizo hace un año. Lo pone al lado de uno que ha hecho esta semana.",
+     "pregunta": "¿Qué crees que verá? ¿Para qué le sirve compararlos?"
+    },
+    "bloques": [
+     {
+      "titulo": "Mi propio progreso",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Compararme con quien era",
+        "texto": "Es poner lo que hago hoy al lado de lo que hacía antes.",
+        "puntos": [
+         "Comparo cosas **parecidas**: es la misma persona",
+         "Veo el **camino**, no solo el resultado",
+         "Me dice si lo que practico funciona"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo mirar mi progreso",
+        "puntos": [
+         "Guarda **pruebas**: dibujos, grabaciones, tiempos",
+         "Compara **varios días**, no uno solo",
+         "Mira lo que ha mejorado y lo que no",
+         "Ten en cuenta el contexto: cansancio, calor, viento, un mal día"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Un dato o varios",
+        "cabecera": [
+         "Un solo dato",
+         "Varios datos"
+        ],
+        "filas": [
+         [
+          "«Hoy he tardado más»",
+          "«Este mes, casi siempre he tardado menos»"
+         ],
+         [
+          "Puede ser un mal día",
+          "Se ve la **tendencia**"
+         ],
+         [
+          "Conclusión apresurada",
+          "Conclusión con más pruebas"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El dibujo de hace un año",
+        "caso": "Volvemos al chico de los dos dibujos. En el nuevo, las caras tienen mejor proporción y hay sombras. Las manos siguen pareciendo patatas. (Ejemplo inventado.)",
+        "pasos": [
+         "Compara a la misma persona en dos momentos: es una comparación justa.",
+         "Ve progreso: proporción y sombras.",
+         "Ve también lo que no ha cambiado: las manos.",
+         "Conclusión: compararse con quien era enseña lo que ha mejorado y lo que falta por practicar."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El cuaderno de malabares",
+        "caso": "Una chica aprende malabares con tres pelotas. Cada día apunta cuántos lanzamientos aguanta: 5, 4, 8, 7, 10, 12.",
+        "pasos": [
+         "Algunos días baja: de 5 a 4, de 8 a 7.",
+         "Si mirara solo esos días, pensaría que va a peor.",
+         "Mirando todos los datos se ve la **tendencia**: sube.",
+         "Conclusión: con varios datos se ve el progreso, aunque haya días peores. Apuntar ayuda."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Voy a peor»",
+        "caso": "Un chico sale a correr. «El mes pasado di la vuelta al parque en seis minutos. Hoy he tardado siete. Voy a peor».",
+        "pasos": [
+         "Parece que sí: ha tardado un minuto más.",
+         "Pero es un solo día. Puede que hiciera calor, que estuviera cansado o que corriera con viento.",
+         "De un solo dato pasa a «voy a peor»: es una generalización apresurada sobre uno mismo.",
+         "Para saberlo, tendría que comparar varios días de cada mes.",
+         "Conclusión: un solo día no basta. Para hablar de mi progreso necesito varios datos."
+        ],
+        "pregunta": "¿Va a peor?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Compararme con quien era es justo: comparo a la misma persona en dos momentos.",
+     "Para ver mi progreso conviene guardar pruebas y comparar varios días.",
+     "Un solo mal día no dice que voy a peor: sería una generalización apresurada sobre mí."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (me comparo con quien era) o B (me comparo con otra persona): a) «Ahora toco la canción entera; en octubre solo sabía el principio». b) «Mi amiga patina mejor que yo». c) «Este año mis dibujos tienen más detalle que el año pasado»."
+       },
+       {
+        "pregunta": "Una chica aprende a tocar la guitarra. Hoy se ha equivocado más que ayer. Dice: «Ya no aprendo nada, voy para atrás». ¿Tiene razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 112) ¿Cuándo ayuda compararse con los demás y cuándo hace daño?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un chico (personaje inventado) quiere saber si mejora en los tiros libres de baloncesto. Diseña cómo podría comprobarlo durante un mes: qué apuntaría, cuántas veces y cómo sabría si ha mejorado."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 29,
+  "titulo": "Lo que dicen de mí",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 115,
+    "titulo": "¿Me importa lo que dicen?",
+    "idea": "Lo que otros dicen de mí no es verdad ni mentira por sí solo: hay que preguntar quién lo dice, qué sabe de esto y qué busca.",
+    "arranque": {
+     "texto": "Subes al grupo un dibujo que has hecho. Una persona escribe: «Qué feo». Otra escribe: «Las manos te han quedado raras; prueba a mirar las tuyas».",
+     "pregunta": "¿Cuál de los dos comentarios te ayuda más? ¿Por qué?"
+    },
+    "bloques": [
+     {
+      "titulo": "Tres preguntas",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Lo que dicen de mí",
+        "texto": "Todos oímos opiniones sobre lo que hacemos. Una opinión no es un hecho: puede acertar o fallar.",
+        "puntos": [
+         "No hay que **creérsela** sin más",
+         "Tampoco hay que tirarla a la basura sin más",
+         "Se examina, como cualquier otra afirmación"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Las tres preguntas",
+        "cabecera": [
+         "Pregunta",
+         "Qué miro",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "¿**Quién** lo dice?",
+          "Si me conoce y ha visto lo que hago",
+          "Mi entrenadora, que me ve cada semana"
+         ],
+         [
+          "¿Qué **sabe** de esto?",
+          "Si entiende del tema",
+          "Alguien que toca la guitarra desde hace años"
+         ],
+         [
+          "¿Qué **busca**?",
+          "Si quiere ayudar, hacer gracia u otra cosa",
+          "Un rival que quiere ponerme nervioso"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Sin pensar mal de nadie",
+        "puntos": [
+         "Preguntar «¿qué busca?» no es acusar: casi siempre la gente quiere ayudar o solo opina",
+         "Una crítica **concreta** («las manos están raras») se puede comprobar",
+         "Una crítica vaga («qué feo») dice poco",
+         "Si algo de lo que dicen te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El comentario del entrenador",
+        "caso": "En un partido de baloncesto, el entrenador le dice a una chica: «Estás tirando sin mirar a tus compañeras».",
+        "pasos": [
+         "¿Quién lo dice? El entrenador, que la ve jugar cada semana.",
+         "¿Qué sabe? Sabe de baloncesto y ha visto el partido entero.",
+         "¿Qué busca? Que ella y el equipo jueguen mejor.",
+         "Conclusión: es una crítica que merece la pena escuchar y comprobar en el próximo partido."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Tampoco era para tanto»",
+        "caso": "Un chico canta en el concurso de talentos del instituto. Al bajar del escenario, oye a alguien del público: «Pues tampoco era para tanto».",
+        "pasos": [
+         "¿Quién lo dice? Alguien que no le conoce y que le ha oído una sola canción.",
+         "¿Qué sabe? No sabemos si entiende de música.",
+         "¿Qué busca? No lo sabemos: puede que solo opine en voz alta, sin mala intención.",
+         "Además, es un comentario vago: no dice qué falla.",
+         "Conclusión: ese comentario dice poco sobre cómo canta. Si quiere saberlo, puede preguntar a su profesora de música."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "A mí no me importa nada",
+        "caso": "La profesora de piano le dice a una chica que corre demasiado en la parte rápida. Ella contesta: «Me da igual. A mí no me importa nada lo que digan los demás».",
+        "pasos": [
+         "Parece que sí: nada de lo que digan la puede afectar.",
+         "Pero su profesora sabe de piano, la ha escuchado y quiere que mejore.",
+         "Si no escucha a nadie, también se pierde las críticas que aciertan.",
+         "Conclusión: confiar en uno mismo no es no escuchar a nadie, sino escuchar y examinar lo que dicen."
+        ],
+        "pregunta": "¿No hacer caso a nadie es la mejor forma de confiar en uno mismo?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Una opinión sobre mí no es un hecho: puede acertar o fallar.",
+     "Para examinarla pregunto: ¿quién lo dice, qué sabe de esto y qué busca?",
+     "No hay que creérselo todo ni despreciarlo todo: algunas críticas aciertan."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (crítica concreta, se puede comprobar) o B (crítica vaga, dice poco): a) «Al respirar, levantas demasiado la cabeza». b) «Tu dibujo no me convence». c) «En el estribillo vas un poco por delante del ritmo»."
+       },
+       {
+        "pregunta": "Un chico enseña en casa el bizcocho que ha hecho. Su tía, que es pastelera, le dice: «Está un poco seco; la próxima vez sácalo cinco minutos antes». El chico se enfada: «Siempre criticando». ¿Hace bien en no hacerle caso? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 32) ¿Qué diferencia hay entre una crítica constructiva y una crítica destructiva?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que está aprendiendo algo (patinar, cocinar, un videojuego…). Escribe dos comentarios que recibe: uno que merezca la pena escuchar y otro que no. Explica por qué con las tres preguntas."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 116,
+    "titulo": "Halagos y críticas",
+    "idea": "Los halagos también se examinan, con las mismas preguntas que una crítica: que algo sea bonito de oír no lo hace verdad.",
+    "arranque": {
+     "texto": "Te descargas un juego gratis. Nada más empezar aparece: «¡Eres un crack! Muy pocos jugadores llegan tan lejos. ¿Quieres comprar el paquete de campeón?».",
+     "pregunta": "¿Te lo crees? ¿Qué busca ese mensaje?"
+    },
+    "bloques": [
+     {
+      "titulo": "Lo bonito también se examina",
+      "diapositivas": [
+       {
+        "tipo": "contraste",
+        "titulo": "Halago y crítica",
+        "izq": {
+         "titulo": "Halago",
+         "puntos": [
+          "Dice algo bueno de mí",
+          "Gusta oírlo",
+          "Puede ser **verdad** o no"
+         ]
+        },
+        "der": {
+         "titulo": "Crítica",
+         "puntos": [
+          "Dice algo que falla",
+          "Cuesta oírlo",
+          "Puede ser **verdad** o no"
+         ]
+        }
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "El halago interesado",
+        "texto": "Es un halago que se dice para **conseguir** algo: que compres, que hagas un favor, que digas que sí.",
+        "puntos": [
+         "También se le llama **adulación**",
+         "No todo halago es interesado: muchos son sinceros",
+         "La pregunta es la misma: ¿quién lo dice, qué sabe, qué busca?"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo examinar un halago",
+        "puntos": [
+         "¿Es **concreto**? «Has marcado muy bien el ritmo» dice más que «eres el mejor»",
+         "¿Me conoce y ha visto lo que hago?",
+         "¿Gana algo si me lo creo?",
+         "Si es sincero y concreto, disfrútalo: también es información"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Un halago concreto",
+        "caso": "Tras una exposición en clase sobre los volcanes, la profesora le dice a un chico: «Has explicado muy bien el dibujo del cráter; se notaba que lo habías preparado».",
+        "pasos": [
+         "¿Quién lo dice? La profesora, que ha visto la exposición entera.",
+         "¿Qué sabe? Sabe cómo es una buena exposición.",
+         "¿Qué busca? Que el chico sepa qué ha hecho bien, para repetirlo.",
+         "Conclusión: es un halago concreto y de alguien que sabe. Se lo puede creer y apuntar."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Eres la mejor»",
+        "caso": "Una chica tiene una consola nueva. Un chico al que casi no conoce le dice: «Eres la mejor jugadora que conozco. ¿Me la dejas el fin de semana?».",
+        "pasos": [
+         "¿Qué sabe? La ha visto jugar poco o nada.",
+         "¿Qué busca? Justo después pide la consola.",
+         "Además, «la mejor» es vago: no dice qué hace bien.",
+         "Conclusión: puede ser un halago interesado. Ella puede decidir lo de la consola sin dejarse llevar por el halago."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Si es bonito, será verdad",
+        "caso": "Un chico sube un vídeo tocando la guitarra. Recibe muchos comentarios: «¡Increíble!», «¡Eres un genio!». Piensa: «Toco tan bien como un profesional».",
+        "pasos": [
+         "Parece que sí: tantos comentarios buenos no pueden fallar.",
+         "Pero son comentarios vagos, de gente que quizá no sabe de guitarra.",
+         "Lo bonito y lo verdadero son cosas distintas. Y que lo digan muchos tampoco lo prueba.",
+         "Conclusión: el halago se disfruta, pero se examina igual que una crítica. Para saber cómo toca, puede preguntar a alguien que sepa de guitarra."
+        ],
+        "pregunta": "Un halago tan bonito, y de tanta gente, ¿tiene que ser verdad?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Los halagos, como las críticas, pueden ser verdad o no.",
+     "Un halago interesado se dice para conseguir algo; muchos otros son sinceros.",
+     "Se examinan con las mismas preguntas: ¿quién lo dice, qué sabe y qué busca?"
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (halago sincero y concreto) o B (puede ser un halago interesado): a) «Qué bien has controlado el balón con la izquierda antes del segundo gol». b) «Eres el más listo de la clase; ¿me pasas los deberes?». c) «La salsa te ha quedado en su punto; se nota que la has ido probando»."
+       },
+       {
+        "pregunta": "Una chica vende pulseras que hace ella. Una clienta le dice: «Son preciosas, eres una artista… ¿Me la dejas a mitad de precio?». ¿Debe dejarse llevar por el halago para decidir el precio? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 111) ¿A quién conviene pedir que critique lo que haces? ¿Por qué no solo a quien siempre dice que todo está genial?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una aplicación para aprender idiomas te escribe cada día: «¡Eres imparable! ¡Ya casi hablas inglés!». Examina ese halago con las tres preguntas. ¿Qué podrías hacer para saber de verdad cuánto has avanzado?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 117,
+    "titulo": "Las etiquetas",
+    "idea": "Una etiqueta resume a alguien en una palabra: deja fuera casi todo y puede encerrarle, aunque sea una etiqueta buena.",
+    "arranque": {
+     "texto": "En un grupo de amigos, cada uno tiene su papel: el gracioso, la deportista, el que siempre llega tarde, la que no sabe dibujar.",
+     "pregunta": "¿Esas palabras dicen quién es cada uno? ¿Qué pasa si alguien quiere cambiar?"
+    },
+    "bloques": [
+     {
+      "titulo": "Una palabra no te resume",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Etiqueta",
+        "texto": "Es una palabra que resume a alguien y deja fuera casi todo: «el gracioso», «la que no sabe dibujar».",
+        "puntos": [
+         "Nos la pueden poner otros o **nosotros mismos**",
+         "Suele salir de pocos casos",
+         "A fuerza de repetirla, parece un hecho"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Hecho y etiqueta",
+        "izq": {
+         "titulo": "Hecho",
+         "puntos": [
+          "«Este dibujo no me ha salido como quería»",
+          "Habla de **una vez**",
+          "Se puede cambiar la próxima vez"
+         ]
+        },
+        "der": {
+         "titulo": "Etiqueta",
+         "puntos": [
+          "«No sé dibujar»",
+          "Habla de **siempre**",
+          "Parece que no se puede cambiar"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Una etiqueta puede encerrar",
+        "puntos": [
+         "Si «soy la que no sabe dibujar», quizá ya no lo **intento**",
+         "Si «soy el gracioso», puede costar hablar en serio",
+         "Los demás esperan que actúe según la etiqueta",
+         "Si una etiqueta te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · «La que no sabe dibujar»",
+        "caso": "En un campamento, una chica dice: «El cartel no lo hago yo, que soy la que no sabe dibujar». La etiqueta le viene de pequeña: una vez le dijeron en broma que dibujaba «patas de gallina».",
+        "pasos": [
+         "Viene de un solo caso, de hace años: es una generalización apresurada.",
+         "Desde entonces casi no ha dibujado, así que no ha podido mejorar.",
+         "La etiqueta se cumple sola porque ya no lo intenta.",
+         "Conclusión: «no sé dibujar» se puede cambiar por «todavía no he practicado mucho»."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Una etiqueta que me pongo yo",
+        "caso": "Un chico se apunta a escalada. Después de la primera clase dice: «Soy un patoso. Esto no es para mí».",
+        "pasos": [
+         "¿Cuántas pruebas tiene? Una sola clase.",
+         "La primera vez casi todo el mundo va lento e inseguro.",
+         "Para saberlo de verdad, tendría que ir a varias clases y comparar.",
+         "Conclusión: tras una clase tiene un hecho («hoy me ha costado»), no una etiqueta."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Es una etiqueta buena",
+        "caso": "En el club de debate, todos llaman a una chica «la lista». Ella está contenta: «Es una etiqueta buena. No me hace ningún daño».",
+        "pasos": [
+         "Parece que no: «la lista» suena a halago.",
+         "Pero si un día no sabe algo, quizá le dé vergüenza preguntar.",
+         "Puede que evite retos difíciles para no perder la etiqueta.",
+         "Y también deja fuera casi todo: que es divertida, que juega al ajedrez, que a veces se equivoca.",
+         "Conclusión: también una etiqueta buena puede encerrar. Es mejor hablar de lo que alguien hace («has preparado muy bien el debate») que de lo que «es»."
+        ],
+        "pregunta": "Si la etiqueta es buena, ¿no hay ningún problema?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Una etiqueta es una palabra que resume a alguien y deja fuera casi todo.",
+     "Un hecho habla de una vez; una etiqueta habla de siempre y puede encerrarte.",
+     "También las etiquetas buenas encierran: mejor hablar de lo que alguien hace."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (hecho) o B (etiqueta): a) «Hoy he fallado dos penaltis». b) «Soy un desastre con los penaltis». c) «Soy el patoso de la clase de baile»."
+       },
+       {
+        "pregunta": "A un chico todos lo llaman «el gracioso». En una exposición quiere hablar en serio de un tema que le interesa, pero piensa: «Si no hago reír, van a pensar que me pasa algo». ¿Le ayuda la etiqueta? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 35) ¿Qué es una generalización apresurada? Pon un ejemplo sobre uno mismo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje con una etiqueta buena («el que siempre gana», «la responsable»…). Explica dos maneras en que esa etiqueta podría encerrarle. ¿Cómo le dirías algo bueno sin usar la etiqueta?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 30,
+  "titulo": "Conocerme",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 118,
+    "titulo": "Puntos fuertes y débiles",
+    "idea": "Para conocer mis puntos fuertes y débiles necesito pruebas, no impresiones; y casi nadie es malo en todo.",
+    "arranque": {
+     "texto": "Tienes que rellenar una ficha para un campamento: «¿Qué se te da bien? ¿Qué te cuesta más?».",
+     "pregunta": "¿Cómo sabrías qué poner? ¿En qué te basarías?"
+    },
+    "bloques": [
+     {
+      "titulo": "Conocerme con pruebas",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Puntos fuertes y débiles",
+        "texto": "Un punto fuerte es algo que se me da bien; un punto débil, algo que me cuesta más. Todos tenemos de los dos.",
+        "puntos": [
+         "Son **concretos**: «hacer tortilla», no «la cocina»",
+         "**Cambian** con la práctica",
+         "No dicen lo que valgo como persona"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Impresión y prueba",
+        "cabecera": [
+         "Por impresión",
+         "Con pruebas"
+        ],
+        "filas": [
+         [
+          "«Creo que nado fatal»",
+          "«Hago un largo sin parar; dos, todavía no»"
+         ],
+         [
+          "«Soy buenísimo al ajedrez»",
+          "«En el club he ganado tres de diez partidas»"
+         ],
+         [
+          "Sale de un día o de cómo me siento",
+          "Sale de **varias veces** y de datos"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo buscar pruebas",
+        "puntos": [
+         "Mirar **varias veces**, no un solo día",
+         "Preguntar a quien sabe y me ha visto: ¿quién lo dice, qué sabe, qué busca?",
+         "Apuntar lo que hago: tiempos, partidas, recetas que salen",
+         "Buscar un **contraejemplo** antes de decir «siempre» o «nunca»"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Los saques de voleibol",
+        "caso": "Una chica quiere saber si se le da bien el voleibol. En vez de fiarse de su impresión, apunta durante un mes cuántos saques le entran de cada diez.",
+        "pasos": [
+         "Primera semana: 3 de cada 10. Última semana: 7 de cada 10.",
+         "Además, su entrenador le dice que recibe bien, pero que salta tarde al bloquear.",
+         "Ahora tiene pruebas: el saque mejora, la recepción es un punto fuerte y el bloqueo, un punto débil.",
+         "Conclusión: con pruebas sabe en qué trabajar. Su impresión («soy normalita») decía mucho menos."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Soy un genio de la cocina»",
+        "caso": "Un chico ha hecho una tortilla de patatas una vez y le ha salido muy bien. Dice: «Soy un genio de la cocina».",
+        "pasos": [
+         "¿Cuántas pruebas tiene? Una sola tortilla.",
+         "Y «la cocina» es mucho más que una tortilla.",
+         "También se puede generalizar deprisa para bien, no solo para mal.",
+         "Conclusión: tiene un punto fuerte prometedor, la tortilla. Para hablar de «la cocina» le faltan pruebas."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Soy malo en todo",
+        "caso": "El mismo día, un chico pierde un partido de pádel, se le quema la cena y no consigue pasar un nivel del videojuego. Dice: «Soy malo en todo».",
+        "pasos": [
+         "Parece que sí: tres cosas distintas le han salido mal.",
+         "Pero son tres cosas de un solo día. ¿Y los demás días?",
+         "«Todo» es muchísimo. Basta un contraejemplo: quizá explica muy bien las reglas de un juego o es muy constante entrenando.",
+         "Conclusión: es una generalización apresurada sobre uno mismo. Un mal día es un hecho; «soy malo en todo» es una etiqueta sin pruebas."
+        ],
+        "pregunta": "Tres fallos seguidos, ¿no bastan para decirlo?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Un punto fuerte es algo que se me da bien; un punto débil, algo que me cuesta más.",
+     "Para conocerlos hacen falta pruebas de varias veces, no una impresión de un día.",
+     "«Soy malo en todo» es una generalización apresurada: basta un contraejemplo."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (impresión) o B (prueba): a) «Me parece que dibujo fatal». b) «De las cinco últimas veces que he hecho galletas, cuatro me han salido bien». c) «Este mes he bajado dos veces mi tiempo en los 100 metros»."
+       },
+       {
+        "pregunta": "Una chica empieza a aprender ukelele. A la semana dice: «No tengo oído para la música». Su profesora le contesta que ya afina dos cuerdas ella sola. ¿Tiene pruebas la chica para decir lo que dice? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 114) Un chico dice: «Hoy he corrido más lento que el mes pasado: voy a peor». ¿Qué error comete?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Piensa en ti o inventa un personaje. Escribe un punto fuerte y un punto débil en algo inocuo (un deporte, un juego, cocinar, un instrumento…). Para cada uno, di qué prueba lo apoya y cómo podrías comprobarlo mejor."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 119,
+    "titulo": "Talento y esfuerzo",
+    "idea": "Las habilidades mejoran con práctica y buenas estrategias. La «mentalidad de crecimiento» de Carol Dweck es una propuesta interesante, pero discutida, y no promete que todo se consiga con esfuerzo.",
+    "arranque": {
+     "texto": "Ves a una chica de tu edad tocar el violín de maravilla. Alguien dice: «Es que tiene un don».",
+     "pregunta": "¿Nació así? ¿Qué más puede haber detrás?"
+    },
+    "bloques": [
+     {
+      "titulo": "¿Se nace o se hace?",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Carol Dweck y las dos mentalidades",
+        "texto": "Carol Dweck es una psicóloga estadounidense de la Universidad de Stanford. En su libro «Mindset» (2006) propone dos maneras de pensar sobre las habilidades.",
+        "puntos": [
+         "**Mentalidad fija**: «las habilidades vienen de nacimiento y no cambian»",
+         "**Mentalidad de crecimiento**: «las habilidades mejoran con práctica y buenas estrategias»",
+         "Según ella, quien piensa lo segundo se rinde menos ante lo difícil"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Una propuesta discutida",
+        "texto": "Es una **propuesta**, no una verdad cerrada.",
+        "puntos": [
+         "Se hizo muy famosa y se ha usado en muchos colegios",
+         "Estudios posteriores han encontrado efectos más **pequeños** de lo que se pensaba",
+         "Por ejemplo, un análisis de muchos estudios publicado en 2018 por Sisk y otros investigadores",
+         "Hoy se discute para quién funciona y cuánto"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Lo que depende de mí y lo que no",
+        "izq": {
+         "titulo": "No depende de mí",
+         "puntos": [
+          "Desde dónde empiezo",
+          "Haber empezado antes o después",
+          "Tener un profesor o no, el tiempo, la suerte"
+         ]
+        },
+        "der": {
+         "titulo": "Sí depende de mí",
+         "puntos": [
+          "Practicar con **constancia**",
+          "Cambiar de estrategia si algo no funciona",
+          "Pedir ayuda a quien sabe"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · «Es que tiene un don»",
+        "caso": "Volvemos a la chica del violín. Alguien dice que toca así porque «tiene un don».",
+        "pasos": [
+         "Quizá tenga cierta facilidad: no lo sabemos.",
+         "Lo que no se ve: años de práctica, una profesora, muchas horas de ensayo.",
+         "Decir «tiene un don» borra todo eso.",
+         "Conclusión: detrás de una habilidad casi siempre hay mucha práctica. «Tiene un don» explica poco."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Esforzarse no es repetir",
+        "caso": "Un chico lleva un mes intentando un truco con el monopatín. Lo repite cada día de la misma manera, y no le sale.",
+        "pasos": [
+         "Se está esforzando: eso está bien.",
+         "Pero repetir siempre igual no basta: hay que cambiar algo.",
+         "Puede grabarse, preguntar a alguien que sepa o practicar antes un paso más sencillo.",
+         "Conclusión: la práctica que ayuda incluye estrategia y ayuda, no solo horas."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Con esfuerzo se consigue todo",
+        "caso": "Una chica de 13 años lee en una taza: «Si te esfuerzas, lo conseguirás todo». Piensa: «Si entreno mucho, el año que viene jugaré en la selección nacional de fútbol».",
+        "pasos": [
+         "Parece que sí: es lo que dice la mentalidad de crecimiento, ¿no?",
+         "No exactamente: la propuesta dice que las habilidades pueden mejorar, no que todo sea posible.",
+         "Hay cosas que no dependen solo de ella: el tiempo, la suerte, lo que deciden otros.",
+         "Y si no lo logra, podría pensar «no me he esforzado bastante», y no sería justo con ella.",
+         "Conclusión: el esfuerzo ayuda a mejorar mucho, pero no lo garantiza todo. Mejor una meta posible: jugar mejor que ahora."
+        ],
+        "pregunta": "¿El esfuerzo lo consigue todo?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Las habilidades mejoran con práctica, buenas estrategias y ayuda de quien sabe.",
+     "La mentalidad de crecimiento de Carol Dweck es una propuesta discutida: estudios posteriores encontraron efectos más pequeños.",
+     "El esfuerzo ayuda mucho, pero no lo garantiza todo."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (mentalidad fija) o B (mentalidad de crecimiento): a) «Dejo el piano: o naces con oído o no». b) «Este acorde todavía no me sale; lo practicaré más despacio». c) «Si me cuesta el ajedrez, es que no es lo mío»."
+       },
+       {
+        "pregunta": "Un chico dice: «Me he esforzado muchísimo para el campeonato de cubo de Rubik y no he ganado. Lo de la mentalidad de crecimiento es mentira». ¿Tiene razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 105) Una chica se cae tres veces aprendiendo a patinar y dice: «Soy un desastre». Cambia esa frase por otra más justa, como se la dirías a un amigo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que quiere aprender algo difícil (hacer malabares, programar un juego, dibujar cómic…). Escribe dos cosas que dependen de su esfuerzo, una que no depende de él y una meta que sea posible."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 120,
+    "titulo": "Metas realistas",
+    "idea": "Una buena meta es pequeña, concreta y se puede comprobar; una meta imposible desanima y no enseña a mejorar.",
+    "arranque": {
+     "texto": "En enero, un chico escribe: «Este año voy a ser muy bueno en todo». En diciembre no sabe si lo ha conseguido.",
+     "pregunta": "¿Por qué no lo sabe? ¿Cómo podría haber escrito la meta?"
+    },
+    "bloques": [
+     {
+      "titulo": "Cómo es una buena meta",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "Tres rasgos de una buena meta",
+        "cabecera": [
+         "Rasgo",
+         "Qué significa",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Pequeña**",
+          "Se puede alcanzar en poco tiempo",
+          "Aprender tres acordes este mes"
+         ],
+         [
+          "**Concreta**",
+          "Dice qué, exactamente",
+          "Hacer un truco concreto con el monopatín"
+         ],
+         [
+          "**Comprobable**",
+          "Se puede saber si se ha conseguido",
+          "Correr dos kilómetros sin parar el sábado"
+         ]
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Meta vaga y meta concreta",
+        "izq": {
+         "titulo": "Vaga",
+         "puntos": [
+          "«Ser mejor en baloncesto»",
+          "No sé por dónde empezar",
+          "Nunca sé si la he alcanzado"
+         ]
+        },
+        "der": {
+         "titulo": "Concreta",
+         "puntos": [
+          "«Meter cinco de cada diez tiros libres dentro de un mes»",
+          "Sé qué practicar",
+          "Puedo **comprobarla**"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Metas en escalera",
+        "puntos": [
+         "Una meta grande se divide en **peldaños** pequeños",
+         "Cada peldaño logrado es una prueba de que avanzo",
+         "Si un peldaño no sale, se revisa: ¿era demasiado alto? ¿Cambio de estrategia?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Aprender a patinar",
+        "caso": "Una chica quiere patinar bien. Se pone tres metas: esta semana, mantenerse de pie y frenar; el mes que viene, dar una vuelta a la pista sin parar; después, aprender a girar.",
+        "pasos": [
+         "Son pequeñas: cada una se puede lograr en poco tiempo.",
+         "Son concretas: dicen qué tiene que hacer.",
+         "Son comprobables: sabrá si frena o si da la vuelta sin parar.",
+         "Conclusión: con metas en escalera puede ver su progreso paso a paso."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Quiero ser buen cocinero»",
+        "caso": "Un chico se propone: «Quiero ser buen cocinero». Pasan dos meses y no sabe si avanza.",
+        "pasos": [
+         "La meta es vaga: ¿qué es exactamente «buen cocinero»?",
+         "Más concreta: «Este mes aprenderé cuatro platos, uno por semana».",
+         "Comprobable: ¿le han salido? ¿Los ha probado alguien que sepa cocinar?",
+         "Conclusión: al cambiar la meta, puede ver qué ha conseguido y qué le falta."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Cuanto más difícil, mejor",
+        "caso": "Una chica empieza a tocar la batería y se propone: «Dentro de un mes tocaré en un concierto de verdad. Cuanto más difícil la meta, mejor: así me exijo más».",
+        "pasos": [
+         "Parece que sí: apuntar alto suena a tener confianza.",
+         "Pero en un mes es casi imposible. Lo más probable es que no llegue.",
+         "Entonces podría pensar «no valgo para esto», cuando el problema era la meta.",
+         "Una meta que cueste, pero se pueda alcanzar, le enseña más: «tocar una canción entera con el metrónomo dentro de un mes».",
+         "Conclusión: la buena meta es un reto posible, ni tan fácil que no enseñe nada ni tan difícil que desanime. El sueño grande se alcanza por peldaños."
+        ],
+        "pregunta": "¿Una meta más difícil es siempre mejor?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Una buena meta es pequeña, concreta y se puede comprobar.",
+     "Una meta grande se divide en peldaños: cada uno logrado es una prueba de que avanzo.",
+     "Una meta demasiado difícil no es mejor: desanima y no enseña a mejorar."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (meta concreta y comprobable) o B (meta vaga): a) «Este mes aprenderé a hacer tortitas sin ayuda». b) «Quiero ser más artista». c) «Antes de las vacaciones haré veinte toques seguidos con el balón»."
+       },
+       {
+        "pregunta": "Un chico que acaba de aprender a jugar al ajedrez se propone: «Este verano ganaré al campeón del club, que lleva diez años jugando». ¿Es una buena meta? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 115) Ante algo que dicen de ti, ¿qué tres preguntas conviene hacerse?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Piensa en ti o inventa un personaje que quiere conseguir algo inocuo (un truco de malabares, terminar un puzle de mil piezas, nadar más largos…). Escribe una meta grande y divídela en tres peldaños pequeños, concretos y comprobables. ¿Cómo sabrá si ha cumplido cada uno?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 31,
+  "titulo": "Decir lo que pienso",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 121,
+    "titulo": "Pasivo, agresivo y asertivo",
+    "idea": "Hay tres maneras de decir lo que pienso: callarme (pasivo), imponerme (agresivo) o decirlo con claridad y respeto (asertivo).",
+    "arranque": {
+     "texto": "En el equipo de baloncesto, el entrenador te pone siempre de base. A ti te gustaría probar de alero.",
+     "pregunta": "¿Te callas, te enfadas y protestas, o se lo dices de otra manera? ¿Cómo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Tres maneras de decirlo",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "Tres estilos",
+        "cabecera": [
+         "Estilo",
+         "Qué hace",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Pasivo**",
+          "Se calla lo que piensa o quiere",
+          "«Vale, da igual, lo que tú digas»"
+         ],
+         [
+          "**Agresivo**",
+          "Lo dice sin respetar al otro",
+          "«Siempre me pones de base, no tienes ni idea»"
+         ],
+         [
+          "**Asertivo**",
+          "Lo dice claro y con respeto",
+          "«Me gustaría probar de alero. ¿Podría en el próximo entrenamiento?»"
+         ]
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "Ser asertivo",
+        "texto": "Es decir lo que pienso, siento o quiero, de forma clara, sin pisar al otro y sin pisarme a mí.",
+        "puntos": [
+         "Respeta **mis** razones y las **del otro**",
+         "No garantiza que me digan que sí",
+         "Se aprende con **práctica**, como un deporte"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Una receta sencilla",
+        "texto": "Una forma de decirlo de manera **asertiva**:",
+        "puntos": [
+         "Digo **qué pasa**, sin insultos: «Juego siempre de base»",
+         "Digo qué quiero o cómo me siento: «Me gustaría probar otra posición»",
+         "Propongo algo: «¿Podría probar diez minutos el sábado?»",
+         "Escucho la respuesta y sus razones"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La canción del grupo",
+        "caso": "Un chico toca la guitarra en un grupo de música. Una compañera elige siempre las canciones. Él piensa: «Para qué decir nada, total…». (Ejemplo inventado.)",
+        "pasos": [
+         "Callarse siempre es el estilo **pasivo**.",
+         "Ella no sabe lo que él quiere: no lee la mente.",
+         "Una forma asertiva: «Me gustaría proponer una canción para el próximo ensayo. ¿Os parece?».",
+         "Conclusión: si no digo lo que pienso, los demás no pueden tenerlo en cuenta."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El turno de la consola",
+        "caso": "Dos hermanos comparten la consola. Uno lleva una hora jugando. El otro le grita: «¡Eres un egoísta, siempre igual!».",
+        "pasos": [
+         "Tiene un motivo razonable: quiere su turno.",
+         "Pero insulta y generaliza («siempre»): estilo **agresivo**.",
+         "Así el otro se defiende, en vez de escuchar.",
+         "Conclusión: «Llevas una hora; ¿me la dejas a las seis?» pide lo mismo y es más fácil que funcione."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Asertivo es ganar",
+        "caso": "Una chica pide con calma y respeto ensayar su baile la primera en el festival. La profesora le explica que el orden ya está hecho por sorteo y le dice que no.",
+        "pasos": [
+         "Parece que sí: si no consigue nada, ¿para qué sirve?",
+         "Pero ser asertivo no es una técnica para ganar siempre.",
+         "Ha dicho lo que quería con respeto y ha recibido una **razón**: el sorteo.",
+         "Conclusión: lo asertivo se mide por cómo lo dices y si escuchas, no por si te dicen que sí."
+        ],
+        "pregunta": "¿Ha fallado su forma asertiva, porque no ha conseguido lo que quería?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Hay tres estilos: pasivo (me callo), agresivo (me impongo) y asertivo (lo digo claro y con respeto).",
+     "Ser asertivo respeta mis razones y las del otro.",
+     "Ser asertivo no garantiza que me digan que sí, pero ayuda a que me escuchen."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (asertivo) o B (no asertivo: pasivo o agresivo): a) «Vale, como quieras, a mí me da igual» (aunque no le da igual). b) «Me gustaría elegir yo la película esta vez. ¿Te parece?». c) «Qué pesado eres, siempre eliges tú»."
+       },
+       {
+        "pregunta": "En un partido de fútbol, un chico ve que un compañero nunca le pasa el balón. Al acabar, le dice: «No me has pasado ni una. Me gustaría que me la pasaras cuando esté solo. ¿Lo intentamos el próximo día?». ¿Es una forma asertiva? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 32) ¿Qué diferencia hay entre una crítica constructiva y una destructiva?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Una chica (personaje inventado) está en un concurso de cocina por parejas. Su compañero decide todo sin preguntarle. Escribe qué le diría de forma pasiva, de forma agresiva y de forma asertiva."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 122,
+    "titulo": "Saber decir que no",
+    "idea": "Decir que no, con razones y respeto, es una forma de cuidar mis planes y mis límites; no es ser mala persona.",
+    "arranque": {
+     "texto": "Un amigo te pide que le dejes tu bici nueva para todo el fin de semana. Tú pensabas usarla el sábado.",
+     "pregunta": "¿Le dices que sí aunque no quieras? ¿Cómo le dirías que no?"
+    },
+    "bloques": [
+     {
+      "titulo": "Decir que no",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Un «no» asertivo",
+        "texto": "Es negarse a algo de forma clara y con respeto, sin humillar al otro y sin sentirse obligado a ceder.",
+        "puntos": [
+         "Digo **no** sin rodeos, pero con amabilidad",
+         "Puedo dar una **razón** breve",
+         "Si puedo, ofrezco una **alternativa**"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Dos formas de responder",
+        "izq": {
+         "titulo": "Sí, aunque no quiero",
+         "puntos": [
+          "Lo hago por no quedar mal",
+          "Luego me enfado conmigo o con el otro",
+          "El otro no sabe lo que de verdad pienso"
+         ]
+        },
+        "der": {
+         "titulo": "No, con respeto",
+         "puntos": [
+          "«Este finde no, que la uso yo»",
+          "«¿Te la dejo el domingo por la tarde?»",
+          "El otro sabe a qué atenerse"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Preguntas antes de responder",
+        "puntos": [
+         "¿Quiero hacerlo de verdad, o solo me da apuro decir que no?",
+         "¿Qué pierdo yo si digo que sí?",
+         "¿**Quién** me lo pide, qué sabe de esto y qué busca? Casi siempre, solo un favor"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Otro partido más",
+        "caso": "Una chica ya juega en un equipo de voleibol. Unas amigas le piden que se apunte también a su equipo de fútbol sala, los sábados por la mañana, cuando ella tiene su partido. (Ejemplo inventado.)",
+        "pasos": [
+         "No puede estar en dos partidos a la vez.",
+         "Si dice que sí por no quedar mal, fallará a uno de los dos equipos.",
+         "Un no asertivo: «Me encantaría, pero los sábados juego al voleibol. ¿Vamos un día a veros jugar?».",
+         "Conclusión: decir que no a tiempo es más justo que decir que sí y fallar después."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Venga, porfa, porfa»",
+        "caso": "Un chico dice que no le apetece prestar su videojuego nuevo. Su primo insiste diez veces: «Venga, porfa, porfa, solo un día».",
+        "pasos": [
+         "Insistir mucho no es una **razón**: es solo repetir.",
+         "El chico puede repetir su no con calma: «Ya te he dicho que no. Cuando lo acabe, te lo dejo».",
+         "No hace falta enfadarse ni inventar excusas.",
+         "Conclusión: un no no se convierte en sí porque el otro insista."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Decir que no es de mala persona",
+        "caso": "Un chico piensa: «Las buenas personas ayudan siempre. Si digo que no a algo, soy mala persona». Así que dice que sí a todo, aunque luego no llegue.",
+        "pasos": [
+         "Parece lógico: ayudar está bien, así que negarse estaría mal.",
+         "Pero si dice que sí a todo, acaba fallando a alguien, o cansado y de mal humor.",
+         "Además, a veces lo que me piden no está bien, y decir que no es lo correcto.",
+         "Conclusión: ser buena persona no es decir sí a todo. Un no con respeto también es honesto."
+        ],
+        "pregunta": "¿Decir que no es de mala persona?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Un no asertivo es claro y respetuoso: digo que no, doy una razón breve y, si puedo, ofrezco otra cosa.",
+     "Que el otro insista no es una razón para cambiar mi respuesta.",
+     "Decir que no a tiempo es más honesto que decir que sí y fallar después."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (un «no» asertivo) o B (agresivo o con excusa falsa): a) «No, gracias, hoy no me apetece ir al parque». b) «¡Déjame en paz, qué pesado!». c) «Uy, es que tengo médico» (y no es verdad)."
+       },
+       {
+        "pregunta": "Una chica toca el violín y ensaya cada tarde porque tiene un concierto. Una amiga le pide que la acompañe a ver tiendas esa tarde. Ella responde: «Hoy no puedo, tengo que ensayar. ¿Vamos el sábado?». ¿Lo hace bien? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 115) Ante algo que dicen de mí, ¿qué tres preguntas me puedo hacer?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Un chico (personaje inventado) es el que mejor dibuja de su cuadrilla. Todos le piden dibujos para sus carpetas y ya no tiene tiempo para dibujar lo que a él le gusta. ¿Qué podría hacer? Escribe un no asertivo y explica por qué no es egoísta."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 123,
+    "titulo": "Pedir ayuda",
+    "idea": "Pedir ayuda no es debilidad: es elegir bien a quién preguntar y cómo, después de haberlo intentado.",
+    "arranque": {
+     "texto": "Llevas una hora intentando pasar un nivel de un videojuego. Tu prima se lo pasó la semana pasada.",
+     "pregunta": "¿Le preguntas o sigues solo? ¿Preguntar es hacer trampa?"
+    },
+    "bloques": [
+     {
+      "titulo": "Pedir ayuda bien",
+      "diapositivas": [
+       {
+        "tipo": "contraste",
+        "titulo": "Dos ideas sobre pedir ayuda",
+        "izq": {
+         "titulo": "«Pedir ayuda es de débiles»",
+         "puntos": [
+          "Prefiero atascarme solo",
+          "Creo que los demás pensarán que no sé",
+          "Tardo más y aprendo menos"
+         ]
+        },
+        "der": {
+         "titulo": "«Pedir ayuda es pensar bien»",
+         "puntos": [
+          "Sé que **no sé** algo",
+          "Busco a quien sí sabe",
+          "Aprendo y otro día lo hago solo"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "A quién y cómo",
+        "puntos": [
+         "A **quién**: a quien sabe de eso y quiere ayudar",
+         "**Cómo**: digo qué he intentado y dónde me atasco",
+         "Pido que me **explique**, no solo que me lo haga",
+         "Si algo te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El primer patinaje",
+        "caso": "Una chica está aprendiendo a patinar. Se cae siempre al frenar. En la pista hay una monitora, pero ella no le pregunta: «Pensará que soy torpe». (Ejemplo inventado.)",
+        "pasos": [
+         "¿Quién puede ayudar? La monitora: sabe de esto y su trabajo es enseñar.",
+         "¿Qué pruebas hay de que pensará «es torpe»? Ninguna: es una suposición.",
+         "Pregunta concreta: «Me caigo siempre al frenar. ¿Cómo coloco los pies?».",
+         "Conclusión: pedir ayuda a quien sabe es la forma más rápida de aprender."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · ¿A quién pregunto?",
+        "caso": "Un chico quiere aprender a hacer bizcocho. Puede preguntar a su tío, que cocina mucho, o a un amigo que nunca ha cocinado pero «seguro que sabe».",
+        "pasos": [
+         "¿Qué sabe cada uno de esto? El tío cocina a menudo; el amigo, no.",
+         "Las ganas de ayudar no bastan: también hace falta **saber**.",
+         "Puede preguntar al tío y probar la receta con el amigo.",
+         "Conclusión: para pedir ayuda, busco a quien sabe de eso y quiere ayudar."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Ayuda para todo",
+        "caso": "Una chica ha oído que pedir ayuda está bien. Ahora, en cuanto algo le cuesta un poco (un acorde de guitarra, un nivel del juego, un dibujo), pide a otro que se lo haga, sin intentarlo antes.",
+        "pasos": [
+         "Parece que sí: está pidiendo ayuda, como se recomienda.",
+         "Pero no lo **intenta** antes y pide que se lo hagan, no que le expliquen.",
+         "Así no aprende, y depende siempre de otros.",
+         "Conclusión: pedir ayuda bien es intentarlo primero, decir dónde me atasco y pedir que me enseñen."
+        ],
+        "pregunta": "¿Es lo mismo que pedir ayuda bien?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Pedir ayuda no es debilidad: es reconocer que no sé algo y buscar a quien sabe.",
+     "Pido ayuda a quien sabe de eso y quiere ayudar, y digo qué he intentado y dónde me atasco.",
+     "Pedir que me lo hagan todo sin intentarlo no es pedir ayuda bien: así no aprendo."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (pide ayuda bien) o B (no la pide bien): a) «He probado tres veces este truco de magia y no me sale el final. ¿Me enseñas cómo escondes la carta?». b) «Hazme tú el dibujo, que yo no sé». c) «Prefiero no preguntar a la monitora, que pensará que soy torpe»."
+       },
+       {
+        "pregunta": "Un chico quiere aprender un truco con el monopatín. Pregunta a un amigo que no ha montado nunca, porque es el que siempre le dice que todo le sale genial. ¿Ha elegido bien a quién preguntar? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 111) ¿A quién conviene pedir que critique lo que hago?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que esté aprendiendo algo (un instrumento, un deporte, una receta) y se atasque. Escribe qué intenta antes, a quién pide ayuda y qué le pregunta exactamente."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 32,
+  "titulo": "Cambiar de opinión",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 124,
+    "titulo": "Reconocer que me equivoqué",
+    "idea": "La humildad intelectual es aceptar que puedo estar equivocado y cambiar de opinión cuando hay buenas razones, no por cualquier cosa.",
+    "arranque": {
+     "texto": "Estás convencido de que una canción es de un grupo. Lo apuestas con un amigo. Lo buscáis y es de otro.",
+     "pregunta": "¿Qué te cuesta más: haberte equivocado o tener que decirlo?"
+    },
+    "bloques": [
+     {
+      "titulo": "Humildad intelectual",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Humildad intelectual",
+        "texto": "Es aceptar que lo que creo puede estar equivocado, y estar dispuesto a cambiarlo si hay buenas razones.",
+        "puntos": [
+         "No es pensar que **no sé nada**",
+         "Es saber dónde están los **límites** de lo que sé",
+         "Cambio de opinión por **razones**, no por presión"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Una idea de Sócrates",
+        "texto": "En la «Apología», Platón cuenta cómo se defendió Sócrates en un juicio en Atenas. Dice, con otras palabras:",
+        "puntos": [
+         "Que otros creían saber cosas que no sabían",
+         "Que él, al menos, **no creía saber** lo que no sabía",
+         "Y que en eso era un poco más sabio"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Cómo reconocer un error",
+        "puntos": [
+         "Lo digo claro: «Me he equivocado»",
+         "Digo qué me ha hecho **cambiar**: un dato, una prueba, una buena razón",
+         "Un error en una cosa no me convierte en un desastre en todo"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La canción",
+        "caso": "Volvemos a la apuesta. El chico que se equivocó dice: «Bueno, pero esa canción la podría haber hecho mi grupo perfectamente». (Ejemplo inventado.)",
+        "pasos": [
+         "Hay una prueba clara: la buscaron y es de otro grupo.",
+         "En vez de reconocerlo, cambia de tema para no perder.",
+         "Le costaría muy poco: «Tenías razón, me he equivocado».",
+         "Conclusión: reconocer un error con una prueba delante es pensar bien, no perder."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · La receta",
+        "caso": "Una chica cree que para que un bizcocho suba hay que abrir el horno a menudo para mirarlo. Su abuela le explica que, si lo abre, entra aire frío y se baja. Lo prueban y la abuela tiene razón.",
+        "pasos": [
+         "Hay una **razón** (el aire frío) y una prueba (lo han probado).",
+         "La chica dice: «Vale, estaba equivocada. No lo vuelvo a abrir».",
+         "No pasa nada: ahora sabe más que antes.",
+         "Conclusión: cambiar de opinión ante buenas razones es aprender."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "El que más cambia",
+        "caso": "Un chico cambia de opinión cada vez que alguien le dice algo: un día su equipo favorito es uno, al día siguiente otro, según con quién habla. Dice: «Soy el más abierto de todos».",
+        "pasos": [
+         "Parece que sí: está muy dispuesto a cambiar.",
+         "Pero no cambia por razones o pruebas, sino por quién tiene delante.",
+         "Cambiar sin razones es tan poco pensar como no cambiar nunca.",
+         "Conclusión: lo que importa no es cuánto cambio, sino **por qué** cambio."
+        ],
+        "pregunta": "¿El que más cambia de opinión es el que piensa mejor?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La humildad intelectual es aceptar que puedo estar equivocado.",
+     "Cambiar de opinión ante buenas razones o pruebas es aprender, no perder.",
+     "Cambiar de opinión sin razones, solo por quién tengo delante, no es pensar mejor."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (cambia de opinión por una razón) o B (cambia sin razón): a) «Ahora creo que es mejor calentar antes de correr: el entrenador nos ha explicado por qué». b) «Antes me gustaba ese grupo, pero como a mi amigo no le gusta, ya tampoco». c) «Creía que el museo abría los lunes; he mirado el horario y no»."
+       },
+       {
+        "pregunta": "Una chica defiende que en el ajedrez la reina vale menos que una torre. Un compañero le enseña el libro del club, que explica lo contrario. Ella responde: «Me da igual, yo sigo pensando lo mismo». ¿Piensa bien? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 35) ¿Qué es una generalización apresurada? Pon un ejemplo sobre uno mismo."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que esté seguro de algo inocuo (una regla de un deporte, un dato de un videojuego, una receta) y se equivoque. Escribe qué prueba le hace cambiar y qué dice al reconocerlo. Luego explica en qué se diferencia de alguien que cambia de opinión sin razones."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 125,
+    "titulo": "Seguro, pero dispuesto a escuchar",
+    "idea": "Puedo defender mis ideas con razones y, a la vez, escuchar de verdad las del otro; escuchar no es ser inseguro.",
+    "arranque": {
+     "texto": "En clase hay que elegir el destino de una excursión. Tú quieres ir a la playa. Otra persona propone el monte.",
+     "pregunta": "¿Puedes defender tu idea y, a la vez, escuchar de verdad la suya?"
+    },
+    "bloques": [
+     {
+      "titulo": "Defender y escuchar",
+      "diapositivas": [
+       {
+        "tipo": "contraste",
+        "titulo": "Discutir para ganar o para pensar",
+        "izq": {
+         "titulo": "Para ganar",
+         "puntos": [
+          "Solo espero mi turno para responder",
+          "Busco los fallos del otro",
+          "Cambiar de idea sería perder"
+         ]
+        },
+        "der": {
+         "titulo": "Para pensar",
+         "puntos": [
+          "Escucho las **razones** del otro",
+          "Doy mis razones con calma",
+          "Si su razón es mejor, la acepto"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Escuchar de verdad",
+        "puntos": [
+         "Dejo que el otro **termine** de hablar",
+         "Repito con mis palabras lo que ha dicho: «O sea, tú dices que…»",
+         "Pregunto: «¿Por qué lo piensas?»",
+         "Después respondo con mis **razones**"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Playa o monte",
+        "caso": "Un chico quiere ir a la playa. Una chica propone el monte porque esa semana anuncian lluvia en la costa. Él contesta: «La playa mola más y punto». (Ejemplo inventado.)",
+        "pasos": [
+         "Ella da una **razón**: el tiempo. Él solo dice que le gusta más.",
+         "«Y punto» cierra la conversación: no escucha.",
+         "Podría responder: «Si llueve, la playa no tiene sentido. ¿Y si miramos el tiempo de nuevo el jueves?».",
+         "Conclusión: estar seguro de lo que quiero no me impide escuchar una buena razón."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · La alineación",
+        "caso": "En un equipo de fútbol sala, una jugadora propone defender más atrás. Otra no está de acuerdo, pero primero le dice: «O sea, quieres que defendamos atrás porque nos marcan a la contra, ¿no?».",
+        "pasos": [
+         "Repite la idea de la otra con sus palabras: así comprueba que la ha entendido.",
+         "Después da su razón: «Pero si defendemos atrás, no llegamos a su portería».",
+         "Ninguna se calla y ninguna se impone.",
+         "Conclusión: escuchar bien hace que la discusión sea sobre razones, no sobre quién gana."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Escuchar es de inseguros",
+        "caso": "Un chico piensa: «Si escucho al otro y le digo “eso tiene sentido”, pareceré inseguro. Los que están seguros no dudan».",
+        "pasos": [
+         "Parece que sí: el que no se mueve de su idea da imagen de fuerza.",
+         "Pero no escuchar suele ser miedo a que la otra idea sea mejor.",
+         "Quien confía en sus razones puede escuchar otras sin miedo.",
+         "Conclusión: escuchar no es dudar de todo. Es confiar en que puedo pensar con lo que dice el otro."
+        ],
+        "pregunta": "¿Escuchar al otro te hace parecer inseguro?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Puedo defender mis ideas con razones y escuchar las del otro a la vez.",
+     "Escuchar de verdad es dejar terminar, repetir con mis palabras lo que ha dicho y preguntar por qué.",
+     "Escuchar no es ser inseguro: quien confía en sus razones no teme las del otro."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (escucha de verdad) o B (no escucha): a) «O sea, tú dices que el examen de música debería ser tocando, no escrito, ¿no?». b) «Ya, ya, pero yo tengo razón». c) «¿Por qué crees que es mejor entrenar por la mañana?»."
+       },
+       {
+        "pregunta": "En un club de lectura, una chica cree que el final de un libro es malo. Un chico le explica por qué a él le gusta. Ella le escucha, le pregunta y luego dice: «Entiendo lo que dices, pero sigo pensando que es un final malo, porque no se explica qué pasa con el protagonista». ¿Es insegura o está segura? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 121) ¿Qué diferencia hay entre el estilo pasivo, el agresivo y el asertivo?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Dos personajes inventados discuten si es mejor aprender a tocar la guitarra con un profesor o con vídeos. Escribe un pequeño diálogo en el que uno defienda su idea con una razón y, a la vez, escuche de verdad al otro (que repita con sus palabras lo que ha dicho el otro)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 126,
+    "titulo": "Creerse mejor que la media",
+    "idea": "Mucha gente se cree por encima de la media en muchas cosas; para saber cómo lo hago, necesito pruebas, no impresiones, ni para bien ni para mal.",
+    "arranque": {
+     "texto": "Piensa en lo bien que juegas a tu videojuego favorito, comparado con la gente de tu edad.",
+     "pregunta": "¿Estás por encima o por debajo de la media? ¿Cómo lo sabes?"
+    },
+    "bloques": [
+     {
+      "titulo": "Por encima de la media",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Un estudio sobre conductores",
+        "texto": "En 1981, el psicólogo **Ola Svenson** preguntó a estudiantes de Estados Unidos y de Suecia lo bien que conducían, comparados con los demás del grupo.",
+        "puntos": [
+         "La **mayoría** se puso por encima de la media",
+         "Eso no puede ser verdad para la mayoría de un grupo",
+         "Otros estudios han encontrado algo parecido en otras habilidades"
+        ]
+       },
+       {
+        "tipo": "concepto",
+        "titulo": "El efecto Dunning-Kruger",
+        "texto": "En 1999, los psicólogos David Dunning y Justin Kruger propusieron que quien sabe poco de algo suele **sobrestimar** lo bien que lo hace.",
+        "puntos": [
+         "Es una **propuesta**, y está en discusión",
+         "Algunos investigadores creen que parte del efecto sale de cómo se hacen las cuentas",
+         "Lo seguro: sin pruebas, es fácil equivocarse sobre uno mismo"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El mejor portero",
+        "caso": "Un chico dice: «Soy el mejor portero del torneo». Nunca ha mirado cuántos goles le meten ni cuántos paran los demás. (Ejemplo inventado.)",
+        "pasos": [
+         "¿En qué se basa? En una **impresión**: recuerda sus mejores paradas.",
+         "Las paradas buenas se recuerdan más que los goles encajados.",
+         "Una prueba: comparar goles encajados por partido con los otros porteros.",
+         "Conclusión: «soy el mejor» necesita datos; si no, es solo una impresión."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El concurso de dibujo",
+        "caso": "Una chica está segura de que ganará un concurso de dibujo. Nunca ha visto los dibujos de otros concursos. Al ver los finalistas, se da cuenta de que hay técnicas que no conocía.",
+        "pasos": [
+         "Antes no tenía con qué comparar: no sabía lo que no sabía.",
+         "Al ver otros dibujos, ve mejor su nivel.",
+         "No es un desastre: ahora sabe qué puede aprender.",
+         "Conclusión: conocer más de algo ayuda a juzgar mejor lo bien que lo hago."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Mejor creerse peor",
+        "caso": "Un chico ha oído que la mayoría se cree mejor que la media. Concluye: «Pues yo me pondré siempre por debajo de la media. Así soy humilde y acierto seguro».",
+        "pasos": [
+         "Parece buena idea: así no peca de creído.",
+         "Pero ponerse siempre por debajo es otra impresión sin pruebas, solo que al revés.",
+         "En unas cosas estará por encima y en otras por debajo: eso solo lo dicen los datos.",
+         "Conclusión: la humildad no es creerse peor, sino mirar las pruebas, ni para bien ni para mal."
+        ],
+        "pregunta": "¿Creerse peor que la media es acertar?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "En el estudio de Ola Svenson (1981), la mayoría de los estudiantes se creía mejor conductor que la media.",
+     "El llamado efecto Dunning-Kruger es una propuesta que está en discusión.",
+     "Para saber cómo lo hago necesito pruebas: ni creerme mejor ni peor sin datos."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (se basa en pruebas) o B (se basa en una impresión): a) «He apuntado mis tiempos de natación todo el mes y he bajado dos segundos». b) «Seguro que soy de los que mejor cantan del coro». c) «Creo que soy malísimo al ajedrez, aunque nunca he jugado una partida entera»."
+       },
+       {
+        "pregunta": "Un chico dice: «Soy mejor que la media jugando al pádel». Su prima le pregunta cómo lo sabe y él responde: «Porque lo noto». ¿Es una buena razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 118) ¿Cómo se sabe cuáles son mis puntos fuertes y débiles?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que cree que es el que mejor cocina tortilla de su familia. Escribe qué pruebas podría buscar para saber si es verdad, y por qué tampoco acertaría si dijera «seguro que soy el peor»."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 33,
+  "titulo": "Nervios y presión",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 127,
+    "titulo": "Los nervios antes de un partido o una actuación",
+    "idea": "Los nervios antes de un partido o una actuación son normales y avisan de que algo nos importa; prepararse y respirar despacio ayuda a que no estorben.",
+    "arranque": {
+     "texto": "Faltan cinco minutos para que salgas a tocar la guitarra en la fiesta del barrio. Te sudan las manos y notas el corazón deprisa.",
+     "pregunta": "¿Qué te está diciendo tu cuerpo? ¿Es una mala señal?"
+    },
+    "bloques": [
+     {
+      "titulo": "Qué son los nervios",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Los nervios",
+        "texto": "Son una reacción del cuerpo y de la mente ante algo que nos importa y cuyo resultado no sabemos.",
+        "puntos": [
+         "Se notan en el cuerpo: corazón rápido, manos frías, «mariposas» en el estómago",
+         "Son **normales**: le pasan a casi todo el mundo",
+         "Son un **aviso**: «esto me importa, atento»"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "¿Ayudan o estorban? (lo que proponen algunos psicólogos)",
+        "cabecera": [
+         "Nervios",
+         "Qué suele pasar",
+         "Ejemplo"
+        ],
+        "filas": [
+         [
+          "**Pocos**",
+          "Vas despistado, sin tensión",
+          "Sales al partido pensando en otra cosa"
+         ],
+         [
+          "**Algunos**",
+          "Estás atento y despierto",
+          "Te fijas en cada jugada"
+         ],
+         [
+          "**Demasiados**",
+          "Te bloquean y te cuesta pensar",
+          "Se te olvida la canción que sabías"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Qué ayuda",
+        "texto": "No hacen desaparecer los nervios, pero ayudan a que no manden ellos.",
+        "puntos": [
+         "**Prepararse**: ensayar, practicar, saber qué vas a hacer",
+         "**Respirar** despacio y soltar el aire poco a poco",
+         "Pensar en el primer paso, no en todo a la vez",
+         "Si algo te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La final de balonmano",
+        "caso": "Una chica juega la final de un torneo de balonmano. En el vestuario dice: «Estoy temblando. Esto es horrible». (Ejemplo inventado.)",
+        "pasos": [
+         "¿Qué le pasa? Su cuerpo se prepara para algo que le importa.",
+         "Temblar o tener el corazón rápido es **normal** antes de un partido así.",
+         "Puede repasar dos o tres cosas que sabe hacer bien y respirar despacio.",
+         "Conclusión: los nervios no dicen que algo vaya mal. Dicen que le importa."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Ni una pizca de nervios",
+        "caso": "Un chico tiene una actuación de baile con su grupo. Dice: «Me da igual, ni he ensayado. Total, es una tontería». Sale y se pierde a mitad.",
+        "pasos": [
+         "No estaba nervioso, pero tampoco estaba **atento**.",
+         "Algunos psicólogos proponen que un poco de nervios ayuda a concentrarse. Cuánto exactamente está en discusión.",
+         "Además, no se había preparado: eso sí explica que se perdiera.",
+         "Conclusión: estar tranquilo no garantiza que salga bien. Prepararse cuenta más."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Nervioso, luego no preparado",
+        "caso": "Un chico lleva un mes ensayando una pieza de piano para el concierto de su escuela de música. Se la sabe de memoria. Antes de salir piensa: «Estoy muy nervioso. Seguro que es porque no estoy preparado».",
+        "pasos": [
+         "Parece lógico: si estuviera listo, estaría tranquilo.",
+         "Pero tiene pruebas de lo contrario: un mes de ensayos y la pieza de memoria.",
+         "Los nervios dicen que le importa, no cuánto sabe. Mucha gente muy preparada se pone nerviosa.",
+         "Conclusión: un sentimiento no es una **prueba**. Para saber si estoy preparado, miro lo que he practicado, no cuánto tiemblo."
+        ],
+        "pregunta": "¿Los nervios demuestran que no está preparado?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Los nervios son una reacción normal ante algo que nos importa: son un aviso, no un fallo.",
+     "Prepararse, respirar despacio y pensar en el primer paso ayuda a que no nos bloqueen.",
+     "Estar nervioso no demuestra que no esté preparado: un sentimiento no es una prueba."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (ayuda con los nervios) o B (no ayuda): a) «Ensayar la canción varias veces antes del concierto». b) «Repetirme que voy a hacer el ridículo». c) «Respirar despacio antes de salir»."
+       },
+       {
+        "pregunta": "Una chica va a lanzar un penalti en un partido de fútbol sala. Le tiemblan las piernas y piensa: «Si estoy así, es que lo voy a fallar». ¿Tiene razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 108) Un chico dice: «Si no me apunto al concurso de dibujo, no puedo fallar». ¿Qué se le escapa?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que tenga que hacer algo delante de otros (un partido, un concierto, un truco de magia…). Escribe qué nota en el cuerpo, qué se dice a sí mismo y dos cosas que puede hacer antes para que los nervios no le bloqueen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 128,
+    "titulo": "Hablar en público",
+    "idea": "Hablar en público pone nervioso a casi todo el mundo; prepararse, ensayar en voz alta y pensar en el mensaje ayuda más que intentar no estar nervioso.",
+    "arranque": {
+     "texto": "Mañana tienes que explicar en clase, durante tres minutos, cómo se hace tu receta favorita.",
+     "pregunta": "¿Qué te preocupa más: lo que vas a decir o cómo te van a mirar?"
+    },
+    "bloques": [
+     {
+      "titulo": "Antes y durante",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Por qué cuesta",
+        "texto": "Al hablar en público sentimos que todos nos miran y nos juzgan. A mucha gente le da nervios.",
+        "puntos": [
+         "Lo que sentimos por dentro parece que se ve por fuera",
+         "Unos psicólogos (Thomas Gilovich y otros, 1998) lo llamaron **ilusión de transparencia**",
+         "Creemos que los demás notan lo que sentimos más de lo que lo notan"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Qué ayuda",
+        "puntos": [
+         "Saber **qué quiero decir**: tres ideas, no veinte",
+         "Ensayar **en voz alta**, no solo leerlo",
+         "Preparar una frase para empezar",
+         "Mirar a varias personas, no al suelo",
+         "Si te quedas en blanco: pausa, respira, mira el guion"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Lo que miro yo y lo que mira el público",
+        "izq": {
+         "titulo": "Lo que suelo mirar yo",
+         "puntos": [
+          "Que me tiembla la voz",
+          "Que se me nota",
+          "Que no me sale perfecto"
+         ]
+        },
+        "der": {
+         "titulo": "Lo que suele mirar el público",
+         "puntos": [
+          "Si entiende lo que cuento",
+          "Si se oye bien",
+          "Si tiene algo **interesante**"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Los volcanes",
+        "caso": "Una chica tiene que exponer un trabajo sobre volcanes. Lo ha escrito entero y piensa leerlo tal cual, sin levantar la vista. (Ejemplo inventado.)",
+        "pasos": [
+         "Leerlo todo le da seguridad, pero no mira a nadie y cuesta seguirla.",
+         "Mejor: tres ideas clave en una tarjeta y ensayar en voz alta.",
+         "Si se pierde, la tarjeta le dice por dónde va.",
+         "Conclusión: prepararse no es aprenderse cada palabra. Es saber bien **qué** quieres contar."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Se me ha notado muchísimo»",
+        "caso": "Un chico termina su exposición sobre su videojuego favorito y le dice a una compañera: «Me temblaba la voz. Se me ha notado muchísimo». Ella contesta: «Pues yo no me he dado cuenta».",
+        "pasos": [
+         "Él siente los nervios por dentro y cree que se ven por fuera.",
+         "Es la **ilusión de transparencia**: creemos que se nota más de lo que se nota.",
+         "¿Quién se lo dice, qué sabe y qué busca? Una compañera que ha visto la exposición entera. No parece que quiera engañarle.",
+         "Conclusión: lo que siento no es lo que ven los demás. Para saber cómo ha ido, pregunto a quien lo ha visto."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Él nunca se pone nervioso",
+        "caso": "Una chica ve a un chico de otro curso presentar el festival de fin de curso. Habla muy bien y hace reír a todos. Ella piensa: «Él nunca se pone nervioso. Yo sí, así que nunca hablaré así de bien».",
+        "pasos": [
+         "Parece que sí: se le ve tranquilo y seguro.",
+         "Pero ella solo ve el resultado. No sabe cómo se sentía por dentro ni cuánto ha ensayado.",
+         "Mucha gente que habla bien en público se sigue poniendo nerviosa: ha aprendido a hablar con nervios, no sin ellos.",
+         "Conclusión: «no se le nota» no es lo mismo que «no lo siente». Y de un solo caso saca una regla: es una generalización **apresurada**."
+        ],
+        "pregunta": "¿Quien habla bien en público nunca se pone nervioso?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Hablar en público da nervios a casi todo el mundo, también a quien lo hace bien.",
+     "Ayuda tener pocas ideas claras, ensayar en voz alta y preparar cómo empezar.",
+     "Creemos que los demás notan nuestros nervios más de lo que los notan: es la ilusión de transparencia."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (ayuda a exponer) o B (no ayuda): a) «Leer todo el trabajo sin levantar la vista». b) «Ensayar en voz alta la tarde antes». c) «Preparar una frase para empezar»."
+       },
+       {
+        "pregunta": "Un chico termina de presentar un truco de magia en la fiesta de fin de curso. Piensa: «Todos han visto que me temblaban las manos. Ha sido un desastre». ¿Tiene pruebas de eso? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 32) Después de una exposición, alguien te dice: «Ha estado bien, pero hablabas muy deprisa; prueba a hacer pausas». ¿Es una crítica constructiva o destructiva? ¿Por qué?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que tiene que presentar algo en público (un libro, un plato en un concurso de cocina, un vídeo…) y que piensa: «Si me pongo nervioso, lo haré fatal». Escribe qué le dirías, con dos consejos de hoy y una razón."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 129,
+    "titulo": "Ganar y perder",
+    "idea": "El resultado y cómo lo he hecho son dos cosas distintas: se puede perder jugando bien y ganar jugando mal.",
+    "arranque": {
+     "texto": "Tu equipo de baloncesto pierde por un punto en el último segundo. Tú has jugado tu mejor partido del año.",
+     "pregunta": "¿Ha sido un mal partido para ti?"
+    },
+    "bloques": [
+     {
+      "titulo": "Resultado y actuación",
+      "diapositivas": [
+       {
+        "tipo": "contraste",
+        "titulo": "Dos cosas distintas",
+        "izq": {
+         "titulo": "El **resultado**",
+         "puntos": [
+          "Ganar o perder, quedar primero o quinto",
+          "Depende también del rival, la suerte, el jurado",
+          "Se ve al final"
+         ]
+        },
+        "der": {
+         "titulo": "Cómo lo he **hecho**",
+         "puntos": [
+          "Lo que he preparado y lo que he hecho",
+          "Depende sobre todo de mí",
+          "Se mira paso a paso"
+         ]
+        }
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Cuatro combinaciones",
+        "cabecera": [
+         "",
+         "Lo he hecho bien",
+         "Lo he hecho mal"
+        ],
+        "filas": [
+         [
+          "**He ganado**",
+          "Merecido: puedo seguir así",
+          "Ojo: quizá haya sido suerte"
+         ],
+         [
+          "**He perdido**",
+          "El rival fue mejor o hubo mala suerte",
+          "Hay cosas concretas que mejorar"
+         ]
+        ]
+       },
+       {
+        "tipo": "cita",
+        "texto": "Si puedes encontrarte con el triunfo y el desastre, y tratar a esos dos impostores de la misma manera…",
+        "autor": "Rudyard Kipling, escritor británico, en el poema «Si…» (publicado en 1910; traducción libre). Estos versos están escritos en la entrada de los jugadores a la pista central de Wimbledon."
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El concurso de cocina",
+        "caso": "En un concurso de cocina del barrio, a una chica le sale la tarta tal como quería, pero gana otro plato. Un chico gana el premio al mejor bocadillo, aunque se le quemó el pan, porque solo se presentaron dos. (Ejemplo inventado.)",
+        "pasos": [
+         "Ella ha perdido, pero su tarta salió bien: eso lo puede mantener.",
+         "Él ha ganado, pero se le quemó el pan: eso lo tiene que mejorar.",
+         "El resultado depende también de cosas que no controlan: los rivales, el gusto del jurado.",
+         "Conclusión: el premio no lo dice todo. Cada uno mira qué hizo bien y qué no, gane o pierda."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Soy el mejor del mundo»",
+        "caso": "Un chico gana un torneo de un videojuego de fútbol en casa de un amigo. Eran cuatro. Dice: «Soy el mejor del mundo en este juego».",
+        "pasos": [
+         "Ha ganado un torneo de cuatro amigos: es un dato real.",
+         "Pero de ahí a «el mejor del mundo» hay un salto enorme: pocos casos para tanto.",
+         "Ganar no le dice cuánto le queda por aprender ni cómo juegan otros.",
+         "Conclusión: también se exagera al ganar. Una **victoria** se examina igual que una derrota."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "He perdido: todo mal",
+        "caso": "Una chica pierde una partida del torneo de ajedrez del colegio contra alguien que lleva años jugando. Llega a casa y dice: «He perdido. Lo he hecho todo mal».",
+        "pasos": [
+         "Parece lógico: si lo hubiera hecho bien, habría ganado.",
+         "Pero el rival llevaba años jugando: el resultado depende también de él.",
+         "Si repasa la partida, puede encontrar jugadas buenas y un error concreto que le costó la partida.",
+         "Conclusión: de «he perdido» no se sigue «todo mal». Separar el **resultado** de cómo lo he hecho me deja ver qué mantener y qué mejorar."
+        ],
+        "pregunta": "¿Perder demuestra que lo ha hecho todo mal?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "El resultado (ganar o perder) y cómo lo he hecho son dos cosas distintas.",
+     "El resultado depende también de cosas que no controlo: el rival, la suerte, el jurado.",
+     "Una derrota no significa «todo mal» ni una victoria «todo bien»: las dos se examinan."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (habla del resultado) o B (habla de cómo lo he hecho): a) «Hemos perdido 3-1». b) «He defendido bien, pero he dado dos pases malos». c) «Hemos quedado segundos en el concurso»."
+       },
+       {
+        "pregunta": "Un chico gana una carrera de patinaje porque el que iba primero se cae a dos metros de la meta. Dice: «He ganado: lo he hecho perfecto». ¿Tiene razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 114) Una chica corre un día más despacio que el mes pasado y dice: «Voy a peor». ¿Qué error comete?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que pierde algo (un partido, un concurso de dibujo, una partida…). Escribe el resultado, una cosa que hizo bien, una que hizo mal y una que no dependía de él o de ella."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 34,
+  "titulo": "La confianza justa",
+  "trimestre": "Ampliación · Confianza y autocrítica",
+  "sesiones": [
+   {
+    "n": 130,
+    "titulo": "Ni chulo ni apocado",
+    "idea": "Aristóteles propuso que la virtud es un término medio entre dos extremos; la confianza justa está entre la vanidad y creerse menos de lo que uno es.",
+    "arranque": {
+     "texto": "Dos personas se apuntan a un concurso de talentos. Un chico dice: «Voy a ganar seguro, soy el mejor». Una chica dice: «Yo no valgo para esto, mejor me borro».",
+     "pregunta": "¿Alguno de los dos se ve como es? ¿Hay una tercera forma de pensar?"
+    },
+    "bloques": [
+     {
+      "titulo": "El término medio",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Aristóteles",
+        "texto": "Filósofo griego del siglo IV a. C. En la «Ética a Nicómaco» se pregunta cómo vivir bien.",
+        "puntos": [
+         "Propone que la **virtud** es un **término medio** entre dos extremos",
+         "Los dos extremos son defectos: uno por exceso y otro por falta",
+         "Un ejemplo suyo: la valentía está entre la cobardía y la temeridad"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Por falta, término medio, por exceso (simplificado)",
+        "cabecera": [
+         "Por falta",
+         "Término medio",
+         "Por exceso"
+        ],
+        "filas": [
+         [
+          "Cobardía: huir de todo",
+          "**Valentía**",
+          "Temeridad: lanzarse sin pensar"
+         ],
+         [
+          "Creerse menos de lo que uno es",
+          "**Confianza justa**",
+          "Vanidad: creerse más de lo que uno es"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "El medio no es la mitad",
+        "texto": "Aristóteles avisa: el término medio no es una cuenta exacta.",
+        "puntos": [
+         "Depende de la **persona** y de la **situación**",
+         "Lo encuentra quien piensa bien antes de actuar: la **prudencia**",
+         "Aristóteles hablaba de la «magnanimidad»; aquí lo simplificamos como confianza justa"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El concurso de talentos",
+        "caso": "Volvemos al concurso del principio: el chico que va a ganar «seguro» y la chica que se quiere borrar. (Ejemplo inventado.)",
+        "pasos": [
+         "El chico se cree más de lo que puede saber: aún no ha visto a los demás. Es **vanidad**.",
+         "La chica se cree menos sin haberlo probado. Es el extremo contrario.",
+         "Tercera forma: «He ensayado mi número y me sale bien. Puedo hacerlo bien, aunque no sé si ganaré».",
+         "Conclusión: la confianza justa se apoya en pruebas. Ni infla ni encoge."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El solo de trompeta",
+        "caso": "En la banda de la escuela de música buscan a alguien para un solo de trompeta. Una chica lo ensaya en casa y le sale, pero no levanta la mano: «Seguro que hay otros mejores».",
+        "pasos": [
+         "¿Cómo lo sabe? No ha oído a los demás tocarlo.",
+         "Tiene una prueba a favor: lo ensaya y le sale.",
+         "Callarse no es humildad si se basa en algo que no ha comprobado.",
+         "Conclusión: creerse menos de lo que uno es también es un error de juicio. Lo justo sería presentarse y ver."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Término medio, esfuerzo a medias",
+        "caso": "Un chico oye lo de Aristóteles y piensa: «Entonces lo mejor es entrenar a medias: ni mucho ni poco. Y en el partido, correr solo la mitad».",
+        "pasos": [
+         "Parece que sí: «medio» suena a «mitad».",
+         "Pero Aristóteles no habla de poner la mitad de esfuerzo, sino de evitar dos defectos.",
+         "Correr con ganas en un partido no es un extremo. Los extremos serían no correr nada o lanzarse a todo sin pensar.",
+         "Conclusión: el término medio es lo **adecuado** para cada situación, no la mitad. A veces lo adecuado es darlo todo."
+        ],
+        "pregunta": "¿El término medio es hacer las cosas a medias?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Para Aristóteles, la virtud es un término medio entre dos defectos: uno por exceso y otro por falta.",
+     "La confianza justa está entre la vanidad y creerse menos de lo que uno es, y se apoya en pruebas.",
+     "El término medio no es la mitad: es lo adecuado para cada persona y situación."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (un extremo) o B (término medio): a) «Soy el mejor, no necesito ensayar». b) «Lo he practicado y me sale bastante bien; puedo mejorar el final». c) «No valgo para nada, mejor ni lo intento»."
+       },
+       {
+        "pregunta": "Una chica dice: «Para no parecer chula, siempre digo que me sale fatal, aunque me salga bien». ¿Es eso la confianza justa? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 103) ¿Confiar en uno mismo es creerse el mejor? Explícalo en una o dos frases."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que va a hacer algo (cocinar para su familia, una carrera, un torneo de ajedrez…). Escribe tres frases que podría decir: una vanidosa, una de creerse menos de lo que es y una de confianza justa."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 131,
+    "titulo": "Mi diario de logros y errores",
+    "idea": "Apuntar qué salió bien, qué falló y qué haré la próxima vez da pruebas sobre uno mismo y ayuda a no fiarse solo de la impresión.",
+    "arranque": {
+     "texto": "Llevas dos meses aprendiendo a patinar. Alguien te pregunta: «¿Has mejorado?».",
+     "pregunta": "¿Cómo lo sabrías con seguridad? ¿Te acuerdas bien de cómo patinabas el primer día?"
+    },
+    "bloques": [
+     {
+      "titulo": "Un diario con tres columnas",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Para qué sirve apuntar",
+        "texto": "La memoria falla: se nos olvidan cosas y nos quedamos con lo que más nos impresionó.",
+        "puntos": [
+         "Apuntar da **pruebas**, no solo impresiones",
+         "Permite ver el **progreso** con el tiempo",
+         "No hace falta contar nada íntimo: basta con algo que estás aprendiendo"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Las tres columnas",
+        "cabecera": [
+         "Qué salió bien",
+         "Qué falló",
+         "Qué haré la próxima vez"
+        ],
+        "filas": [
+         [
+          "Mantuve el equilibrio en la curva",
+          "Frené tarde en la bajada",
+          "Practicar la frenada diez minutos"
+         ],
+         [
+          "La masa de la pizza subió bien",
+          "Se me quemó el borde",
+          "Bajar el horno y mirar antes"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Reglas del diario",
+        "puntos": [
+         "**Concreto**: «frené tarde», no «soy un desastre»",
+         "**Justo**: apuntar también lo que sale bien",
+         "**Corto**: tres líneas bastan",
+         "Si no quieres contar nada tuyo, escribe el diario de un personaje inventado"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El diario de la guitarra",
+        "caso": "Un chico apunta cada semana cómo va con la guitarra. Al mes lee: «Semana 1: el acorde de fa no suena. Semana 4: el fa suena, pero tardo en cambiar de acorde». (Ejemplo inventado.)",
+        "pasos": [
+         "Sin el diario, quizá diría: «Sigo igual, no avanzo».",
+         "Con el diario tiene una **prueba**: hace un mes el fa no sonaba; ahora sí.",
+         "Y sabe qué le toca ahora: practicar los cambios.",
+         "Conclusión: el diario cambia una impresión por un dato y señala el siguiente paso."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · Solo lo malo",
+        "caso": "Una chica lleva un diario de sus partidos de voleibol, pero solo apunta los fallos: «Saque a la red. Recepción mala. Otro saque fuera».",
+        "pasos": [
+         "Lo que apunta puede ser verdad, pero le falta una columna.",
+         "Si solo mira los fallos, se hace una idea injusta de cómo juega: mira solo una parte de las pruebas.",
+         "También hubo buenas jugadas, y saber cuáles le dice qué mantener.",
+         "Conclusión: un diario **justo** recoge las tres cosas: lo que sale bien, lo que falla y qué hará."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Apuntar errores duele",
+        "caso": "Un chico que aprende a dibujar cómic dice: «No quiero apuntar mis errores. Si los veo escritos, me sentiré peor».",
+        "pasos": [
+         "Puede pasar, si se apuntan como insultos: «soy malísimo con las manos».",
+         "Pero un error bien apuntado es concreto y lleva un plan: «las manos me salen rígidas; copiaré tres manos de un cómic».",
+         "Y al lado van los logros. Con el tiempo, el diario enseña también lo que ha mejorado.",
+         "Conclusión: depende de cómo se apunte. Lo que hace daño es **machacarse**, no examinar los errores con calma."
+        ],
+        "pregunta": "¿Apuntar los errores hace sentirse peor?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Un diario de logros y errores da pruebas sobre lo que aprendo, no solo impresiones.",
+     "Tiene tres columnas: qué salió bien, qué falló y qué haré la próxima vez.",
+     "Apuntado de forma concreta y justa, ayuda a ver el progreso; lo que duele es machacarse."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (apunte útil para el diario) o B (no sirve): a) «Hoy me ha salido entera la entrada del solo de flauta». b) «Soy un desastre». c) «He fallado la nota alta; mañana la practico despacio»."
+       },
+       {
+        "pregunta": "Una chica lleva un mes con un diario de sus partidas de ajedrez. Al leerlo ve que en casi todas pierde piezas por mover deprisa. Dice: «El diario no sirve, solo me dice cosas malas». ¿Tiene razón? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 110) ¿Cuáles son los tres pasos de la autocrítica sana?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Escribe tres días del diario de un personaje inventado que aprende algo (hacer malabares, una tortilla, un truco de skate…). Cada día, con las tres columnas. Que se vea un progreso."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 132,
+    "titulo": "Confianza y autocrítica, juntas",
+    "idea": "Confianza y autocrítica no se oponen: las dos se apoyan en pruebas y razones, y juntas ayudan a mejorar sin hundirse ni creerse más.",
+    "arranque": {
+     "texto": "Una chica dice: «O confío en mí, o soy autocrítica. Las dos cosas a la vez no pueden ser».",
+     "pregunta": "¿Tiene razón? ¿Se puede confiar en uno mismo y a la vez ver los propios fallos?"
+    },
+    "bloques": [
+     {
+      "titulo": "Lo que hemos visto",
+      "diapositivas": [
+       {
+        "tipo": "tabla",
+        "titulo": "Diez temas en una tabla",
+        "cabecera": [
+         "Tema",
+         "Idea clave"
+        ],
+        "filas": [
+         [
+          "Confiar en mí",
+          "No es creerse el mejor: sale de hacer cosas y comprobar"
+         ],
+         [
+          "Equivocarse",
+          "Un error es una pista sobre qué cambiar"
+         ],
+         [
+          "La autocrítica",
+          "Examinar lo que hago con razones, sin machacarme"
+         ],
+         [
+          "Compararse",
+          "Sirve para aprender, si no comparo mis fallos con lo mejor de otros"
+         ],
+         [
+          "Lo que dicen de mí",
+          "¿Quién me lo dice, qué sabe y qué busca?"
+         ],
+         [
+          "Conocerme",
+          "Puntos fuertes y débiles, con pruebas"
+         ],
+         [
+          "Decir lo que pienso",
+          "Ni pasivo ni agresivo: asertivo"
+         ],
+         [
+          "Cambiar de opinión",
+          "Cambiar con razones es pensar mejor"
+         ],
+         [
+          "Nervios y presión",
+          "Los nervios avisan; el resultado no lo es todo"
+         ],
+         [
+          "La confianza justa",
+          "Ni chulo ni apocado: un término medio"
+         ]
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Dos ideas que se ayudan",
+        "izq": {
+         "titulo": "**Confianza**",
+         "puntos": [
+          "«Puedo hacerlo»",
+          "Se apoya en lo que ya he hecho",
+          "Sin autocrítica, se vuelve chulería"
+         ]
+        },
+        "der": {
+         "titulo": "**Autocrítica**",
+         "puntos": [
+          "«Puedo hacerlo mejor»",
+          "Se apoya en lo que falla en concreto",
+          "Sin confianza, se vuelve machacarse"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Las preguntas de siempre",
+        "texto": "Sirven para lo que pienso de mí y para lo que me dicen:",
+        "puntos": [
+         "¿Qué **pruebas** tengo?",
+         "¿Son bastantes casos o estoy generalizando?",
+         "¿Quién me lo dice, qué sabe de esto y qué busca?",
+         "¿Qué haré la próxima vez?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El concurso de fotografía",
+        "caso": "Un chico manda tres fotos a un concurso del ayuntamiento y no gana. Un amigo le dice: «Tus fotos eran las mejores; el jurado no tiene ni idea». (Ejemplo inventado.)",
+        "pasos": [
+         "¿Quién se lo dice y qué busca? Un amigo que quiere animarle: buena intención, pero no es un juicio experto.",
+         "Perder no prueba que sus fotos sean malas, ni el halago prueba que sean las mejores.",
+         "Puede mirar las fotos ganadoras y preguntarse qué tienen: la luz, el encuadre, la idea.",
+         "Conclusión: **confianza** para seguir y **autocrítica** para aprender, las dos a la vez."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El cambio de puesto",
+        "caso": "Una chica juega de portera en balonmano. La entrenadora le propone probar de extremo. Ella piensa: «Si me cambia, es que soy mala portera».",
+        "pasos": [
+         "Saca una conclusión sin pruebas: puede haber otras razones.",
+         "Puede preguntar a la entrenadora: sabe de balonmano y busca que el equipo juegue bien.",
+         "Si la razón es un fallo concreto, sabrá qué mejorar; si es otra, se habrá preocupado sin motivo.",
+         "Conclusión: antes de juzgarme, busco **razones** y pregunto a quien sabe."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "Solo confiar o solo criticarse",
+        "caso": "Un chico prepara una presentación sobre dinosaurios y piensa: «Para tener confianza, no voy a mirar los fallos». Una chica prepara la suya y piensa: «Buscaré fallos hasta que no quede ninguno; así estaré segura».",
+        "pasos": [
+         "Parece que hay que elegir uno de los dos caminos.",
+         "Él confía sin pruebas: si no mira los fallos, no puede arreglarlos. Ella se critica sin fin: nunca habrá cero fallos y nunca se sentirá lista.",
+         "Lo justo es mezclar: repasar, arreglar dos o tres cosas concretas y fiarse de lo que ya está bien.",
+         "Conclusión: es un falso **dilema**. La confianza justa necesita autocrítica, y la autocrítica sana necesita confianza."
+        ],
+        "pregunta": "¿Quién lo hace bien: el que solo confía o la que solo se critica?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Confianza y autocrítica no se oponen: las dos se apoyan en pruebas y razones.",
+     "Sin autocrítica, la confianza se vuelve chulería; sin confianza, la autocrítica se vuelve machacarse.",
+     "Ante lo que pienso de mí y lo que me dicen: ¿qué pruebas hay, quién lo dice y qué haré la próxima vez?"
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (confianza con autocrítica) o B (se va a un extremo): a) «Casi todo me ha salido bien; el final lo tengo que ensayar más». b) «Ni lo repaso, seguro que está perfecto». c) «Hasta que no esté perfecto no se lo enseño a nadie»."
+       },
+       {
+        "pregunta": "Un chico queda tercero en una carrera de orientación. Dice: «Corro bien, pero me he perdido dos veces con el mapa; la próxima vez practico antes con un mapa». ¿Es una buena forma de pensar? Explica por qué (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 115) ¿Qué tres preguntas conviene hacerse ante lo que dicen de ti?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un personaje que prepara algo (un concierto, una receta para una fiesta, un vídeo…). Escribe lo que piensa en tres momentos: antes (con nervios), después (con el resultado) y al apuntarlo en su diario. Que se vean la confianza justa y la autocrítica sana."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unidad": 35,
+  "titulo": "Manipular con los sentimientos",
+  "trimestre": "Ampliación · Convivir y cuidar",
+  "sesiones": [
+   {
+    "n": 133,
+    "titulo": "Palabras de terapia usadas como arma",
+    "idea": "Palabras de la psicología como «límites», «tóxico», «narcisista» o «gaslighting» sirven para cuidarse; usadas como arma sirven para ganar una discusión, hacer callar al otro o controlarlo. Un límite sano dice qué haré yo; un «límite» que controla dice qué no puede hacer el otro.",
+    "arranque": {
+     "texto": "En redes se oyen mucho palabras como «tóxico», «narcisista» o «poner límites». A veces, en una discusión, alguien suelta: «Eso es tóxico», y la otra persona se queda sin saber qué contestar.",
+     "pregunta": "¿Esas palabras sirven para entenderse mejor o para ganar la discusión? ¿De qué depende?"
+    },
+    "bloques": [
+     {
+      "titulo": "Cuidarse o controlar",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Lenguaje terapéutico usado como arma",
+        "texto": "Es usar palabras de la psicología para ganar una discusión, hacer callar al otro o controlarlo. En inglés lo llaman «weaponized therapy speak».",
+        "puntos": [
+         "Palabras como «límites», «tóxico», «narcisista» o «gaslighting» vienen de la psicología",
+         "Bien usadas, sirven para **cuidarse** y entenderse",
+         "Usadas como arma, sirven para **no contestar** o para mandar",
+         "Poner límites o decir «esto me hace daño» es legítimo: lo que se examina es **para qué** se usa la palabra"
+        ]
+       },
+       {
+        "tipo": "tabla",
+        "titulo": "Límite sano y control disfrazado",
+        "cabecera": [
+         "Límite sano",
+         "Control disfrazado"
+        ],
+        "filas": [
+         [
+          "«Si me gritas, me voy de la conversación»",
+          "«No quiero que hables con nadie más que conmigo»"
+         ],
+         [
+          "«Hoy no me apetece prestar mis cascos»",
+          "«No puedes prestarle nada a nadie más»"
+         ],
+         [
+          "Dice lo que haré **yo**",
+          "Dice lo que no puede hacer **el otro**"
+         ],
+         [
+          "Me cuida a mí",
+          "Controla a otra persona"
+         ]
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Tres preguntas antes de juzgar",
+        "texto": "Y siempre: ¿qué busca quien lo dice? Sin dar por hecho que busca algo malo.",
+        "puntos": [
+         "¿Habla de lo que hará él o de lo que tiene que hacer **el otro**?",
+         "¿La palabra sirve para cuidarse o para **no contestar**?",
+         "¿Qué dicen los **hechos**?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Un caso que se hizo famoso",
+        "caso": "En julio de 2023, la expareja del actor Jonah Hill publicó en redes capturas de mensajes antiguos de él. En ellos, con la palabra «límites», él le pedía que no hiciera surf con hombres ni publicara fotos en bañador si quería seguir con él.",
+        "pasos": [
+         "Es la versión que publicó **una de las dos partes**: no lo sabemos todo.",
+         "Lo que se discute no es juzgar a la persona, sino **el uso de la palabra**.",
+         "Esos «límites» no hablan de lo que hará él, sino de lo que ella no puede hacer.",
+         "Muchos psicólogos y medios lo pusieron como ejemplo de lenguaje terapéutico usado para controlar.",
+         "Conclusión: llamar «límite» a una orden no la convierte en límite."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · «Eres tóxica»",
+        "caso": "Una chica le recuerda a un chico que lleva un mes sin devolverle un libro. Él contesta: «Eres tóxica, me estás atacando y necesito proteger mi paz».",
+        "pasos": [
+         "¿Le ha atacado? No: le recuerda un **hecho**.",
+         "La etiqueta «tóxica» sirve para no contestar a lo del libro.",
+         "Lo justo sería devolver el libro o explicar por qué aún no puede.",
+         "Conclusión: aquí la palabra se usa como arma, para callar a la otra persona."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Ha dicho “límites”: seguro que manipula»",
+        "caso": "Una chica le dice a su amiga: «Hoy necesito estar sola, no me apetece quedar; mañana hablamos».",
+        "pasos": [
+         "Parece que sí: usa justo ese tipo de lenguaje.",
+         "Pero habla de lo que hará **ella**: quedarse sola hoy.",
+         "No controla a nadie: no le dice a su amiga qué puede o no puede hacer, y propone hablar mañana.",
+         "Conclusión: no manipula. La palabra no basta para juzgar; se mira para qué se usa."
+        ],
+        "pregunta": "Habla de lo que necesita y pone un límite. ¿Manipula?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Palabras de la psicología como «límites» o «tóxico» sirven para cuidarse, pero también se pueden usar como arma.",
+     "Un límite sano dice qué haré yo; un «límite» que controla dice qué no puede hacer el otro.",
+     "Para juzgar no basta la palabra: se mira para qué se usa y qué dicen los hechos."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (límite sano) o B (control disfrazado): a) «Si te ríes de mí, me voy del grupo de la partida». b) «No quiero que juegues en línea con nadie más que conmigo». c) «Esta tarde no puedo ayudarte; tengo entrenamiento»."
+       },
+       {
+        "pregunta": "Un chico le pide a una compañera que le devuelva el cargador que le prestó. Ella contesta: «Qué narcisista eres, solo piensas en ti». Explica si usa bien la palabra o la usa como arma (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 32) ¿Qué diferencia hay entre la crítica constructiva y la crítica destructiva? ¿A cuál se parece «eres tóxica» cuando se usa para no contestar?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa un caso con dos personajes (un partido, una partida o un trabajo de clase) en el que alguien diga la palabra «límite» dos veces: una vez como límite sano y otra como control disfrazado. Explica la diferencia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 134,
+    "titulo": "Chantaje emocional",
+    "idea": "Chantaje emocional es conseguir algo de otra persona usando su miedo, su sentido de la obligación o su culpa, en vez de razones.",
+    "arranque": {
+     "texto": "Dos amigos quieren ver películas distintas. Uno dice: «Vale, pon la tuya… Después de todo lo que he hecho por ti…».",
+     "pregunta": "¿Ha dado alguna razón para ver su película? ¿Qué ha usado en su lugar?"
+    },
+    "bloques": [
+     {
+      "titulo": "Palancas en vez de razones",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Chantaje emocional",
+        "texto": "Es conseguir algo de otra persona usando su miedo, su sentido de la obligación o su culpa, en vez de dar razones.",
+        "puntos": [
+         "La psicóloga Susan Forward lo describió en 1997 con esas tres palabras: miedo, obligación y culpa",
+         "Suele tener forma de **condición**: «si no…, entonces…»",
+         "Pedir algo, decir lo que sientes o poner un límite **no es** chantaje"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Decir lo que siento o hacer chantaje",
+        "izq": {
+         "titulo": "Decir lo que siento",
+         "puntos": [
+          "«Me da pena que no vengas»",
+          "No pone condiciones",
+          "El otro sigue **libre** para decidir"
+         ]
+        },
+        "der": {
+         "titulo": "Chantaje",
+         "puntos": [
+          "«Si no vienes, es que no eres mi amigo»",
+          "Pone una condición o una **amenaza**",
+          "Busca que el otro ceda por miedo o por culpa"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Las tres palancas",
+        "texto": "Sin presuponer mala fe, pregúntate: ¿qué busca quien lo dice? ¿Da razones o aprieta una palanca?",
+        "puntos": [
+         "**Miedo**: «Si no me eliges para tu equipo, no te vuelvo a hablar»",
+         "**Obligación**: «Los amigos de verdad siempre dicen que sí»",
+         "**Culpa**: «Con todo lo que he hecho por ti, y ahora no me dejas el cargador»",
+         "Si algo así te pasa a ti y te hace daño, cuéntaselo a un adulto de confianza (familia, tutoría, orientación)."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · Los deberes",
+        "caso": "Un chico le dice a un compañero: «Si no me dejas copiar los deberes, es que no eres mi amigo».",
+        "pasos": [
+         "Pide algo: copiar los deberes.",
+         "No da razones: pone una **condición** («si no…, entonces no eres mi amigo»).",
+         "La palanca es la obligación: un buen amigo «tendría que» ceder.",
+         "Pero la amistad no obliga a hacer algo que no está bien. Decir que no es legítimo.",
+         "Conclusión: es chantaje emocional. Usa la amistad como palanca en vez de razones."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El cumpleaños",
+        "caso": "Una chica está invitada al cumpleaños de otra compañera. Su amigo le dice: «Si te vas al cumpleaños de otra, me quedaré solo todo el día y será culpa tuya».",
+        "pasos": [
+         "Puede que de verdad se sienta solo. Decir «me da pena quedarme solo» sería legítimo.",
+         "Pero añade una condición y una acusación: «será **culpa tuya**».",
+         "La palanca es la culpa: carga a su amiga con lo que él siente.",
+         "¿Qué busca? Quizá solo no quedarse solo. Hay otras salidas: decirlo sin culpar, quedar otro día, buscar otro plan.",
+         "Conclusión: es chantaje emocional. Lo que siente es legítimo; usarlo para que ella no vaya, no."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Me da pena que no vengas»",
+        "caso": "Un chico le dice a su amiga: «Me da pena que no vengas al partido, me hacía ilusión». Y no pide nada más.",
+        "pasos": [
+         "Parece que sí: habla de sus sentimientos y ella puede sentirse un poco mal.",
+         "Pero no pone ninguna condición ni amenaza: no hay «si no…, entonces…».",
+         "No la culpa de nada, y ella sigue libre para decidir.",
+         "Conclusión: no es chantaje. Expresar un sentimiento no es chantaje; el chantaje pone una condición o una amenaza."
+        ],
+        "pregunta": "Habla de pena y de ilusión. ¿Es chantaje emocional?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "Chantaje emocional es conseguir algo usando el miedo, la obligación o la culpa del otro, en vez de razones.",
+     "Suele tener forma de condición o amenaza: «si no…, entonces…».",
+     "Decir lo que sientes, pedir algo o poner un límite no es chantaje."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (decir lo que siento) o B (chantaje emocional): a) «Si no me pasas el balón, no te invito a mi cumpleaños». b) «Me ha sentado mal que no me esperaras a la salida». c) «Un amigo de verdad me dejaría su contraseña del juego»."
+       },
+       {
+        "pregunta": "Una chica le dice a su amigo: «Si no te apuntas conmigo a teatro, me apunto sola y lo voy a pasar fatal, y será por tu culpa». Explica si es chantaje emocional y qué palanca usa (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 27) Un anuncio dice: «Si no compras esta alarma, entrarán en tu casa esta noche». ¿Qué emoción usa? ¿Qué pregunta harías?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa una frase de chantaje emocional entre dos amigos de un equipo de baloncesto. Después, reescríbela para que diga lo mismo que siente el personaje, pero sin chantaje."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 135,
+    "titulo": "Dar pena en vez de razones (ad misericordiam)",
+    "idea": "La falacia ad misericordiam intenta convencer dando pena en lugar de dar razones que vengan a cuento. La compasión es buena; la falacia es usarla para decidir algo que no depende de ella.",
+    "arranque": {
+     "texto": "Queda un trozo de pizza. Un chico dice: «Dádmelo a mí, que he tenido un día horrible». Otro dice: «Yo no he comido nada desde el desayuno».",
+     "pregunta": "¿Cuál de las dos frases es una razón para quedarse la pizza? ¿Por qué?"
+    },
+    "bloques": [
+     {
+      "titulo": "La pena, ¿viene a cuento?",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Ad misericordiam",
+        "texto": "Es una falacia que intenta convencer dando pena, en lugar de dar razones que vengan a cuento. En latín significa «a la compasión».",
+        "puntos": [
+         "La **compasión** es buena: ayudar a quien lo pasa mal está bien",
+         "La falacia es usar la pena para decidir algo que **no depende** de ella",
+         "Es una forma de apelar a las emociones: aquí la emoción es la **pena**"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Razón o falacia",
+        "izq": {
+         "titulo": "La pena es una razón",
+         "puntos": [
+          "El sufrimiento **importa** para lo que se decide",
+          "«Me he hecho daño: necesito ayuda»",
+          "La pena señala un hecho"
+         ]
+        },
+        "der": {
+         "titulo": "La pena es una falacia",
+         "puntos": [
+          "El sufrimiento **no cambia** lo que se decide",
+          "«No me pites la falta, que hoy estoy triste»",
+          "La pena ocupa el sitio de las razones"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Preguntas para pensar",
+        "puntos": [
+         "¿Qué se está **decidiendo**?",
+         "¿La pena cambia algo de eso? ¿Qué dicen los **hechos**?",
+         "¿Qué busca quien lo dice? Quizá solo está triste y lo cuenta: eso es **legítimo**"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · La tarjeta",
+        "caso": "Un chico hace una falta en un partido. Le dice al árbitro: «No me saques tarjeta, que hoy ha venido mi abuela a verme».",
+        "pasos": [
+         "Se decide si la falta merece **tarjeta**.",
+         "Que haya venido su abuela no cambia lo que ha pasado en el campo.",
+         "Es normal que le dé pena; lo que falla es usarlo para librarse de la tarjeta.",
+         "Conclusión: es ad misericordiam. La pena no dice nada sobre la falta."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El concurso de dibujos",
+        "caso": "En un concurso de dibujos, una chica dice: «Tenéis que votar el mío: me he pasado toda la noche sin dormir».",
+        "pasos": [
+         "Se decide qué dibujo es el **mejor**.",
+         "El esfuerzo merece respeto, pero no dice si el dibujo es el mejor.",
+         "Otro dibujo puede ser mejor aunque se hiciera en una hora.",
+         "Conclusión: es ad misericordiam. Da pena en lugar de razones sobre el dibujo."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Ayúdame, me he torcido el tobillo»",
+        "caso": "En una excursión, un chico le dice a una compañera: «Ayúdame, me he torcido el tobillo y no puedo andar».",
+        "pasos": [
+         "Parece que sí: intenta convencer con algo que da pena.",
+         "Pero lo que se decide es si necesita **ayuda**.",
+         "Y la pena viene de un hecho que importa para eso: no puede andar.",
+         "Conclusión: no es falacia. La pena es una razón cuando el sufrimiento importa para lo que se decide."
+        ],
+        "pregunta": "Lo que dice da pena y busca que ella haga algo. ¿Es la falacia ad misericordiam?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "La falacia ad misericordiam intenta convencer dando pena en vez de razones que vengan a cuento.",
+     "La compasión es buena; la falacia es usarla para decidir algo que no depende de ella.",
+     "Si el sufrimiento importa para lo que se decide, la pena es una razón y no hay falacia."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (la pena es una razón) o B (falacia ad misericordiam): a) «Elegidme capitán, que llevo una semana muy mala». b) «Dejadme sentarme, que me mareo». c) «Dame un punto más en el juego, que me he enfadado»."
+       },
+       {
+        "pregunta": "En una carrera de patinetes, un chico llega el último y pide: «Dadme la medalla a mí, que me he caído dos veces y me duele la rodilla». Explica si es ad misericordiam (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 133) ¿En qué se diferencia un límite sano de un «límite» que controla?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa dos frases sobre un concurso de cocina: en una, la pena es una razón que viene a cuento; en la otra, es la falacia ad misericordiam. Explica la diferencia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 136,
+    "titulo": "Victimismo",
+    "idea": "El victimismo es presentarse como víctima para no asumir la responsabilidad o para conseguir algo. No es lo mismo que ser víctima: quien sufre de verdad y lo cuenta no es victimista.",
+    "arranque": {
+     "texto": "Un equipo pierde un partido de baloncesto. Una jugadora dice: «Hemos fallado muchos tiros libres». Otra dice: «Es que todos están siempre contra nosotras».",
+     "pregunta": "¿Cuál de las dos ayuda más a mejorar? ¿Por qué?"
+    },
+    "bloques": [
+     {
+      "titulo": "Ser víctima o hacerse la víctima",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "Victimismo",
+        "texto": "Es presentarse como víctima para no asumir la responsabilidad o para conseguir algo.",
+        "puntos": [
+         "No es lo mismo que **ser** víctima",
+         "Quien sufre de verdad y lo cuenta **no es** victimista",
+         "Lo que se examina es el **uso**: si la queja sirve para no responder o para ganar"
+        ]
+       },
+       {
+        "tipo": "contraste",
+        "titulo": "Ser víctima o victimismo",
+        "izq": {
+         "titulo": "Ser víctima",
+         "puntos": [
+          "Le ha pasado algo de verdad: los hechos lo muestran",
+          "Quejarse y pedir ayuda es **legítimo**",
+          "La queja sirve para arreglar algo"
+         ]
+        },
+        "der": {
+         "titulo": "Victimismo",
+         "puntos": [
+          "Los hechos no lo muestran, o dicen otra cosa",
+          "La queja cambia de tema: de lo que hizo a su **pena**",
+          "Sirve para no responder o para conseguir algo"
+         ]
+        }
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Tres preguntas",
+        "texto": "Antes de juzgar: ¿qué busca quien lo dice? Quizá solo necesita ayuda.",
+        "puntos": [
+         "¿Qué dicen los **hechos**?",
+         "¿La queja sirve para arreglar algo o para **no responder**?",
+         "¿Qué consigue quien se queja?"
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · «El juego está trucado»",
+        "caso": "Un chico pierde todas las partidas de un videojuego y dice: «El juego está trucado contra mí, todos van a por mí». Y no practica.",
+        "pasos": [
+         "¿Qué dicen los **hechos**? Pierde partidas; no hay ninguna prueba de que el juego vaya contra él.",
+         "«Todos van a por mí» lo deja fuera de toda responsabilidad.",
+         "Así no mira qué puede cambiar: practicar, ver cómo juegan otros.",
+         "Frustrarse al perder es normal, y decirlo es legítimo.",
+         "Conclusión: es victimismo. Se presenta como víctima para no asumir su parte."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · El ensayo",
+        "caso": "Alguien llega tarde al ensayo de la obra de teatro. Cuando se lo dicen, contesta: «Claro, siempre soy yo el malo, nadie me entiende». Y la conversación pasa a su pena y no a la hora.",
+        "pasos": [
+         "El hecho es sencillo: ha llegado **tarde**.",
+         "Nadie ha dicho que sea «el malo»: le han recordado la hora.",
+         "La queja cambia de tema: de la hora a cómo se siente.",
+         "Lo justo: «Perdón, he llegado tarde; mañana salgo antes». Y si le pasa algo, puede contarlo.",
+         "Conclusión: es victimismo. La queja sirve para no responder."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Se queja mucho, así que es victimismo»",
+        "caso": "Una chica cuenta varias veces que le han roto la bici y que nadie lo arregla. Un compañero dice: «Ya está otra vez quejándose: es una victimista».",
+        "pasos": [
+         "Parece que sí: repite la queja una y otra vez.",
+         "Pero ¿qué dicen los **hechos**? La bici está rota de verdad y sigue sin arreglarse.",
+         "Su queja sirve para arreglar algo, no para esquivar nada.",
+         "Conclusión: quejarse de algo que pasa de verdad no es victimismo. Se miran los hechos, no cuánto se queja alguien."
+        ],
+        "pregunta": "Se queja muchas veces. ¿Es victimismo?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "El victimismo es presentarse como víctima para no asumir la responsabilidad o para conseguir algo.",
+     "Ser víctima no es victimismo: quien sufre de verdad y lo cuenta hace bien en quejarse y pedir ayuda.",
+     "Para distinguirlos se miran los hechos y para qué sirve la queja, no cuánto se queja alguien."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe A (queja legítima) o B (victimismo): a) «Me han quitado el sitio en la fila y quiero que me lo devuelvan». b) «Me dices que he dejado la pelota fuera; claro, la culpa siempre es mía, pobre de mí». c) «La fuente del patio lleva una semana rota y nadie la arregla»."
+       },
+       {
+        "pregunta": "Una chica no ha traído su parte del mural. Cuando se lo recuerdan, dice: «Siempre os metéis conmigo, nadie me valora». Explica si es victimismo (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 134) ¿Cuáles son las tres palancas del chantaje emocional?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa dos personajes de un equipo de natación que se quejan del entrenamiento: uno con una queja legítima y otro con victimismo. Explica con qué preguntas los distingues."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 137,
+    "titulo": "DARVO: negar, atacar y darle la vuelta",
+    "idea": "DARVO son las iniciales en inglés de una reacción descrita por la psicóloga Jennifer Freyd (1997): cuando alguien es acusado, niega, ataca a quien le acusa y se presenta como la víctima, convirtiendo a la víctima en culpable.",
+    "arranque": {
+     "texto": "Una chica le dice a un compañero: «Te has comido mi bocadillo». Él responde: «Yo no he sido. Tú siempre acusando, qué pesada. Ahora me siento fatal».",
+     "pregunta": "¿Ha contestado a lo del bocadillo? ¿De qué se está hablando ahora?"
+    },
+    "bloques": [
+     {
+      "titulo": "Darle la vuelta a la acusación",
+      "diapositivas": [
+       {
+        "tipo": "concepto",
+        "titulo": "DARVO",
+        "texto": "Son las iniciales en inglés de una reacción descrita por la psicóloga Jennifer Freyd en 1997: negar (deny), atacar (attack) e invertir víctima y culpable (reverse victim and offender).",
+        "puntos": [
+         "Quien es acusado **niega**, **ataca** a quien le acusa y se presenta como la **víctima**",
+         "Así, la víctima acaba pareciendo la culpable",
+         "Negar algo que no has hecho es legítimo: DARVO es la secuencia entera"
+        ]
+       },
+       {
+        "tipo": "lista",
+        "titulo": "Los tres pasos",
+        "texto": "Ejemplo: alguien ha roto el mando de la consola de un amigo.",
+        "puntos": [
+         "**Negar**: «Yo no lo he roto»",
+         "**Atacar**: «Tú siempre echándome la culpa de todo»",
+         "**Invertir** víctima y culpable: «Me estás haciendo sentir fatal; aquí el que sufre soy yo»",
+         "¿Qué busca quien lo dice? Puede que solo esté nervioso; por eso se miran las pruebas",
+         "Si algo así te pasa a ti y te hace daño, cuéntaselo a un adulto de confianza (familia, tutoría, orientación)."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Casos resueltos",
+      "diapositivas": [
+       {
+        "tipo": "caso",
+        "titulo": "Caso 1 · El archivo borrado",
+        "caso": "En un trabajo en grupo, una chica le dice a un compañero que ha borrado sin querer el archivo de todos. Él contesta: «Yo no he sido. Tú siempre buscando culpables, eres una pesada. Encima me acusas a mí, el que más trabaja: me estás haciendo sentir fatal».",
+        "pasos": [
+         "**Negar**: «Yo no he sido».",
+         "**Atacar**: «Tú siempre buscando culpables, eres una pesada».",
+         "**Invertir**: «me estás haciendo sentir fatal»; ahora la víctima parece él.",
+         "Ella no le ha insultado: ha dicho «sin querer». ¿Qué dicen los hechos? Quizá el historial del archivo muestre quién lo borró.",
+         "Conclusión: están los tres pasos. La conversación pasa del archivo a cómo se siente él."
+        ]
+       },
+       {
+        "tipo": "caso",
+        "titulo": "Caso 2 · La falta",
+        "caso": "Un jugador hace una falta clara y el árbitro la pita. Él dice: «No le he tocado. El árbitro está comprado. ¡A mí sí que me han dado una patada y nadie dice nada!».",
+        "pasos": [
+         "**Negar**: «No le he tocado».",
+         "**Atacar**: «El árbitro está comprado».",
+         "**Invertir**: «¡A mí sí que me han dado una patada!»; ahora el que sufre es él.",
+         "La falta es clara y él no da ninguna prueba de lo que dice.",
+         "Conclusión: es DARVO. Niega, ataca y se pone de víctima en vez de aceptar la falta."
+        ]
+       },
+       {
+        "tipo": "trampa",
+        "titulo": "«Niega la acusación, así que es DARVO»",
+        "caso": "Alguien acusa a una chica de haberle cogido el estuche. Ella, que no ha sido, dice: «No he sido yo; mira, lo tienes en la mochila».",
+        "pasos": [
+         "Parece que sí: lo primero que hace es **negar**.",
+         "Pero no ataca a nadie ni se presenta como víctima.",
+         "Y da una prueba: el estuche está en la mochila de quien la acusa.",
+         "Conclusión: negar algo falso con pruebas no es DARVO. DARVO no es negar, es la secuencia que ataca y da la vuelta; y siempre se miran las pruebas."
+        ],
+        "pregunta": "Ha negado la acusación. ¿Es DARVO?"
+       }
+      ]
+     }
+    ],
+    "resumen": [
+     "DARVO (Jennifer Freyd, 1997) es negar, atacar a quien acusa y presentarse como víctima, para convertir a la víctima en culpable.",
+     "Negar algo que no has hecho es legítimo: DARVO es la secuencia entera, no solo negar.",
+     "Siempre se miran las pruebas; y si algo así te pasa y te hace daño, cuéntaselo a un adulto de confianza."
+    ],
+    "hoja": [
+     {
+      "nombre": "Peldaño 1 · Todos",
+      "puntos": 6,
+      "items": [
+       {
+        "pregunta": "Escribe N (negar), A (atacar) o I (invertir víctima y culpable): a) «Yo no he roto tu lápiz». b) «Eres una exagerada, siempre montando dramas». c) «Encima de acusarme, el que lo está pasando mal soy yo»."
+       },
+       {
+        "pregunta": "Un chico le dice a otro que le ha rayado un videojuego. El otro contesta: «No lo he tocado. Mira, la raya ya estaba en la foto que subiste ayer». Una compañera dice: «Ha negado: eso es DARVO». Explica si tiene razón (empieza: «Creo que… porque…»)."
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 2 · Repaso",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "(Repaso de la sesión 135) ¿Cuándo es la pena una razón y cuándo es la falacia ad misericordiam?"
+       }
+      ]
+     },
+     {
+      "nombre": "Peldaño 3 · Reto",
+      "puntos": 2,
+      "items": [
+       {
+        "pregunta": "Inventa una escena en un partido de balonmano en la que alguien responde a una acusación con los tres pasos de DARVO. Después escribe cómo podría haber respondido sin DARVO."
+       }
+      ]
+     }
+    ]
    }
   ]
  }

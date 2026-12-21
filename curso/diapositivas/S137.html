@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DARVO：否认、攻击、倒打一耙</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>批判性思维</b> · 利用感情来操纵别人</div><div class="guino">🙃</div><h1>DARVO：否认、攻击、倒打一耙</h1><div class="idea">DARVO 是一种反应的英文首字母缩写，由心理学家詹妮弗·弗雷德（Jennifer Freyd）在 1997 年描述：一个人被指责时，会否认、攻击指责他的人，并把自己说成受害者，结果让真正的受害者变成了犯错的一方。</div><div class="foot"><span>批判性思维 · 初中二年级</span><span>1/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>在你的练习单上写出缺少的词</h2><ol class="recupera"><li>判断时要看 ______，而不是看一个人抱怨得多不多。</li><li>抱怨和求助是 ______ 的。</li><li>倾听不是______：相信自己理由的人，不会害怕别人的理由。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>2/13</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>用另一种颜色订正</h2><ol class="recupera"><li>判断时要看 <strong>事实</strong>，而不是看一个人抱怨得多不多。</li><li>抱怨和求助是 <strong>正当</strong> 的。</li><li>倾听不是<strong>不自信</strong>：相信自己理由的人，不会害怕别人的理由。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>3/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开场</b></div><div class="quote">一个女孩对一个男同学说：“你吃了我的三明治。”他回答：“不是我。你总是在指责别人，真烦人。现在我心里难受死了。”</div><p class="q">他回答了三明治的事吗？现在大家在谈什么？</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>4/13</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>把指责反过来</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>5/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>把指责反过来</b></div><h2>DARVO</h2><div class="def">这是心理学家詹妮弗·弗雷德在 1997 年描述的一种反应的英文首字母缩写：否认（deny）、攻击（attack）、颠倒受害者和犯错者（reverse victim and offender）。</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>被指责的人<strong>否认</strong>，<strong>攻击</strong>指责他的人，并把自己说成<strong>受害者</strong></div><div>这样一来，受害者最后反而像是犯错的人</div><div>否认你没做过的事是正当的：DARVO 指的是整套步骤</div></div><div class="foot"><span>批判性思维 · 初中二年级</span><span>6/13</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>把指责反过来</b></div><h2>三个步骤</h2><p>例子：有人弄坏了朋友的游戏机手柄。</p><ul><li><strong>否认</strong>：“不是我弄坏的”</li><li><strong>攻击</strong>：“你总是什么事都怪我”</li><li><strong>颠倒</strong>受害者和犯错者：“你让我难受死了；这里受委屈的是我”</li><li>说这话的人想得到什么？他可能只是紧张；所以要看证据</li><li>如果你遇到这样的事并且受到了伤害，就告诉一个信任的大人（家人、班主任、学校的心理辅导老师）。</li></ul><div class="foot"><span>批判性思维 · 初中二年级</span><span>7/13</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>已解决的案例</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>8/13</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 1 · 被删掉的文件</h2><div class="caso">在一次小组作业中，一个女孩对一个男同学说，他不小心把大家的文件删掉了。他回答：“不是我。你总是在找人背锅，真烦人。而且你还来指责我这个干活最多的人：你让我难受死了。”</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag"><strong>否认</strong>：“不是我。”</li><li class="frag"><strong>攻击</strong>：“你总是在找人背锅，真烦人。”</li><li class="frag"><strong>颠倒</strong>：“你让我难受死了”；现在看起来受害者成了他。</li><li class="frag">她没有骂他：她说的是“不小心”。事实是怎样的？也许文件的历史记录能显示是谁删的。</li><li class="frag">结论：三个步骤都有。话题从文件转到了他的感受。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>9/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 2 · 犯规</h2><div class="caso">一个球员明显犯了规，裁判吹了哨。他说：“我根本没碰到他。裁判被收买了。刚才有人踢了我一脚，怎么没人说！”</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag"><strong>否认</strong>：“我根本没碰到他。”</li><li class="frag"><strong>攻击</strong>：“裁判被收买了。”</li><li class="frag"><strong>颠倒</strong>：“刚才有人踢了我一脚！”；现在受委屈的成了他。</li><li class="frag">犯规很明显，而他说的话没有任何证据。</li><li class="frag">结论：这是 DARVO。他否认、攻击，把自己说成受害者，而不是承认犯规。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>10/13</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>陷阱案例</b> · 已解决的案例</div><h2>⚠ “她否认了指责，所以是 DARVO”</h2><div class="caso">有人指责一个女孩拿了他的文具盒。她没有拿，她说：“不是我；你看，它就在你的书包里。”</div><p class="q">她否认了指责。这是 DARVO 吗？</p><ol class="pasos"><li class="frag">看起来像是：她做的第一件事就是<strong>否认</strong>。</li><li class="frag">但她没有攻击任何人，也没有把自己说成受害者。</li><li class="frag">而且她给出了证据：文具盒就在指责她的人的书包里。</li><li class="frag">结论：用证据否认一件不真实的事，不是 DARVO。DARVO 不是否认，而是先攻击、再倒打一耙的整套步骤；而且总要看证据。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>11/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>三句话总结今天的内容</b></div><h2>先自己写，不看笔记</h2><ol class="resumen"><li class="frag">DARVO（詹妮弗·弗雷德，1997）就是否认、攻击指责的人、把自己说成受害者，让真正的受害者变成犯错的一方。</li><li class="frag">否认你没做过的事是正当的：DARVO 是整套步骤，不只是否认。</li><li class="frag">总要看证据；如果你遇到这样的事并且受到了伤害，就告诉一个信任的大人。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>12/13</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>现在做今天的练习单</b></div><h2>20 分钟 · 独立完成 · 保持安静</h2><div class="pel"><div><b>台阶1 · 人人都做</b><span>6 分 · 2 道题</span></div><div><b>台阶2 · 复习</b><span>2 分 · 1 道题</span></div><div><b>台阶3 · 挑战</b><span>2 分 · 1 道题</span></div></div><p class="q pasadas"><b>第一遍：</b>不看笔记，用圆珠笔写。<b>第二遍：</b>看笔记，用另一种颜色订正或补充。在每个答案旁边标出<b>确定</b>或<b>不确定</b>。</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>13/13</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+ else if(e.key==='n'||e.key==='N'){const n=document.getElementById('notes');n.style.display=n.style.display==='block'?'none':'block'}});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

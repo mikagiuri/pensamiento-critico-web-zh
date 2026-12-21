@@ -1,0 +1,89 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比赛或演出前的紧张</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>批判性思维</b> · 紧张与压力</div><div class="guino">🙃</div><h1>比赛或演出前的紧张</h1><div class="idea">比赛或演出前紧张是正常的，它提醒我们这件事对我们很重要；做好准备、慢慢呼吸，可以让紧张不再碍事。</div><div class="foot"><span>批判性思维 · 初中二年级</span><span>1/14</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>在你的练习单上写出缺少的词</h2><ol class="recupera"><li>根据邓宁-克鲁格效应，对某件事了解很少的人，往往会______自己做得有多好。</li><li>对一件事了解得越多，就越能______自己做得怎么样。</li><li>问“他想得到什么？”不是在______别人。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>2/14</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>用另一种颜色订正</h2><ol class="recupera"><li>根据邓宁-克鲁格效应，对某件事了解很少的人，往往会<strong>高估</strong>自己做得有多好。</li><li>对一件事了解得越多，就越能<strong>判断</strong>自己做得怎么样。</li><li>问“他想得到什么？”不是在<strong>指责</strong>别人。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>3/14</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开场</b></div><div class="quote">再过五分钟，你就要在社区的节日活动上弹吉他了。你手心出汗，感觉心跳得很快。</div><p class="q">你的身体在告诉你什么？这是一个坏信号吗？</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>4/14</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>紧张是什么</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>5/14</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>紧张是什么</b></div><h2>紧张</h2><div class="def">紧张是身体和大脑的一种反应：当我们面对一件很重要、但又不知道结果的事情时，就会出现。</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>身体会感觉到：心跳加快、手发凉、胃里像有“蝴蝶”在飞</div><div>紧张是<strong>正常的</strong>：几乎每个人都会这样</div><div>紧张是一种<strong>提醒</strong>：“这件事对我很重要，要注意！”</div></div><div class="foot"><span>批判性思维 · 初中二年级</span><span>6/14</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>紧张是什么</b></div><h2>紧张有帮助还是有妨碍？（一些心理学家的观点）</h2><table><tr><th>紧张程度</th><th>通常会发生什么</th><th>例子</th></tr><tr><td><strong>很少</strong></td><td>你心不在焉，一点紧张感都没有</td><td>你上场比赛时还在想别的事</td></tr><tr><td><strong>一些</strong></td><td>你很专注，很清醒</td><td>你会注意场上的每一个动作</td></tr><tr><td><strong>太多</strong></td><td>紧张让你卡住，很难思考</td><td>你忘了本来会唱的歌</td></tr></table><div class="foot"><span>批判性思维 · 初中二年级</span><span>7/14</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>紧张是什么</b></div><h2>什么有帮助</h2><p>这些方法不能让紧张消失，但能让紧张不再控制你。</p><ul><li><strong>做好准备</strong>：排练、练习、清楚自己要做什么</li><li>慢慢地<strong>呼吸</strong>，一点一点地把气呼出来</li><li>先想第一步，而不是一下子想所有的事</li><li>如果有件事让你非常担心，就和一个信任的大人谈谈（家人、班主任、学校的心理辅导老师）</li></ul><div class="foot"><span>批判性思维 · 初中二年级</span><span>8/14</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>已解决的案例</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>9/14</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 1 · 手球决赛</h2><div class="caso">一个女孩要参加一场手球比赛的决赛。在更衣室里她说：“我一直在发抖。太可怕了。”（虚构的例子。）</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">她怎么了？她的身体正在为一件对她很重要的事做准备。</li><li class="frag">在这样一场比赛前发抖或心跳加快是<strong>正常的</strong>。</li><li class="frag">她可以回想两三件自己擅长的事，然后慢慢呼吸。</li><li class="frag">结论：紧张并不说明出了什么问题，而是说明这件事对她很重要。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>10/14</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 2 · 一点都不紧张</h2><div class="caso">一个男孩要和他的舞蹈队一起表演。他说：“我无所谓，我连排练都没排练。反正就是件小事。”结果上台后，他跳到一半就乱了。</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">他不紧张，但也不<strong>专注</strong>。</li><li class="frag">一些心理学家认为，有一点紧张有助于集中注意力。到底多少才合适，还有争议。</li><li class="frag">而且，他没有做准备：这一点确实能解释他为什么会乱。</li><li class="frag">结论：心里平静并不能保证表现好。做好准备更重要。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>11/14</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>陷阱案例</b> · 已解决的案例</div><h2>⚠ 紧张，所以没准备好</h2><div class="caso">一个男孩花了一个月练习一首钢琴曲，准备在音乐学校的音乐会上演奏。他已经能背下来了。上台前他想：“我好紧张。肯定是因为我没准备好。”</div><p class="q">紧张能证明他没准备好吗？</p><ol class="pasos"><li class="frag">看起来很有道理：如果他准备好了，就会很平静。</li><li class="frag">但他有相反的证据：练了一个月，而且曲子已经背下来了。</li><li class="frag">紧张说明这件事对他很重要，却不说明他会多少。很多准备得非常充分的人也会紧张。</li><li class="frag">结论：一种感觉并不是<strong>证据</strong>。要知道自己有没有准备好，我要看自己练了多少，而不是自己抖得多厉害。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>12/14</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>三句话总结今天的内容</b></div><h2>先自己写，不看笔记</h2><ol class="resumen"><li class="frag">紧张是面对重要事情时的正常反应：它是一种提醒，不是一种失误。</li><li class="frag">做好准备、慢慢呼吸、先想第一步，可以帮助我们不被紧张卡住。</li><li class="frag">紧张并不能证明我没准备好：一种感觉不是证据。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>13/14</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>现在做今天的练习单</b></div><h2>20 分钟 · 独立完成 · 保持安静</h2><div class="pel"><div><b>台阶1 · 人人都做</b><span>6 分 · 2 道题</span></div><div><b>台阶2 · 复习</b><span>2 分 · 1 道题</span></div><div><b>台阶3 · 挑战</b><span>2 分 · 1 道题</span></div></div><p class="q pasadas"><b>第一遍：</b>不看笔记，用圆珠笔写。<b>第二遍：</b>看笔记，用另一种颜色订正或补充。在每个答案旁边标出<b>确定</b>或<b>不确定</b>。</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>14/14</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+ else if(e.key==='n'||e.key==='N'){const n=document.getElementById('notes');n.style.display=n.style.display==='block'?'none':'block'}});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

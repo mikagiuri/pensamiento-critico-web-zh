@@ -1,0 +1,90 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Me importa lo que dicen?</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>Pensamiento crítico</b> · Lo que dicen de mí</div><div class="guino">🙃</div><h1>¿Me importa lo que dicen?</h1><div class="idea">Lo que otros dicen de mí no es verdad ni mentira por sí solo: hay que preguntar quién lo dice, qué sabe de esto y qué busca.</div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>1/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Escribe en tu hoja las palabras que faltan</h2><ol class="recupera"><li>Para ver mi progreso conviene guardar ______: dibujos, grabaciones, tiempos.</li><li>Hay que tener en cuenta el ______: cansancio, calor, un mal día.</li><li>La confianza justa se apoya en ______: lo que ya has hecho.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>2/15</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Corrige con otro color</h2><ol class="recupera"><li>Para ver mi progreso conviene guardar <strong>pruebas</strong>: dibujos, grabaciones, tiempos.</li><li>Hay que tener en cuenta el <strong>contexto</strong>: cansancio, calor, un mal día.</li><li>La confianza justa se apoya en <strong>razones</strong>: lo que ya has hecho.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>3/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Para empezar</b></div><div class="quote">Subes al grupo un dibujo que has hecho. Una persona escribe: «Qué feo». Otra escribe: «Las manos te han quedado raras; prueba a mirar las tuyas».</div><p class="q">¿Cuál de los dos comentarios te ayuda más? ¿Por qué?</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>4/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Tres preguntas</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>5/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Tres preguntas</b></div><h2>Lo que dicen de mí</h2><div class="def">Todos oímos opiniones sobre lo que hacemos. Una opinión no es un hecho: puede acertar o fallar.</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>No hay que <strong>creérsela</strong> sin más</div><div>Tampoco hay que tirarla a la basura sin más</div><div>Se examina, como cualquier otra afirmación</div></div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>6/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Tres preguntas</b></div><h2>Las tres preguntas</h2><table><tr><th>Pregunta</th><th>Qué miro</th><th>Ejemplo</th></tr><tr><td>¿<strong>Quién</strong> lo dice?</td><td>Si me conoce y ha visto lo que hago</td><td>Mi entrenadora, que me ve cada semana</td></tr><tr><td>¿Qué <strong>sabe</strong> de esto?</td><td>Si entiende del tema</td><td>Alguien que toca la guitarra desde hace años</td></tr><tr><td>¿Qué <strong>busca</strong>?</td><td>Si quiere ayudar, hacer gracia u otra cosa</td><td>Un rival que quiere ponerme nervioso</td></tr></table><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>7/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Tres preguntas</b></div><h2>Sin pensar mal de nadie</h2><ul><li>Preguntar «¿qué busca?» no es acusar: casi siempre la gente quiere ayudar o solo opina</li><li>Una crítica <strong>concreta</strong> («las manos están raras») se puede comprobar</li><li>Una crítica vaga («qué feo») dice poco</li><li>Si algo de lo que dicen te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)</li></ul><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>8/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Casos resueltos</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>9/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 1 · El comentario del entrenador</h2><div class="caso">En un partido de baloncesto, el entrenador le dice a una chica: «Estás tirando sin mirar a tus compañeras».</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">¿Quién lo dice? El entrenador, que la ve jugar cada semana.</li><li class="frag">¿Qué sabe? Sabe de baloncesto y ha visto el partido entero.</li><li class="frag">¿Qué busca? Que ella y el equipo jueguen mejor.</li><li class="frag">Conclusión: es una crítica que merece la pena escuchar y comprobar en el próximo partido.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>10/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 2 · «Tampoco era para tanto»</h2><div class="caso">Un chico canta en el concurso de talentos del instituto. Al bajar del escenario, oye a alguien del público: «Pues tampoco era para tanto».</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">¿Quién lo dice? Alguien que no le conoce y que le ha oído una sola canción.</li><li class="frag">¿Qué sabe? No sabemos si entiende de música.</li><li class="frag">¿Qué busca? No lo sabemos: puede que solo opine en voz alta, sin mala intención.</li><li class="frag">Además, es un comentario vago: no dice qué falla.</li><li class="frag">Conclusión: ese comentario dice poco sobre cómo canta. Si quiere saberlo, puede preguntar a su profesora de música.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>11/15</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>Caso trampa</b> · Casos resueltos</div><h2>⚠ A mí no me importa nada</h2><div class="caso">La profesora de piano le dice a una chica que corre demasiado en la parte rápida. Ella contesta: «Me da igual. A mí no me importa nada lo que digan los demás».</div><p class="q">¿No hacer caso a nadie es la mejor forma de confiar en uno mismo?</p><ol class="pasos"><li class="frag">Parece que sí: nada de lo que digan la puede afectar.</li><li class="frag">Pero su profesora sabe de piano, la ha escuchado y quiere que mejore.</li><li class="frag">Si no escucha a nadie, también se pierde las críticas que aciertan.</li><li class="frag">Conclusión: confiar en uno mismo no es no escuchar a nadie, sino escuchar y examinar lo que dicen.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>12/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Lo de hoy en tres líneas</b></div><h2>Escríbelo tú primero, sin mirar</h2><ol class="resumen"><li class="frag">Una opinión sobre mí no es un hecho: puede acertar o fallar.</li><li class="frag">Para examinarla pregunto: ¿quién lo dice, qué sabe de esto y qué busca?</li><li class="frag">No hay que creérselo todo ni despreciarlo todo: algunas críticas aciertan.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>13/15</span></div></section>
+<section class="slide video" data-notes=""><div class="top"><b>Vídeo</b></div><h2>Cómo recibir una crítica y distinguir la que ayuda de la que no</h2><p class="q">Ver otros ejemplos de críticas y practicar las tres preguntas con ellos.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>14/15</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>Ahora, la hoja del día</b></div><h2>20 minutos · individual · en silencio</h2><div class="pel"><div><b>Peldaño 1 · Todos</b><span>6 puntos · 2 preguntas</span></div><div><b>Peldaño 2 · Repaso</b><span>2 puntos · 1 pregunta</span></div><div><b>Peldaño 3 · Reto</b><span>2 puntos · 1 pregunta</span></div></div><p class="q pasadas"><b>1.ª pasada:</b> sin apuntes, con bolígrafo. <b>2.ª pasada:</b> con los apuntes, corrige o completa en otro color. Junto a cada respuesta, marca <b>seguro</b> o <b>dudo</b>.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>15/15</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

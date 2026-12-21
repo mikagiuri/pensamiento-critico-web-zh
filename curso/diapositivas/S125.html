@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有把握，但愿意倾听</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>批判性思维</b> · 改变主意</div><div class="guino">🙃</div><h1>有把握，但愿意倾听</h1><div class="idea">我可以用理由为自己的想法辩护，同时也真正倾听别人的想法；倾听并不是不自信。</div><div class="foot"><span>批判性思维 · 初中二年级</span><span>1/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>在你的练习单上写出缺少的词</h2><ol class="recupera"><li>重要的不是我改变了多少次想法，而是我______改变。</li><li>据柏拉图记载，苏格拉底不会自以为______他其实不知道的东西。</li><li>“无滤镜”说的是______，而不是选择展示了什么。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>2/13</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>开始之前</b> · 不看笔记</div><h2>用另一种颜色订正</h2><ol class="recupera"><li>重要的不是我改变了多少次想法，而是我<strong>为什么</strong>改变。</li><li>据柏拉图记载，苏格拉底不会自以为<strong>知道</strong>他其实不知道的东西。</li><li>“无滤镜”说的是<strong>肖像</strong>，而不是选择展示了什么。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>3/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>开场</b></div><div class="quote">班里要选郊游的目的地。你想去海边。另一个人提议去爬山。</div><p class="q">你能既为自己的想法辩护，又真正倾听对方的想法吗？</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>4/13</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>辩护和倾听</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>5/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>辩护和倾听</b></div><h2>为了赢而争论，还是为了思考而争论</h2><div class="cols"><div class="col no"><h3>为了赢</h3><ul><li>我只是等着轮到我反驳</li><li>我专找对方的漏洞</li><li>改变想法就等于输了</li></ul></div><div class="col si"><h3>为了思考</h3><ul><li>我倾听对方的<strong>理由</strong></li><li>我平静地说出我的理由</li><li>如果他的理由更好，我就接受</li></ul></div></div><div class="foot"><span>批判性思维 · 初中二年级</span><span>6/13</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>辩护和倾听</b></div><h2>真正地倾听</h2><ul><li>我让对方把话<strong>说完</strong></li><li>我用自己的话复述对方说的内容：“也就是说，你的意思是……”</li><li>我问：“你为什么这么想？”</li><li>然后我再用我的<strong>理由</strong>来回应</li></ul><div class="foot"><span>批判性思维 · 初中二年级</span><span>7/13</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">部分</div><h1>已解决的案例</h1><div class="foot"><span>批判性思维 · 初中二年级</span><span>8/13</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 1 · 海边还是山上</h2><div class="caso">一个男孩想去海边。一个女孩提议去山上，因为天气预报说那个星期海边会下雨。他回答：“海边更好玩，就这样。”（虚构的例子。）</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">她给出了一个<strong>理由</strong>：天气。他只是说他更喜欢海边。</li><li class="frag">“就这样”把对话关上了：他没有在听。</li><li class="frag">他可以这样回答：“如果下雨，去海边就没意义了。我们周四再看一下天气预报怎么样？”</li><li class="frag">结论：确定自己想要什么，并不妨碍我倾听一个好的理由。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>9/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>已解决的案例</b></div><h2>案例 2 · 首发阵容</h2><div class="caso">在一支五人制足球队里，一个女队员提议多往后退防守。另一个女队员不同意，但她先说：“也就是说，你想让我们退到后面防守，因为对方总是打反击进球，对吧？”</div><p class="q" style="margin:.4em 0 .2em">🗣️ 我这样想（大声说出来）：</p><ol class="pasos"><li class="frag">她用自己的话复述了对方的想法：这样就能确认自己理解了。</li><li class="frag">然后她说出自己的理由：“可是如果我们都退到后面防守，就到不了他们的球门前了。”</li><li class="frag">谁都没有闭嘴，谁也没有压倒谁。</li><li class="frag">结论：好好倾听，能让讨论围绕理由展开，而不是围绕谁赢。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>10/13</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>陷阱案例</b> · 已解决的案例</div><h2>⚠ 倾听是不自信的表现</h2><div class="caso">一个男孩想：“如果我听别人说话，还对他说‘这有道理’，我就会显得不自信。有自信的人从来不犹豫。”</div><p class="q">倾听别人会让你显得不自信吗？</p><ol class="pasos"><li class="frag">看起来是这样：坚持自己的想法、一点不让的人，给人一种很强大的印象。</li><li class="frag">但不愿倾听，往往是害怕别人的想法更好。</li><li class="frag">相信自己理由的人，可以毫不害怕地倾听别人的理由。</li><li class="frag">结论：倾听不是怀疑一切，而是相信我能借助对方说的话一起思考。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>11/13</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>三句话总结今天的内容</b></div><h2>先自己写，不看笔记</h2><ol class="resumen"><li class="frag">我可以用理由为自己的想法辩护，同时倾听别人的想法。</li><li class="frag">真正的倾听，就是让对方把话说完，用自己的话复述他说的内容，再问他为什么。</li><li class="frag">倾听不是不自信：相信自己理由的人，不会害怕别人的理由。</li></ol><div class="foot"><span>批判性思维 · 初中二年级</span><span>12/13</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>现在做今天的练习单</b></div><h2>20 分钟 · 独立完成 · 保持安静</h2><div class="pel"><div><b>台阶1 · 人人都做</b><span>6 分 · 2 道题</span></div><div><b>台阶2 · 复习</b><span>2 分 · 1 道题</span></div><div><b>台阶3 · 挑战</b><span>2 分 · 1 道题</span></div></div><p class="q pasadas"><b>第一遍：</b>不看笔记，用圆珠笔写。<b>第二遍：</b>看笔记，用另一种颜色订正或补充。在每个答案旁边标出<b>确定</b>或<b>不确定</b>。</p><div class="foot"><span>批判性思维 · 初中二年级</span><span>13/13</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+ else if(e.key==='n'||e.key==='N'){const n=document.getElementById('notes');n.style.display=n.style.display==='block'?'none':'block'}});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

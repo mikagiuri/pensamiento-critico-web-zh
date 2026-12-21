@@ -1,0 +1,90 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autocrítica sana y machacarse</title><style>@font-face{font-family:"Fredoka";src:url("../fuentes/Fredoka.ttf") format("truetype");font-weight:300 700}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans.ttf") format("truetype");font-weight:200 1000;font-style:normal}@font-face{font-family:"Nunito Sans";src:url("../fuentes/NunitoSans-Italic.ttf") format("truetype");font-weight:200 1000;font-style:italic}</style>
+<style>
+:root{--bg:#f4efe4;--surface:#FBF7EF;--surface-2:#EAF0F7;--ink:#1F2A44;--muted:#4A5568;--line:#E2DDD2;--line-soft:#ECE6DA;
+ --ac:#E8793A;--accent:#2F6FB5;--ok:#2F6FB5;--ok-bg:#EAF0F7;--bad:#C2531C;--bad-bg:#FBE3D2;--tr-bg:#F6C9A8;
+ --dark:#1F2A44;--dark-ink:#FBF7EF;--dark-muted:#C9D3E6;--dark-ac:#F4B183;
+ --serif:"Fredoka",Verdana,"Segoe UI",sans-serif;--sans:"Nunito Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2a2b30;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--surface);padding:58px 84px 60px;display:flex;flex-direction:column;
+ opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.slide.alt{background:var(--surface-2)}
+.top{font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:14px}
+.top b{color:var(--ac);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:64px;margin-bottom:22px}h2{font-size:56px;margin-bottom:24px}
+p,li,td,th{font-size:32px;line-height:1.36}ul,ol{margin:0;padding-left:1.15em}li{margin:.3em 0}li::marker{color:var(--ac);font-weight:600}
+.quote{font-family:var(--serif);font-size:50px;line-height:1.22;font-weight:600;color:var(--ink);border-left:8px solid var(--ac);padding:6px 0 6px 34px;margin:34px 0}
+.q{font-size:32px;color:var(--muted)}
+.portada{background:var(--surface);justify-content:flex-start}
+.portada h1{font-size:112px;line-height:1.02;margin-top:26px;max-width:1080px}
+.portada .guino{font-size:84px;line-height:1;position:absolute;right:84px;top:64px}
+.portada .idea{font-size:34px;line-height:1.34;max-width:1060px;color:var(--accent);font-weight:800;margin-top:auto}
+.seccion{background:var(--dark);color:var(--dark-ink);justify-content:center}.seccion .n{font-size:22px;color:var(--dark-ac);font-weight:700;letter-spacing:.16em}
+.seccion h1{font-size:76px;margin-top:10px;color:var(--dark-ink)}.seccion .foot{color:var(--dark-muted)}
+.def{font-family:var(--serif);font-size:42px;line-height:1.22;font-weight:500;margin:0 0 28px;max-width:1080px}
+.def strong{color:var(--accent);font-weight:600}
+.tarjetas{display:grid;gap:22px}.tarjetas div{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px 24px;font-size:27px;line-height:1.3}
+.tarjetas div strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;color:var(--ink);margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;padding:10px 14px;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line)}
+td{padding:14px 14px;border-bottom:1px solid var(--line-soft);font-size:28px;vertical-align:top}
+td strong{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1}
+.col{border-radius:20px;padding:22px 28px;border:2px solid var(--line)}.col h3{font-size:36px;margin:0 0 8px}
+.col.no{background:var(--bad-bg)}.col.no h3{color:var(--bad)}.col.si{background:var(--ok-bg)}.col.si h3{color:var(--ok)}
+.caso{font-size:33px;line-height:1.3;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 28px;margin-bottom:18px;font-weight:700}
+.pasos{margin-top:0}.pasos li{font-size:29px;margin:.22em 0}.frag{visibility:hidden}.frag.vis{visibility:visible}
+.trampa{background:var(--tr-bg)}.trampa .top b{color:var(--ink)}.trampa h2{color:var(--ink)}
+.trampa .caso{background:var(--surface);border:3px dashed var(--ink);margin-bottom:12px}.trampa .q{font-size:28px;margin:0 0 4px;color:var(--ink)}
+.trampa li::marker{color:var(--ink)}
+.resumen li{font-size:38px;margin:.45em 0;color:var(--accent);font-weight:800}
+/* (29-10) el resumen, también como mapa: tres tarjetas en fila unidas por flechas (mismo texto; formación sobre doble excepcionalidad, diap. 96) */
+.resumen{display:flex;gap:44px;align-items:stretch;list-style:none;padding:0;counter-reset:r;margin-top:.6em}
+.resumen li{flex:1;font-size:30px;line-height:1.3;margin:0;background:var(--ok-bg);border-radius:20px;padding:22px 22px 22px 26px;position:relative}
+.resumen li::before{counter-increment:r;content:counter(r);display:block;font-size:26px;color:var(--ac);margin-bottom:6px}
+.resumen li:not(:last-child)::after{content:"→";position:absolute;right:-38px;top:50%;transform:translateY(-50%);font-size:34px;color:var(--ac)}
+.recupera li{font-size:32px;margin:.5em 0}.recupera .de{font-size:18px;color:var(--muted);white-space:nowrap;margin-left:6px}
+.sol strong{color:var(--ac)}.pasadas{font-size:25px;margin-top:24px}
+.hoja{background:var(--dark);color:var(--dark-ink)}.hoja h2{color:var(--dark-ink)}.hoja .top,.hoja .q,.hoja .foot{color:var(--dark-muted)}.hoja .top b{color:var(--dark-ac)}
+.hoja .pel{display:flex;gap:18px;margin-top:16px}.hoja .pel div{flex:1;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-top:6px solid var(--ac);border-radius:20px;padding:20px 24px}
+.hoja .pel b{display:block;font-family:var(--serif);font-size:30px}.hoja .pel span{font-size:22px;color:var(--muted)}
+.video{background:var(--dark);color:var(--dark-ink)}.video h2{color:var(--dark-ink);font-size:56px}.video .top,.video .foot{color:var(--dark-muted)}.video .top b{color:var(--dark-ac)}.video .q{color:var(--dark-muted)}
+.foot{position:absolute;left:84px;right:84px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--muted);opacity:.8}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--ac);transition:width .2s}
+#notes{position:fixed;left:0;right:0;bottom:4px;background:#000d;color:#fff;font:18px/1.4 var(--sans);padding:10px 16px;display:none}
+</style></head><body>
+<div id="stage"><section class="slide portada" data-notes=""><div class="top"><b>Pensamiento crítico</b> · La autocrítica</div><div class="guino">🙃</div><h1>Autocrítica sana y machacarse</h1><div class="idea">La autocrítica sana sigue una receta: algo que está bien, qué falla en concreto y qué haré la próxima vez. Machacarse no ayuda a mejorar.</div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>1/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Escribe en tu hoja las palabras que faltan</h2><ol class="recupera"><li>Una buena autocrítica habla de algo ______: «el final va con prisa».</li><li>Pasar de dos fallos a «soy malísimo» es una generalización ______.</li><li>Más justo que «soy un desastre» es «esta ______ me ha salido mal».</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>2/15</span></div></section>
+<section class="slide sol" data-notes=""><div class="top"><b>Antes de empezar</b> · sin mirar</div><h2>Corrige con otro color</h2><ol class="recupera"><li>Una buena autocrítica habla de algo <strong>concreto</strong>: «el final va con prisa».</li><li>Pasar de dos fallos a «soy malísimo» es una generalización <strong>apresurada</strong>.</li><li>Más justo que «soy un desastre» es «esta <strong>vez</strong> me ha salido mal».</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>3/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Para empezar</b></div><div class="quote">Una chica patina por primera vez sin agarrarse a nada. Aguanta un rato, pero se cae dos veces.</div><p class="q">¿Qué puede decirse a sí misma? ¿Qué le ayudaría a volver a intentarlo mañana?</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>4/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Una receta en tres pasos</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>5/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Una receta en tres pasos</b></div><h2>La receta de la autocrítica sana</h2><ul><li><strong>1. Algo que está bien:</strong> «he aguantado diez metros sin caerme»</li><li><strong>2. Qué falla, en concreto:</strong> «llevo las rodillas rectas»</li><li><strong>3. Qué haré la próxima vez:</strong> «doblaré más las rodillas»</li></ul><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>6/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Una receta en tres pasos</b></div><h2>Autocrítica sana o machacarse</h2><div class="cols"><div class="col no"><h3>Autocrítica sana</h3><ul><li>Mira un <strong>fallo</strong> concreto</li><li>Reconoce también lo que está bien</li><li>Termina en un <strong>plan</strong></li></ul></div><div class="col si"><h3>Machacarse</h3><ul><li>Repite el fallo una y otra vez</li><li>Solo ve lo malo</li><li>Termina en «no vale la pena»</li></ul></div></div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>7/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Una receta en tres pasos</b></div><h2>¿Por qué no sirve machacarse?</h2><div class="def">Machacarse es repetirse un fallo una y otra vez, con dureza, sin buscar qué cambiar.</div><div class="tarjetas" style="grid-template-columns:repeat(3,1fr)"><div>No da <strong>información</strong> nueva: no dice qué hacer</div><div>Quita las ganas de volver a intentarlo</div><div>Si algo te preocupa mucho, habla con un adulto de confianza (familia, tutoría, orientación)</div></div><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>8/15</span></div></section>
+<section class="slide seccion" data-notes=""><div class="n">BLOQUE</div><h1>Casos resueltos</h1><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>9/15</span></div></section>
+<section class="slide alt" data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 1 · La exposición de los volcanes</h2><div class="caso">Un chico hace una exposición en clase sobre los volcanes. Al terminar piensa: «Las fotos estaban bien elegidas. Me he quedado en blanco en la parte de la lava, porque no la había ensayado. La próxima vez la ensayaré entera en voz alta». (Ejemplo inventado.)</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">Paso 1, algo que está bien: las fotos.</li><li class="frag">Paso 2, qué falla en concreto: la parte de la lava. Y además ve la causa: no la ensayó.</li><li class="frag">Paso 3, qué hará: ensayar entera la exposición en voz alta.</li><li class="frag">Conclusión: es autocrítica sana. Sigue los tres pasos de la receta y termina en un plan.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>10/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Casos resueltos</b></div><h2>Caso 2 · El bizcocho hundido</h2><div class="caso">Una chica hace un bizcocho y se le hunde en el centro. Toda la tarde se repite: «Lo hago todo mal. Lo hago todo mal».</div><p class="q" style="margin:.4em 0 .2em">🗣️ Así lo pienso, en voz alta:</p><ol class="pasos"><li class="frag">No dice qué ha fallado: solo repite la misma frase.</li><li class="frag">Generaliza: de un bizcocho pasa a «todo».</li><li class="frag">Con la receta diría: «El sabor está bien. Abrí el horno antes de tiempo. La próxima vez esperaré».</li><li class="frag">Conclusión: machacarse cansa y no enseña nada. La receta convierte el fallo en un plan.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>11/15</span></div></section>
+<section class="slide trampa" data-notes=""><div class="top"><b>Caso trampa</b> · Casos resueltos</div><h2>⚠ «Nunca estoy contento»</h2><div class="caso">Un chico que dibuja cómics dice: «Nunca estoy contento con lo que hago. Por eso mejoro tanto».</div><p class="q">¿No estar nunca contento es lo que le hace mejorar?</p><ol class="pasos"><li class="frag">Parece que sí: siempre encuentra algo que mejorar.</li><li class="frag">Pero si nunca ve nada bueno, no sabe qué debe mantener.</li><li class="frag">Y a la larga puede quedarse sin ganas de dibujar.</li><li class="frag">Si mejora, será por lo que practica y por ver fallos concretos, no por estar descontento.</li><li class="frag">Conclusión: exigirse no es estar siempre descontento. La autocrítica sana ve también lo que está bien.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>12/15</span></div></section>
+<section class="slide " data-notes=""><div class="top"><b>Lo de hoy en tres líneas</b></div><h2>Escríbelo tú primero, sin mirar</h2><ol class="resumen"><li class="frag">La autocrítica sana tiene tres pasos: algo que está bien, qué falla en concreto y qué haré la próxima vez.</li><li class="frag">Machacarse es repetirse un fallo con dureza, sin buscar qué cambiar.</li><li class="frag">Machacarse no da información y quita las ganas; la receta termina en un plan.</li></ol><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>13/15</span></div></section>
+<section class="slide video" data-notes=""><div class="top"><b>Vídeo</b></div><h2>Diferencia entre la autocrítica sana y ser demasiado duro con uno mismo</h2><p class="q">Reforzar la receta de tres pasos con otros ejemplos de actividades cotidianas.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>14/15</span></div></section>
+<section class="slide hoja" data-notes=""><div class="top"><b>Ahora, la hoja del día</b></div><h2>20 minutos · individual · en silencio</h2><div class="pel"><div><b>Peldaño 1 · Todos</b><span>6 puntos · 2 preguntas</span></div><div><b>Peldaño 2 · Repaso</b><span>2 puntos · 1 pregunta</span></div><div><b>Peldaño 3 · Reto</b><span>2 puntos · 1 pregunta</span></div></div><p class="q pasadas"><b>1.ª pasada:</b> sin apuntes, con bolígrafo. <b>2.ª pasada:</b> con los apuntes, corrige o completa en otro color. Junto a cada respuesta, marca <b>seguro</b> o <b>dudo</b>.</p><div class="foot"><span>Pensamiento crítico · 2.º ESO</span><span>15/15</span></div></section></div><div id="bar"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('notes').textContent=S[i].dataset.notes||'';location.hash=i+1}
+function next(){const f=S[i].querySelector('.frag:not(.vis)');if(f){f.classList.add('vis');return}show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.frag.vis')];if(v.length){v[v.length-1].classList.remove('vis');return}show(i-1)}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+ else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+ else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+});
+addEventListener('click',e=>{if(e.clientX<innerWidth/4)prev();else next()});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
