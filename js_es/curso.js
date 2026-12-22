@@ -5758,13 +5758,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es un falso dilema?"
+        "pregunta": "Escribe F (falso dilema) o R (dilema real): a) «O vienes toda la noche o ya no eres de las nuestras». b) «O el balón ha cruzado la línea o no la ha cruzado». c) «O dejas los videojuegos para siempre o lo suspendes todo»."
        },
        {
-        "pregunta": "Escribe un falso dilema que se pueda oír en el instituto o en casa."
-       },
-       {
-        "pregunta": "«O estás conmigo en todo, o estás contra mí.» ¿Qué falacia es? Escribe una tercera opción."
+        "pregunta": "«O estás conmigo en todo, o estás contra mí.» ¿Qué falacia es? Explica por qué y escribe una tercera opción (empieza: «Es… porque…»)."
        }
       ]
      },
