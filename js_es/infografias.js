@@ -106,7 +106,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-publicidad": {
   "subject": "ipc",
@@ -204,7 +204,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-argumentar": {
   "subject": "ipc",
@@ -289,7 +289,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-consumo": {
   "subject": "ipc",
@@ -381,7 +381,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-pensar": {
   "subject": "ipc",
@@ -469,7 +469,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-tecnologia": {
   "subject": "ipc",
@@ -567,7 +567,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-medios": {
   "subject": "ipc",
@@ -652,7 +652,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-sesgos": {
   "subject": "ipc",
@@ -740,7 +740,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-dialogo": {
   "subject": "ipc",
@@ -830,7 +830,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-genero": {
   "subject": "ipc",
@@ -931,7 +931,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO · A partir de S. Federici, «Calibán y la bruja»"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO · A partir de S. Federici, «Calibán y la bruja»"
  },
  "ipc-fastfashion": {
   "subject": "ipc",
@@ -1037,7 +1037,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  },
  "ipc-emociones": {
   "subject": "ipc",
@@ -1126,6 +1126,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Pensamiento crítico 2.º ESO"
+  "foot": "AULA DE FILOSOFÍA · Pensamiento crítico 2.º ESO"
  }
 };

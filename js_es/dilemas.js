@@ -208,12 +208,12 @@ const DILEMAS = [
   "a": "Guardar la promesa y no decir nada.",
   "b": "Contárselo a un adulto (su familia, la tutora) aunque su amiga se enfade.",
   "otra": "Hablar primero con su amiga, decirle que tiene miedo y darle un plazo para que lo deje o lo cuente ella misma.",
-  "enjuego": "Lealtad y promesas frente a responsabilidad y cuidado de la otra persona. ¿Qué es ser una buena amiga?",
+  "enjuego": "Lealtad y promesas frente a cuidado de la otra persona. ¿Qué es ser una buena amiga? Cuando alguien corre peligro, contarlo a un adulto de confianza no es traicionar: es cuidar.",
   "preguntas": [
    "¿Todas las promesas hay que cumplirlas? ¿Hay promesas que no deberíamos hacer nunca?",
    "Si la chica lo cuenta y su amiga deja de hablarle, ¿ha hecho algo malo?"
   ],
-  "ysi": "¿Y si el secreto no fuera la azotea, sino que un desconocido de internet, mayor de edad, le pide fotos a su amiga y le dice que no se lo cuente a nadie? ¿Cambia la urgencia? ¿Cambia la respuesta?"
+  "ysi": "¿Y si la chica no se atreve a contarlo sola? ¿Con quién podría ir, y cómo lo diría para que su amiga no lo viva como una traición?"
  },
  {
   "grupo": "dia",

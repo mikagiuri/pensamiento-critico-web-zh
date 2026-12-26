@@ -106,7 +106,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-publicidad": {
   "subject": "ipc",
@@ -204,7 +204,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-argumentar": {
   "subject": "ipc",
@@ -289,7 +289,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-consumo": {
   "subject": "ipc",
@@ -381,7 +381,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-pensar": {
   "subject": "ipc",
@@ -469,7 +469,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-tecnologia": {
   "subject": "ipc",
@@ -567,7 +567,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-medios": {
   "subject": "ipc",
@@ -652,7 +652,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-sesgos": {
   "subject": "ipc",
@@ -740,7 +740,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-dialogo": {
   "subject": "ipc",
@@ -830,7 +830,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-genero": {
   "subject": "ipc",
@@ -931,7 +931,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级 · 参考S. 费代里奇《卡利班与女巫》"
+  "foot": "哲学课堂 · 批判性思维 初中二年级 · 参考S. 费代里奇《卡利班与女巫》"
  },
  "ipc-fastfashion": {
   "subject": "ipc",
@@ -1037,7 +1037,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  },
  "ipc-emociones": {
   "subject": "ipc",
@@ -1126,6 +1126,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "哲学课堂 · 马丁·德·贝尔滕东纳中学 · 批判性思维 初中二年级"
+  "foot": "哲学课堂 · 批判性思维 初中二年级"
  }
 };

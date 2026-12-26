@@ -5906,13 +5906,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la pendiente resbaladiza?"
+        "pregunta": "Escribe P (pendiente resbaladiza) o R (cadena real): a) «Si hoy te quedas hasta las diez, acabarás no volviendo a casa». b) «El móvil está al 5 %: si no lo cargo, se apagará esta tarde». c) «Si hoy no haces los deberes, nunca encontrarás trabajo»."
        },
        {
-        "pregunta": "Escribe una pendiente resbaladiza sobre el móvil o los videojuegos."
-       },
-       {
-        "pregunta": "Abuela: «Si hoy te pones un pendiente, mañana querrás un tatuaje y acabarás tatuado de arriba abajo». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Una abuela: «Si hoy te pones un pendiente, mañana querrás un tatuaje y acabarás tatuado de arriba abajo». ¿Qué falacia es? Explica por qué (empieza: «Es… porque…»)."
        }
       ]
      },
@@ -6058,13 +6055,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es la falacia de la causa falsa?"
+        "pregunta": "Escribe C (causa falsa) o B (causa bien buscada): a) «Desde que llevo la pulsera roja, el Athletic gana». b) «Dejé la cafeína por la tarde y duermo mejor; volví a tomarla y dormí mal». c) «Estudié con el boli azul y aprobé: el boli da suerte»."
        },
        {
-        "pregunta": "Escribe un ejemplo de causa falsa con algo que «da suerte»."
-       },
-       {
-        "pregunta": "Un chico: «Cada vez que me pongo la camiseta del Athletic para ver el partido en la tele, pierden. No me la vuelvo a poner». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Un chico: «Cada vez que me pongo la camiseta del Athletic para ver el partido en la tele, pierden. No me la vuelvo a poner». ¿Qué falacia es? Explica por qué (empieza: «Es… porque…»)."
        }
       ]
      },
@@ -6231,13 +6225,10 @@ const CURSO = [
       "puntos": 6,
       "items": [
        {
-        "pregunta": "¿Qué es el razonamiento circular?"
+        "pregunta": "Escribe I (apelación a la ignorancia) o C (razonamiento circular): a) «Los fantasmas existen: nadie ha demostrado que no». b) «Esta app dice la verdad porque lo pone la propia app». c) «Nadie ha demostrado que el horóscopo falle: acierta»."
        },
        {
-        "pregunta": "Escribe un ejemplo de apelación a la ignorancia."
-       },
-       {
-        "pregunta": "Una chica: «Mi equipo es el mejor porque ningún equipo es mejor que el mío». ¿Qué falacia es? ¿Por qué?"
+        "pregunta": "Una chica: «Mi equipo es el mejor porque ningún equipo es mejor que el mío». ¿Qué falacia es? Explica por qué (empieza: «Es… porque…»)."
        }
       ]
      },
