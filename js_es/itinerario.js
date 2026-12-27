@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "Las emociones: el cuerpo que valora"], ["#teoria/fil-t2/3", "De las actitudes a las políticas: cinco modelos de convivencia"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Las emociones: el cuerpo que valora"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "De las actitudes a las políticas: cinco modelos de convivencia"]],
     "fil-t3": [["#teoria/fil-t3/1", "¿Podemos fiarnos de lo que percibimos y recordamos?"], ["#teoria/fil-t3/5", "La posverdad, más a fondo"], ["#teoria/fil-t3/7", "Quién ha podido hacer ciencia: barreras con fecha"], ["#teoria/fil-t3/7", "El efecto Matilda"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "La inteligencia artificial, objeto de estudio filosófico"]],
     "fil-t4": [["#teoria/fil-t4/12", "Por qué razonamos mal: los sesgos cognitivos"]],

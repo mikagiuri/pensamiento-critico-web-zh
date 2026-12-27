@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "情绪：会评价的身体"], ["#teoria/fil-t2/3", "从态度到政策：五种共处模式"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "情绪：会评价的身体"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "从态度到政策：五种共处模式"]],
     "fil-t3": [["#teoria/fil-t3/1", "我们能相信自己的感知和记忆吗？"], ["#teoria/fil-t3/5", "后真相，更深入"], ["#teoria/fil-t3/7", "谁曾经能够从事科学：带日期的障碍"], ["#teoria/fil-t3/7", "玛蒂尔达效应"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "人工智能：哲学研究的对象"]],
     "fil-t4": [["#teoria/fil-t4/12", "为什么我们会推理错误：认知偏见"]],
