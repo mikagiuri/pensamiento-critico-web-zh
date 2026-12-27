@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "时间轴汇集五路证明及其前身，明确托马斯论证的后天性质。"
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "认识的四个步骤：从个别事物到概念，再回到个别事物。"
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "信仰与理性、上帝、人、认识与法：一张示意图概括托马斯·阿奎那的思想。"
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",

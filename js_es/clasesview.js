@@ -1,17 +1,17 @@
 "use strict";
-/* ===== Vista Clases ===== depende de: curso.js (CURSO y CURSO_BASE, generado por tools/build_ipc_curso.py), store.js.
+/* ===== Vista Clases ===== depende de: curso.js (CURSO y CURSO_BASE, generado por tools/build_ipc_curso.py).
    Curso de Pensamiento crítico (2.º ESO). Dos pantallas en la misma sección:
    - «#clases»: índice (trimestres → unidades → sesiones), renderClasesIndex().
    - «#clases/S61»: detalle de una sesión, loadClase(k) (registrado en window.VIEW_LOADERS de app.js,
      que lo envuelve para reflejar la clave en la URL con replaceState; aquí no se toca el hash).
    Los enlaces a diapositivas, PowerPoint y fotocopias salen siempre de clUrl() (CURSO_BASE + ruta).
-   Progreso: una sola clave de store, «aula-clases» = { ultima: "S61" }. Estilos: css/clases.css. */
+   No guarda nada en el navegador: el 27-12-2026 se quitaron la tira «Sigue por aquí» y el recuerdo de la última
+   clase abierta (decisión del profesor). Estilos: css/clases.css. */
 
 const CLASES_TXT = {
   todas: "← Todas las clases",
   anterior: "‹ Anterior",
   siguiente: "Siguiente ›",
-  sigNext: "Siguiente: {n} · {titulo}",
   proyectar: "▶ Proyectar",
   proyectarN: "▶ Proyectar la {n}",
   proyectarT: "Proyectar",
@@ -20,7 +20,6 @@ const CLASES_TXT = {
   fotocopiasPdf: "Toda la unidad en un PDF",
   fotocopiasU: "Fotocopias de la {n}",
   fotocopiasT: "Fotocopias de esta sesión (PDF)",
-  sigue: "Sigue por aquí",
   todo: "Todo",
   sesion: "Sesión",
   unidad: "Unidad",
@@ -46,7 +45,7 @@ const CLASES_TXT = {
   ariaTrim: "Trimestre"
 };
 
-/* clave "S61" → ítem (lo consumen search.js, resume.js y el hub de la materia en app.js) */
+/* clave "S61" → ítem (lo consumen search.js y el hub de la materia en app.js) */
 const CLASES_IDX = {};
 /* claves en orden de curso: anterior/siguiente cruzan unidades (S66 → S67) */
 const CL_ORDEN = [];
@@ -93,8 +92,6 @@ function clNorm(k){
   return CLASES_IDX[key] ? key : null;
 }
 function clUrl(rel){ return (typeof CURSO_BASE !== "undefined" ? CURSO_BASE : "") + rel; }
-function clState(){ return store.get("aula-clases", {}) || {}; }
-function clSave(key){ store.set("aula-clases", { ultima: key }); }
 // nombre corto del trimestre para el chip; si dos grupos empiezan igual («Ampliación · …»), se muestra lo de después del «·»
 function clTrimNombre(t){
   const [ini, fin] = String(t || "").split("·").map(x => x.trim());
@@ -115,19 +112,14 @@ function clTrims(){ const out = []; if (typeof CURSO !== "undefined") CURSO.forE
   }));
 })();
 
-/* trimestre inicial del índice: el de la última sesión abierta; si no, por mes */
-function clTrimDefault(){
-  const last = clNorm(clState().ultima);
-  if (last) return CLASES_IDX[last].trimestre;
-  const ts = clTrims(), m = new Date().getMonth() + 1;
-  const i = m >= 9 ? 0 : m <= 3 ? 1 : m <= 6 ? 2 : 0;
-  return ts[i] || ts[0] || "*";
-}
+/* Al abrir, el índice enseña todo el curso («Todo»). Antes abría el grupo de la última clase vista y, si no había,
+   uno elegido por el mes entre los tres primeros: eso valía cuando el curso tenía tres trimestres, no los grupos de hoy. */
+function clTrimDefault(){ return "*"; }
 
-function clUnidadCard(u, ultima){
+function clUnidadCard(u){
   const rows = (u.sesiones || []).map(s => {
     const key = clSid(s.n);
-    return '<li><button class="cl-seslink" type="button" data-go-clase="' + key + '" aria-current="' + (key === ultima) + '" title="' + clEsc(clPlain(s.idea)) + '">' +
+    return '<li><button class="cl-seslink" type="button" data-go-clase="' + key + '" title="' + clEsc(clPlain(s.idea)) + '">' +
       '<span class="cl-n" aria-hidden="true">›</span><span class="cl-t">' + clMd(s.titulo) +
       (s.examen ? ' <span class="cl-badge">' + clEsc(CLASES_TXT.examenBadge) + '</span>' : '') + '</span></button>' +
       '<a class="cl-play" href="' + clEsc(clUrl("diapositivas/" + key + ".html")) + '" target="_blank" rel="noopener" aria-label="' + clEsc(CLASES_TXT.proyectarT + ": " + clPlain(s.titulo)) + '" title="' + clEsc(CLASES_TXT.proyectarT) + '">▶</a>' +
@@ -140,7 +132,7 @@ function clUnidadCard(u, ultima){
     '<span><b>' + (u.sesiones || []).length + '</b> ' + clEsc(CLASES_TXT.sesiones) + '</span></div></article>';
 }
 
-/* Índice («#clases»): tira «Sigue por aquí», chips de trimestre y una tarjeta por unidad. */
+/* Índice («#clases»): chips de trimestre y una tarjeta por unidad. */
 function renderClasesIndex(){
   const root = document.getElementById("clases-root"), sec = document.getElementById("clases");
   if (!root) return;
@@ -150,18 +142,7 @@ function renderClasesIndex(){
   const trims = clTrims();
   if (clTrim == null) clTrim = clTrimDefault();
   if (clTrim !== "*" && trims.indexOf(clTrim) < 0) clTrim = trims[0];
-  const ultima = clNorm(clState().ultima);
   let html = "";
-  if (ultima){
-    const it = CLASES_IDX[ultima], nx = CLASES_IDX[CL_ORDEN[it.i + 1]] || null, tgt = nx || it;
-    html += '<div class="resume cl-resume"><div class="resume-txt"><span class="resume-kick">' + clEsc(CLASES_TXT.sigue) + '</span>' +
-      '<button class="resume-go" type="button" data-go-clase="' + it.key + '">' + clEsc(it.label) + '</button></div>' +
-      '<div class="toolrow cl-resume-acts">' +
-      (nx ? '<button class="btn" type="button" data-go-clase="' + nx.key + '">' + clEsc(clTxt("sigNext", { n: nx.utitulo, titulo: nx.titulo })) + '</button>' : '') +
-      '<a class="btn ghost" href="' + clEsc(clUrl("diapositivas/" + tgt.key + ".html")) + '" target="_blank" rel="noopener">' + clEsc(CLASES_TXT.proyectar) + '</a>' +
-      '<a class="btn ghost" href="' + clEsc(clUrl("fotocopias/" + tgt.key + ".pdf")) + '" target="_blank" rel="noopener">' + clEsc(CLASES_TXT.fotocopias) + '</a>' +
-      '</div></div>';
-  }
   html += '<div class="chips" id="cltrim" role="group" aria-label="' + clEsc(CLASES_TXT.ariaTrim) + '">' +
     '<button class="chip" type="button" data-trim="*" aria-pressed="' + (clTrim === "*") + '">' + clEsc(CLASES_TXT.todo) + '</button>' +
     trims.map(t => '<button class="chip" type="button" data-trim="' + clEsc(t) + '" aria-pressed="' + (clTrim === t) + '">' + clEsc(clTrimNombre(t)) + '</button>').join("") +
@@ -170,7 +151,7 @@ function renderClasesIndex(){
     const us = CURSO.filter(u => u.trimestre === t);
     const n = us.reduce((a, u) => a + (u.sesiones || []).length, 0);
     html += '<div class="sec-head"><h2 class="sec">' + clEsc(t) + '</h2><p>' + clEsc(n + " " + CLASES_TXT.sesiones) + '</p></div>' +
-      '<div class="courses">' + us.map(u => clUnidadCard(u, ultima)).join("") + '</div>';
+      '<div class="courses">' + us.map(u => clUnidadCard(u)).join("") + '</div>';
   });
   root.innerHTML = html;
 }
@@ -294,7 +275,6 @@ function loadClase(k){
 
   if (window.DiccEnLinea) window.DiccEnLinea.marcar(document.getElementById("clbody"), "ipc", () => window.Itinerario.claseTema(u.unidad));   // DUA D1.3 (P3, P7)
   clasesKey = key;
-  clSave(key);
   window.scrollTo(0, 0);
   const h = root.querySelector(".cl-headin h1");
   if (h){ try { h.focus({ preventScroll: true }); } catch (e){ try { h.focus(); } catch (_){} } }
