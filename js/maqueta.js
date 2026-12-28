@@ -88,47 +88,47 @@ const MAQUETA = {
   "alt": "拉斐尔的壁画，中央是柏拉图和亚里士多德",
   "pie": "雅典学院（拉斐尔）：柏拉图指向上方，亚里士多德指向地面。"
  },
- "fil-t2-3": {
+ "fil-t2-ampliacion-3": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_gauguin.jpg",
   "t": "我们从哪里来？我们是谁？我们到哪里去？（高更）",
   "alt": "高更的大幅画作，描绘热带风景中的人物，左上角画着三个问题的标题",
   "pie": "高更在1897年画下了与本节开头相同的问题：我们是什么，我们从哪里来，我们到哪里去。"
  },
- "fil-t2-76": {
+ "fil-t2-ampliacion-76": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_darwin_caricatura.jpg",
   "t": "达尔文漫画（1871年）",
   "alt": "维多利亚时代的漫画，把达尔文画成猴子的身体，暗指他的进化论",
   "pie": "这幅漫画展示了达尔文将自然选择应用于人类时所引发的争议，同样的机制也解释了本段描述的细菌耐药性。"
  },
- "fil-t2-11": {
+ "fil-t2-ampliacion-11": {
   "tipo": "esquema",
   "id": "FIL-T2-01",
   "pie": "该图综合了本段引入的人类化（生物学）和人文化（文化）之间的区别。"
  },
- "fil-t2-18": {
+ "fil-t2-ampliacion-18": {
   "tipo": "img",
   "src": "media/ilustraciones/altamira_bison.jpg",
   "t": "阿尔塔米拉野牛",
   "alt": "阿尔塔米拉洞穴中的旧石器时代岩画野牛，岩石上绘有赭色和黑色",
   "pie": "阿尔塔米拉野牛是非物质文化变成实物的一个例子：信仰、象征和技术汇聚在一面岩壁上。"
  },
- "fil-t2-22": {
+ "fil-t2-ampliacion-22": {
   "tipo": "img",
   "src": "media/retratos/museo/beauvoir.jpg",
   "t": "西蒙娜·德·波伏娃",
   "alt": "西蒙娜·德·波伏娃的素描",
   "pie": "波伏娃通过她的作品表明，在男性和女性身上被认为是“自然的”东西，很大程度上是后天习得的文化，这正是民族中心主义和相对主义辩论的核心。"
  },
- "fil-t2-29": {
+ "fil-t2-ampliacion-29": {
   "tipo": "img",
   "src": "media/retratos/museo/platon.jpg",
   "t": "柏拉图",
   "alt": "柏拉图的大理石半身像，有胡须，表情安详",
   "pie": "柏拉图是二元论的第一个伟大捍卫者：不朽的灵魂囚禁在物质身体中，这是本段的核心思想。"
  },
- "fil-t2-32": {
+ "fil-t2-ampliacion-32": {
   "tipo": "esquema",
   "id": "FIL-T2-02",
   "pie": "该图整理了本段总结的心身问题的各种立场（二元论、同一论、功能主义）。"
@@ -140,14 +140,14 @@ const MAQUETA = {
   "alt": "卡尔·马克思的坐姿照片，留有胡须，穿深色西装，由约翰·贾贝兹·埃德温·梅奥尔于1875年拍摄",
   "pie": "马克思是本段关于当代人类观念的第一个被引用的作者：劳动、异化和社会存在。"
  },
- "fil-t2-50": {
+ "fil-t2-ampliacion-50": {
   "tipo": "img",
   "src": "media/retratos/museo/kant.jpg",
   "t": "伊曼努尔·康德",
   "alt": "约翰·戈特利布·贝克尔绘制的伊曼努尔·康德肖像，戴着白色假发，穿着时代服装",
   "pie": "康德提出了人作为目的本身、绝不能作为手段的概念，这正是本段所定义的。"
  },
- "fil-t2-67": {
+ "fil-t2-ampliacion-67": {
   "tipo": "img",
   "src": "media/retratos/museo2/camus.jpg",
   "t": "阿尔贝·加缪",

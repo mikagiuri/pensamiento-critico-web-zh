@@ -386,7 +386,7 @@
     ],
     "hf-historicidad": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º qué es la filosofía; aquí distingues su historicidad y su universalidad."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la pregunta por el ser humano; aquí la tratas como pregunta universal que reaparece en cada contexto."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º la pregunta por el ser humano; aquí la tratas como pregunta universal que reaparece en cada contexto."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º que preguntar qué existe es inevitable; aquí ves cómo esa pregunta reaparece históricamente."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º la pregunta por la vida buena; aquí ves por qué reaparece en contextos distintos."}
     ],
@@ -396,13 +396,13 @@
     ],
     "hf-preso": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º el origen racional de la filosofía; aquí concretas esa búsqueda en el problema de la physis y el arché."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º el enigma de la identidad; aquí lo conectas con el problema presocrático del cambio."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º el enigma de la identidad; aquí lo conectas con el problema presocrático del cambio."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º la oposición apariencia/realidad; aquí la sitúas en el problema presocrático del ser."},
       {"k":"fil-t7","n":7,"tit":"¿Qué es el arte? (Estética)","txt":"Ya viste en 1.º la belleza como número; aquí retomas a los pitagóricos como filósofos de la physis."}
     ],
     "hf-platon": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º los tipos de saber; aquí distingues opinión y ciencia en Platón."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la separación cuerpo-alma; aquí Platón la fundamenta en su teoría de las Ideas."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º la separación cuerpo-alma; aquí Platón la fundamenta en su teoría de las Ideas."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º la tensión sentidos/razón; aquí la explicas desde la teoría platónica de las Ideas."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º la sospecha sobre los sentidos; aquí Platón la transforma en teoría de las Ideas."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º el objetivismo moral; aquí Platón le da su fundamento metafísico."},
@@ -427,18 +427,18 @@
     ],
     "hf-metafisica": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º qué es la metafísica; aquí entras en el debate moderno entre dualismo y materialismo."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la oposición dualismo/monismo; aquí la sitúas en la metafísica moderna."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º la oposición dualismo/monismo; aquí la sitúas en la metafísica moderna."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º los tipos de realidad; aquí ves el debate moderno entre dualismo y materialismo."}
     ],
     "hf-etica-deber": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º que la ética es una rama; aquí distingues éticas de la felicidad y éticas del deber."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la idea de persona; aquí Kant la fundamenta como fin en sí misma y dignidad."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º la idea de persona; aquí Kant la fundamenta como fin en sí misma y dignidad."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º el problema de la libertad; aquí Kant la exige para la ética del deber."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º la autonomía kantiana; aquí la integras en la ética del deber."}
     ],
     "hf-analitica": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º la relación entre filosofía y ciencia; aquí estudias la filosofía de la ciencia y el giro lingüístico."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º que el lenguaje define a la persona; aquí estudias cómo el lenguaje ordena el mundo."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º que el lenguaje define a la persona; aquí estudias cómo el lenguaje ordena el mundo."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º la verdad de los juicios; aquí la analizas desde el lenguaje y la lógica."},
       {"k":"fil-t4","n":4,"tit":"Lógica y argumentación","txt":"Ya viste en 1.º la lógica de Frege y Russell; aquí entiendes por qué Russell quiso ordenar el mundo en palabras."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º el emotivismo de Ayer; aquí lo sitúas en la filosofía analítica."},
@@ -450,7 +450,7 @@
     ],
     "hf-siglo21": [
       {"k":"fil-t1","n":1,"tit":"¿Qué es la filosofía?","txt":"Ya viste en 1.º para qué sirve la filosofía; aquí aplicas esas funciones a los retos del siglo XXI."},
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º que la cultura construye identidad y normas; aquí analizas las normas de género y cuerpo como construcciones sociales."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"El ser humano según las ciencias: hominización y humanización","txt":"Ya viste en 1.º que la cultura construye identidad y normas; aquí analizas las normas de género y cuerpo como construcciones sociales."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º el problema de la posverdad; aquí lo insertas en los retos del siglo XXI."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º el problema de la mente artificial; aquí lo conectas con los retos del mundo virtual y los cuidados."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º la ética del cuidado; aquí la aplicas a los retos del siglo XXI."},
@@ -474,28 +474,28 @@
       {"k":"hf-helenismo","n":10,"tit":"El helenismo: cinismo, estoicismo, epicureísmo y escepticismo","txt":"En 1.º has visto que hay varias respuestas al sentido de la vida."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º que el ser humano se pregunta por su propio ser; aquí Sócrates convierte ese preguntarse en método filosófico."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º que el ser humano se pregunta por su propio ser; aquí Sócrates convierte ese preguntarse en método filosófico."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º la sustancia aristotélica; aquí la usas para entender el alma como forma del cuerpo."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º que el ser humano es sujeto y objeto de su pregunta; aquí el existencialismo parte de esa autorreferencia."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º que el ser humano es sujeto y objeto de su pregunta; aquí el existencialismo parte de esa autorreferencia."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º a Ortega y el perspectivismo; aquí lo integras en la filosofía española de la razón vital."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º la pregunta por el tiempo y el cambio; aquí Heidegger la lleva a la existencia humana."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º que sin libertad no hay moral; aquí Sartre convierte la libertad en la condición radical de la existencia."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la tensión naturaleza-cultura; aquí los sofistas la formulan como physis/nomos."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º la tensión naturaleza-cultura; aquí los sofistas la formulan como physis/nomos."},
       {"k":"fil-t4","n":4,"tit":"Lógica y argumentación","txt":"Ya viste en 1.º las falacias; aquí ves por qué Sócrates se enfrentó a los sofistas por su uso manipulador de la palabra."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º el relativismo moral; aquí lo sitúas en la polis y en Protágoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la definición de animal político; aquí la desarrollas dentro de la política clásica."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º la definición de animal político; aquí la desarrollas dentro de la política clásica."},
       {"k":"fil-t4","n":4,"tit":"Lógica y argumentación","txt":"Ya viste en 1.º cómo definir; aquí usas esa herramienta para entender por qué Aristóteles llama al ser humano 'animal político'."},
       {"k":"fil-t6","n":6,"tit":"La vida en sociedad (Filosofía política)","txt":"Ya viste en 1.º al ser humano como animal social y político; aquí Platón y Aristóteles lo fundamentan con sus textos."},
       {"k":"fil-t7","n":7,"tit":"¿Qué es el arte? (Estética)","txt":"Ya viste en 1.º que el arte transmite valores de la polis; aquí ves cómo Platón lo regula en su ciudad ideal."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la mirada interior; aquí Descartes la convierte en certeza primera."},
+      {"k":"fil-t2","n":2,"tit":"El ser humano: la mirada filosófica","txt":"Ya viste en 1.º la mirada interior; aquí Descartes la convierte en certeza primera."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º el problema de las fuentes del conocimiento; aquí lo encarnas en Descartes y Hume."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º el dualismo mente-cuerpo; aquí lo estudias dentro del racionalismo cartesiano."},
       {"k":"fil-t4","n":4,"tit":"Lógica y argumentación","txt":"Ya viste en 1.º la diferencia entre deducción e inducción; aquí distingues con ella el racionalismo y el empirismo."},
@@ -503,12 +503,12 @@
       {"k":"fil-t7","n":7,"tit":"¿Qué es el arte? (Estética)","txt":"Ya viste en 1.º el Hume estético; aquí lo estudias como figura central del empirismo."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º la pregunta por el fin de la vida; aquí Aristóteles la responde con la eudaimonía."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º la pregunta por el fin de la vida; aquí Aristóteles la responde con la eudaimonía."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º la diferencia entre moral y ética; aquí la sitúas en los autores clásicos."},
       {"k":"fil-t7","n":7,"tit":"¿Qué es el arte? (Estética)","txt":"Ya viste en 1.º el papel formativo de las emociones en el arte; aquí lo conectas con la ética de Aristóteles."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","n":2,"tit":"¿Qué es el ser humano?","txt":"Ya viste en 1.º las respuestas al sentido; aquí comparas las terapias de las escuelas helenísticas."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Para ampliar: cuerpo y mente, cultura, identidad y sentido","txt":"Ya viste en 1.º las respuestas al sentido; aquí comparas las terapias de las escuelas helenísticas."},
       {"k":"fil-t3","n":3,"tit":"¿Qué podemos conocer?","txt":"Ya viste en 1.º el escepticismo como actitud; aquí lo estudias como escuela helenística."},
       {"k":"fil-metafisica","n":"M","tit":"La realidad: ¿qué hay y cómo es? (Metafísica)","txt":"Ya viste en 1.º el debate sobre la libertad; aquí lo ves en las escuelas helenísticas."},
       {"k":"fil-t5","n":5,"tit":"Las preguntas de la ética","txt":"Ya viste en 1.º la ética eudaimonista; aquí ves sus derivas helenísticas."}
@@ -686,14 +686,15 @@
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
       var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
-      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + x.k) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
+      /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
+      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
       var pv = window.Previos ? window.Previos.botonPuente(subject === "fil" ? key + "|" + x.k : x.k + "|" + key) : "";
       return '<div class="fin-puente">' + a + '<p>' + esc(x.txt) + '</p>' + pv + '</div>'; }).join("") + '</div>';
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Las emociones: el cuerpo que valora"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "De las actitudes a las políticas: cinco modelos de convivencia"]],
+    "fil-t2": [["#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Las emociones: el cuerpo que valora"], ["#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad", "De las actitudes a las políticas: cinco modelos de convivencia"]],
     "fil-t3": [["#teoria/fil-t3/1", "¿Podemos fiarnos de lo que percibimos y recordamos?"], ["#teoria/fil-t3/5", "La posverdad, más a fondo"], ["#teoria/fil-t3/7", "Quién ha podido hacer ciencia: barreras con fecha"], ["#teoria/fil-t3/7", "El efecto Matilda"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "La inteligencia artificial, objeto de estudio filosófico"]],
     "fil-t4": [["#teoria/fil-t4/12", "Por qué razonamos mal: los sesgos cognitivos"]],
@@ -815,7 +816,8 @@
   }
   /* (11-11) el rastro también se rehace al cambiar de tema dentro de #teoria (por la dirección, el buscador o un enlace
      del texto): esos cambios llaman a loadTheory sin pasar por show(), y la miga se quedaba con el tema anterior */
-  function teoriaCambia(k){ renderTeoria(k); var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
+  function teoriaCambia(k){ renderTeoria(G("theoryKey") != null ? G("theoryKey") : k);   /* (27-12-2026) el tema que se ha abierto: k puede ser «tema/apartado» o una dirección que se reenvía a otra entrada */
+    var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
   wrap("loadTheory", teoriaCambia); wrap("loadDeck", renderDeck); wrap("loadQuiz", renderQuiz); wrap("loadClase", renderClase);
 
   /* ---------- itinerario PAU (Historia de la Filosofía) ---------- */
@@ -867,6 +869,7 @@
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
     ["fil-t2", "ant", [], []],
+    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -885,7 +888,7 @@
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
         if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], a, n + "." + j, tit, ga);
+        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
       }
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){

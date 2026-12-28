@@ -386,7 +386,7 @@
     ],
     "hf-historicidad": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过哲学是什么；这里你要区分它的历史性和普遍性。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过关于人的问题；这里你把它当作在每个语境中反复出现的普遍问题来处理。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在1年级已经学过关于人的问题；这里你把它当作在每个语境中反复出现的普遍问题来处理。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在1年级已经学过追问存在什么是不可避免的；这里你会看到这个问题如何在历史上反复出现。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在1年级已经学过关于好生活的问题；这里你会看到为什么它在不同语境中反复出现。"}
     ],
@@ -396,13 +396,13 @@
     ],
     "hf-preso": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过哲学的理性起源；这里你把这种探索具体到 physis 和 arché 的问题上。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过同一性的谜题；这里你把它与前苏格拉底的变化问题联系起来。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在1年级已经学过同一性的谜题；这里你把它与前苏格拉底的变化问题联系起来。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在1年级已经学过表象/实在的对立；这里你把它置于前苏格拉底的存在问题中。"},
       {"k":"fil-t7","n":7,"tit":"什么是艺术？（美学）","txt":"你在1年级已经学过美即数；这里你重新把毕达哥拉斯学派作为自然哲学家来学习。"}
     ],
     "hf-platon": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过知识的类型；这里你区分柏拉图的观点和科学。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过身体与灵魂的分离；这里柏拉图用他的理念论为其奠定基础。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在1年级已经学过身体与灵魂的分离；这里柏拉图用他的理念论为其奠定基础。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在1年级已经学过感觉/理性的张力；这里你从柏拉图的理念论来解释它。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在1年级已经学过对感觉的怀疑；这里柏拉图把它转变为理念论。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在1年级已经学过道德客观主义；这里柏拉图给它形而上学的基础。"},
@@ -427,18 +427,18 @@
     ],
     "hf-metafisica": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过什么是形而上学；这里你进入现代二元论与唯物主义之间的争论。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过二元论/一元论的对立；这里你把它置于现代形而上学中。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在1年级已经学过二元论/一元论的对立；这里你把它置于现代形而上学中。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在1年级已经学过实在的类型；这里你看到现代二元论与唯物主义之间的争论。"}
     ],
     "hf-etica-deber": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过伦理学是一个分支；这里你区分幸福伦理和义务伦理。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过人的观念；这里康德把它奠定为自在目的和尊严。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在1年级已经学过人的观念；这里康德把它奠定为自在目的和尊严。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在1年级已经学过自由问题；这里康德为义务伦理要求自由。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在1年级已经学过康德的自律；这里你把它融入义务伦理。"}
     ],
     "hf-analitica": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在1年级已经学过哲学与科学的关系；这里你学习科学哲学和语言转向。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在1年级已经学过语言定义人；这里你学习语言如何安排世界。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在1年级已经学过语言定义人；这里你学习语言如何安排世界。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在1年级已经学过判断的真；这里你从语言和逻辑来分析它。"},
       {"k":"fil-t4","n":4,"tit":"逻辑与论证","txt":"你在一年级已经看到弗雷格和罗素的逻辑；在这里你理解为什么罗素想用词语整理世界。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到艾耶尔的情感主义；在这里你把它放入分析哲学中。"},
@@ -450,7 +450,7 @@
     ],
     "hf-siglo21": [
       {"k":"fil-t1","n":1,"tit":"什么是哲学？","txt":"你在一年级已经看到哲学有什么用；在这里你把这些功能应用到21世纪的挑战中。"},
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到文化构建身份和规范；在这里你分析性别和身体规范作为社会建构。"},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"科学眼中的人：人科化与人化","txt":"你在一年级已经看到文化构建身份和规范；在这里你分析性别和身体规范作为社会建构。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在一年级已经看到后真相问题；在这里你把它插入21世纪的挑战中。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在一年级已经看到人工心智问题；在这里你把它与虚拟世界和关怀的挑战联系起来。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到关怀伦理；在这里你把它应用到21世纪的挑战中。"},
@@ -474,28 +474,28 @@
       {"k":"hf-helenismo","n":10,"tit":"希腊化时期：犬儒主义、斯多亚主义、伊壁鸠鲁主义和怀疑主义","txt":"你在一年级已经看到对人生意义有多种回答。"}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到人类追问自己的存在；在这里苏格拉底把这种追问变成哲学方法。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在一年级已经看到人类追问自己的存在；在这里苏格拉底把这种追问变成哲学方法。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在一年级已经看到亚里士多德的实体；在这里你用它来理解灵魂作为身体的形式。"}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到人类既是其问题的主体又是客体；在这里存在主义从这种自我指涉出发。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在一年级已经看到人类既是其问题的主体又是客体；在这里存在主义从这种自我指涉出发。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在一年级已经看到奥尔特加和视角主义；在这里你把它整合到西班牙的生命理性哲学中。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在一年级已经看到关于时间和变化的问题；在这里海德格尔把它带到人的生存中。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到没有自由就没有道德；在这里萨特把自由变成存在的根本条件。"}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到自然与文化的张力；在这里智者派把它表述为自然/习俗。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在一年级已经看到自然与文化的张力；在这里智者派把它表述为自然/习俗。"},
       {"k":"fil-t4","n":4,"tit":"逻辑与论证","txt":"你在一年级已经看到谬误；在这里你看到为什么苏格拉底因智者派操纵言辞而反对他们。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到道德相对主义；在这里你把它放入城邦和普罗泰戈拉中。"}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到政治动物的定义；在这里你在古典政治中发展它。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在一年级已经看到政治动物的定义；在这里你在古典政治中发展它。"},
       {"k":"fil-t4","n":4,"tit":"逻辑与论证","txt":"你在一年级已经看到如何定义；在这里你用这个工具来理解为什么亚里士多德称人为“政治动物”。"},
       {"k":"fil-t6","n":6,"tit":"社会生活（政治哲学）","txt":"你在一年级已经看到人作为社会和政治动物；在这里柏拉图和亚里士多德用他们的文本为它奠定基础。"},
       {"k":"fil-t7","n":7,"tit":"什么是艺术？（美学）","txt":"你在一年级已经看到艺术传递城邦的价值观；在这里你看到柏拉图如何在他理想城邦中规范它。"}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到内在审视；在这里笛卡尔把它变成第一确定性。"},
+      {"k":"fil-t2","n":2,"tit":"人：哲学的视角","txt":"你在一年级已经看到内在审视；在这里笛卡尔把它变成第一确定性。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在一年级已经看到知识来源的问题；在这里你把它体现在笛卡尔和休谟身上。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在一年级已经看到心身二元论；在这里你在笛卡尔理性主义中研究它。"},
       {"k":"fil-t4","n":4,"tit":"逻辑与论证","txt":"你在一年级已经看到演绎和归纳的区别；在这里你用它区分理性主义和经验主义。"},
@@ -503,12 +503,12 @@
       {"k":"fil-t7","n":7,"tit":"什么是艺术？（美学）","txt":"你在一年级已经看到休谟的美学；在这里你把他作为经验主义的核心人物来研究。"}
     ],
     "hf-etica": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到关于人生目的的问题；在这里亚里士多德用幸福来回答它。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在一年级已经看到关于人生目的的问题；在这里亚里士多德用幸福来回答它。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到道德与伦理的区别；在这里你把它放在古典作者中。"},
       {"k":"fil-t7","n":7,"tit":"什么是艺术？（美学）","txt":"你在一年级已经看到艺术中情感的塑造作用；在这里你把它与亚里士多德的伦理学联系起来。"}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","n":2,"tit":"人是什么？","txt":"你在一年级已经看到对意义的回答；在这里你比较希腊化时期学派的疗法。"},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"拓展阅读：身与心、文化、身份与意义","txt":"你在一年级已经看到对意义的回答；在这里你比较希腊化时期学派的疗法。"},
       {"k":"fil-t3","n":3,"tit":"我们能认识什么？","txt":"你在一年级已经看到怀疑主义作为一种态度；在这里你把它作为希腊化时期学派来研究。"},
       {"k":"fil-metafisica","n":"M","tit":"实在：有什么以及是怎样的？（形而上学）","txt":"你在一年级已经看到关于自由的争论；在这里你在希腊化时期学派中看到它。"},
       {"k":"fil-t5","n":5,"tit":"伦理学的问题","txt":"你在一年级已经看到幸福主义伦理学；在这里你看到它的希腊化时期演变。"}
@@ -686,14 +686,15 @@
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
       var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
-      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + x.k) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
+      /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
+      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
       var pv = window.Previos ? window.Previos.botonPuente(subject === "fil" ? key + "|" + x.k : x.k + "|" + key) : "";
       return '<div class="fin-puente">' + a + '<p>' + esc(x.txt) + '</p>' + pv + '</div>'; }).join("") + '</div>';
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "情绪：会评价的身体"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "从态度到政策：五种共处模式"]],
+    "fil-t2": [["#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "情绪：会评价的身体"], ["#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad", "从态度到政策：五种共处模式"]],
     "fil-t3": [["#teoria/fil-t3/1", "我们能相信自己的感知和记忆吗？"], ["#teoria/fil-t3/5", "后真相，更深入"], ["#teoria/fil-t3/7", "谁曾经能够从事科学：带日期的障碍"], ["#teoria/fil-t3/7", "玛蒂尔达效应"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "人工智能：哲学研究的对象"]],
     "fil-t4": [["#teoria/fil-t4/12", "为什么我们会推理错误：认知偏见"]],
@@ -815,7 +816,8 @@
   }
   /* (11-11) el rastro también se rehace al cambiar de tema dentro de #teoria (por la dirección, el buscador o un enlace
      del texto): esos cambios llaman a loadTheory sin pasar por show(), y la miga se quedaba con el tema anterior */
-  function teoriaCambia(k){ renderTeoria(k); var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
+  function teoriaCambia(k){ renderTeoria(G("theoryKey") != null ? G("theoryKey") : k);   /* (27-12-2026) el tema que se ha abierto: k puede ser «tema/apartado» o una dirección que se reenvía a otra entrada */
+    var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
   wrap("loadTheory", teoriaCambia); wrap("loadDeck", renderDeck); wrap("loadQuiz", renderQuiz); wrap("loadClase", renderClase);
 
   /* ---------- itinerario PAU (Historia de la Filosofía) ---------- */
@@ -867,6 +869,7 @@
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
     ["fil-t2", "ant", [], []],
+    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -885,7 +888,7 @@
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
         if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], a, n + "." + j, tit, ga);
+        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
       }
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){
