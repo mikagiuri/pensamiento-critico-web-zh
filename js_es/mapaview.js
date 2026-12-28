@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "Filosofía 1.º Bachillerato", hf: "Historia de la Filosofía 2.º Bachillerato", ipc: "Pensamiento crítico 2.º ESO" };
 const MAPA_DESC = {
-  inicio: "Portada del taller, con las tres materias y el horario.",
   fil: "La ficha de la materia: temas, recursos y cómo estudiar.",
   hf: "La ficha de la materia: temas, recursos y cómo estudiar.",
   ipc: "La ficha de la materia: unidades, recursos y cómo estudiar.",
-  sesiones: "Lo que se hace en cada sesión de clase.",
-  calendario: "Fechas del curso, evaluaciones y exámenes.",
-  tiempo: "Reparto del tiempo de cada tema.",
   teoria: "Los apuntes de cada tema, con sus exploraciones para ir más allá.",
-  clases: "El curso de Pensamiento crítico, sesión a sesión.",
+  clases: "Sesiones de Pensamiento crítico, agrupadas por temas.",
   materiales: "Fichas, actividades y documentos para descargar.",
   cuentos: "Cuentos para pensar, con sus preguntas.",
   tarjetas: "Tarjetas de repaso: pregunta por delante, respuesta por detrás.",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "Las trampas de la discusión, para reconocerlas.",
   unidad: "Todas las preguntas de una unidad, juntas.",
   rubricas: "Cómo se corrigen los trabajos y los exámenes.",
-  evidencias: "Evidencias de aprendizaje del curso pasado.",
   recursos: "Enlaces y herramientas externas.",
   prepara_PAU: "Cómo es la prueba de acceso a la universidad.",
   comentario: "Cómo se hace un comentario de texto, con ejemplos resueltos.",

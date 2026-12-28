@@ -1,7 +1,7 @@
 "use strict";
 /* ===== Vista Clases ===== depende de: curso.js (CURSO y CURSO_BASE, generado por tools/build_ipc_curso.py).
    Curso de Pensamiento crítico (2.º ESO). Dos pantallas en la misma sección:
-   - «#clases»: índice (trimestres → unidades → sesiones), renderClasesIndex().
+   - «#clases»: índice (grupos por tema → unidades → sesiones), renderClasesIndex().
    - «#clases/S61»: detalle de una sesión, loadClase(k) (registrado en window.VIEW_LOADERS de app.js,
      que lo envuelve para reflejar la clave en la URL con replaceState; aquí no se toca el hash).
    Los enlaces a diapositivas, PowerPoint y fotocopias salen siempre de clUrl() (CURSO_BASE + ruta).
@@ -38,19 +38,20 @@ const CLASES_TXT = {
   puntos: "{p} puntos",
   corrige: "Se corrige en clase.",
   primera: "Es la primera sesión",
-  fin: "Has llegado al final del curso",
+  fin: "Es la última sesión",
   vacio: "No hay sesiones cargadas.",
   ariaProyectar: "Proyectar la sesión {n}",
   ariaIndice: "Índice de la sesión",
-  ariaTrim: "Trimestre"
+  ariaTrim: "Tema"
 };
 
 /* clave "S61" → ítem (lo consumen search.js y el hub de la materia en app.js) */
 const CLASES_IDX = {};
-/* claves en orden de curso: anterior/siguiente cruzan unidades (S66 → S67) */
+/* claves en el orden de CURSO (RECORRIDO en tools/build_ipc_curso.py: por grupos temáticos, no por número):
+   anterior/siguiente cruzan unidades (S10 → S17) */
 const CL_ORDEN = [];
 let clasesKey = null;   // sesión abierta, o null = índice
-let clTrim = null;      // trimestre elegido en el índice ("*" = Todo); no se persiste
+let clTrim = null;      // grupo elegido en el índice ("*" = Todo); no se persiste
 
 function clEsc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 function clMd(s){ return clEsc(clSinNum(s)).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); }
@@ -92,7 +93,7 @@ function clNorm(k){
   return CLASES_IDX[key] ? key : null;
 }
 function clUrl(rel){ return (typeof CURSO_BASE !== "undefined" ? CURSO_BASE : "") + rel; }
-// nombre corto del trimestre para el chip; si dos grupos empiezan igual («Ampliación · …»), se muestra lo de después del «·»
+// nombre corto del grupo para el chip; si dos grupos empiezan igual («Tema · …»), se muestra lo de después del «·»
 function clTrimNombre(t){
   const [ini, fin] = String(t || "").split("·").map(x => x.trim());
   return fin && clTrims().filter(x => String(x).split("·")[0].trim() === ini).length > 1 ? fin : ini;
@@ -112,8 +113,7 @@ function clTrims(){ const out = []; if (typeof CURSO !== "undefined") CURSO.forE
   }));
 })();
 
-/* Al abrir, el índice enseña todo el curso («Todo»). Antes abría el grupo de la última clase vista y, si no había,
-   uno elegido por el mes entre los tres primeros: eso valía cuando el curso tenía tres trimestres, no los grupos de hoy. */
+/* Al abrir, el índice enseña todas las sesiones («Todo»). */
 function clTrimDefault(){ return "*"; }
 
 function clUnidadCard(u){
@@ -132,7 +132,7 @@ function clUnidadCard(u){
     '<span><b>' + (u.sesiones || []).length + '</b> ' + clEsc(CLASES_TXT.sesiones) + '</span></div></article>';
 }
 
-/* Índice («#clases»): chips de trimestre y una tarjeta por unidad. */
+/* Índice («#clases»): chips de grupo y una tarjeta por unidad. */
 function renderClasesIndex(){
   const root = document.getElementById("clases-root"), sec = document.getElementById("clases");
   if (!root) return;

@@ -1,66 +1,11 @@
 // Generado por tools/build_eso.js — solo Pensamiento crítico (2.º ESO).
-const WEEK = [
- [
-  "8:00",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "8:55",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "9:50",
-  "",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "P. crítico · S2"
-  ]
- ],
- [
-  "11:15",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "P. crítico · S1"
-  ],
-  ""
- ],
- [
-  "12:10",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "13:05",
-  "",
-  "",
-  "",
-  "",
-  ""
- ]
-];
+const WEEK = [];
 const SUBJECTS = {
  "ipc": {
   "name": "Pensamiento crítico",
-  "kick": "2.º de ESO · Inicio de curso",
+  "kick": "2.º de ESO",
   "color": "var(--ipc)",
-  "intro": "Fundamentar los conceptos del curso (opinión, pregunta y tipos de pregunta, argumentación, debate, diálogo, crítica, criterio, autonomía, conflicto, negociación) y hacer la preevaluación inicial.",
+  "intro": "Aprende a dar razones, a detectar trampas y a pensar por tu cuenta: preguntas, opiniones, argumentos, debate, diálogo, criterio, autonomía, conflicto y negociación.",
   "mats": [],
   "tools": [
    [

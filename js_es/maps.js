@@ -3,7 +3,7 @@ const MAPS = {
  "map-ipc-critico": {
   "subject": "ipc",
   "tema": "Pensamiento crítico · 2.º ESO",
-  "title": "Pensamiento crítico: el mapa del curso",
+  "title": "Pensamiento crítico: el mapa",
   "md": "# Pensamiento crítico\n## Pensar por uno mismo\n- **Filosofía**: hacerse **preguntas** y buscar el fundamento\n- **La reflexión**: no dar nada por supuesto\n- **El diálogo filosófico**: pensar **con** los demás, no contra ellos\n## Argumentar\n- **Premisas** → **conclusión**, unidas por una buena **inferencia**\n- Buen argumento: premisas **verdaderas** + conclusión que **se sigue**\n- Opinión ≠ argumento: hay que dar **razones**\n### Falacias (trampas del razonar)\n- **Ad hominem** — atacar a la persona, no a la idea\n- **Hombre de paja** — deformar lo que dice el otro\n- **Ad populum** — «lo dicen todos, luego es verdad»\n- **Autoridad** — «lo dijo un famoso / influencer»\n- **Falsa causa** — «pasó después, luego lo causó»\n- **Falso dilema** — presentar solo dos opciones\n- **Miedo y pena** — emociones en vez de razones\n## Medios y manipulación\n- **Bulos y fake news**: mentiras que parecen noticia\n- **Verificar**: fuente, pruebas, contrastar\n### Publicidad\n- Vende **emociones** e **identidad**, no productos\n- **FOMO**, idealización, influencers, repetición\n- Lenguaje **pseudocientífico**, hipérbole, comparación falsa\n## Consumo y felicidad\n- **Sociedad de consumo**: comprar sin fin, obsolescencia\n- **Necesidad vs deseo** · **Tener vs ser**\n- ¿Comprar **nos hace felices**?\n## Proyectos\n- Escribir una **noticia falsa** con falacias (y cazarlas)\n- **Cómic** y **cortometraje**"
  },
  "map-ipc-falacias": {

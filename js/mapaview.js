@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "高一哲学", hf: "高二哲学史", ipc: "批判性思维 · 初中二年级 (2.º ESO)" };
 const MAPA_DESC = {
-  inicio: "工作坊封面，包含三门科目和时间表。",
   fil: "科目练习单：主题、资源以及学习方法。",
   hf: "科目练习单：主题、资源以及学习方法。",
   ipc: "科目练习单：单元、资源以及学习方法。",
-  sesiones: "每节课上做的事情。",
-  calendario: "课程日期、评估和考试。",
-  tiempo: "每个主题的时间分配。",
   teoria: "每个主题的笔记，以及进一步的探索。",
-  clases: "批判性思维课程，逐课进行。",
+  clases: "批判性思维的各节课，按主题分组。",
   materiales: "可下载的练习单、活动和文档。",
   cuentos: "思考故事，附有问题。",
   tarjetas: "复习卡片：正面是问题，背面是答案。",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "讨论中的陷阱，以便识别它们。",
   unidad: "一个单元的所有问题，汇总在一起。",
   rubricas: "如何批改作业和考试。",
-  evidencias: "上学期的学习证据。",
   recursos: "外部链接和工具。",
   prepara_PAU: "大学入学考试是怎样的。",
   comentario: "如何做文本评论，附有已解答的例子。",
