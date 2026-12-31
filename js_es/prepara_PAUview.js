@@ -18,9 +18,9 @@ const PAU_GRUPOS = [
     ["guia-modelos-ej1", "Resuelto"]], mas: ["comentario", "ejemplos resueltos de cada autor"] },
   { t: "Ejercicio 2 · Disertación", d: "3 puntos: a favor, en contra y tu opinión.", g: [
     ["guia-disertacion", "Método"], ["guia-modelos-dis", "Resuelto"]], mas: ["disertaciones", "una guía por autor y los dilemas"] },
-  { t: "Ejercicio 3 · Repensando la HF", d: "3 puntos: exponer una cuestión de la Historia de la Filosofía.", g: [
+  { t: "Ejercicio 3 · Revisando la HF", d: "3 puntos: exponer una cuestión de la Historia de la Filosofía.", g: [
     ["ejercicio3", "Qué piden"], ["guia-tema", "Método"], ["comparativas-temas", "Repaso por temas"], ["guia-modelos-ej3", "Resuelto"]] },
-  { t: "Las cinco lecturas", d: "Qué fragmentos entran y de dónde salen las citas.", g: [
+  { t: "Las cinco lecturas", d: "Qué fragmentos han caído y de dónde salen las citas.", g: [
     ["guia-fragmentos", "Fragmentos"], ["guia-bibliografia", "Fuentes"]], mas: ["lecturas", "los textos completos con su guía"] },
   { t: "Practica: simulacros", d: "Exámenes completos en el formato de 2026.", g: [
     ["simulacros-intro", "Cómo usarlos"], ["simulacro1", "Simulacro"], ["simulacro2", "Simulacro"], ["simulacro3", "Simulacro"], ["simulacro4", "Simulacro"]] }

@@ -1542,7 +1542,7 @@ const MAQUETA = {
  "hf-beauvoir-9": {
   "tipo": "crono",
   "id": "C9-KRO-01",
-  "pie": "时间表显示女性主义作为一种有浪潮和里程碑的社会运动，而不是一份作者名单。"
+  "pie": "时间表显示女性主义作为一种有浪潮的社会运动，而不是一份作者名单。"
  },
  "hf-beauvoir-22": {
   "tipo": "esquema",
