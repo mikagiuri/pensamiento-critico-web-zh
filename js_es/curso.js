@@ -7948,12 +7948,12 @@ const CURSO = [
        },
        {
         "tipo": "caso",
-        "titulo": "Caso 3 · La cara de una compañera",
+        "titulo": "Caso 3 · La cara de un presentador",
         "caso": "Alguien pone la cara de un presentador de la tele en un vídeo ridículo y lo sube a TikTok.",
         "pasos": [
          "¿Qué es? Un deepfake de una persona real, sin su permiso.",
          "Hace daño de verdad, aunque «solo sea una broma».",
-         "Qué hago: no lo reenvío, se lo cuento a un adulto y apoyo a esa compañera.",
+         "Qué hago: no lo reenvío, se lo cuento a un adulto y apoyo a esa persona.",
          "Conclusión: pensar críticamente también es no compartir lo que hace daño."
         ]
        },
@@ -12671,7 +12671,7 @@ const CURSO = [
         "pasos": [
          "La chica escribió en caliente (sesión 48), pero en privado.",
          "La amiga ha roto la privacidad de la chica: el mensaje era para ella sola.",
-         "Ahora lo lee toda la clase, incluida la compañera de la que hablaba. Sin cara, sin tono y guardado: el conflicto crece.",
+         "Ahora lo lee todo el equipo, incluida la compañera de la que hablaba. Sin cara, sin tono y guardado: el conflicto crece.",
          "Conclusión: quien reenvía también es responsable. Reenviar no es neutral."
         ]
        },

@@ -6,7 +6,7 @@
 const PAR_N = 6;                 // parejas por ronda
 /* «Cómo se juega» (29-09): una línea al abrir el juego; cadena entera para que la traduzca ui/<lang>.json */
 const PAR_HOWTO = { como: "玩法：", txt: "先点一个术语，再点它的定义（或者反过来）。每轮六对，和时间赛跑：连续答对可以累积连击。" };
-const PAR_EPOCAS = { ant: "古代", med: "中世纪", mod: "近代", ilu: "启蒙运动", con: "当代" };
+const PAR_EPOCAS = { int: "介绍", ant: "古代", med: "中世纪", mod: "近代", ilu: "启蒙运动", con: "当代" };
 /* (12-10) grupo de un término de HF = su época (vía gloTema, como el Diccionario); en 1.º/ESO, el tema. */
 function parEpocaOf(g){
   if (g.subject !== "hf") return null;
@@ -17,8 +17,8 @@ function parEpocaOf(g){
   return ({ A: "ant", B: "medmod", C: "con" })[g.bloque] || null;
 }
 function parGroupOf(g){ return (g.subject === "hf" ? parEpocaOf(g) : (g.tema || "")) || ""; }
-function parGroupName(b){ return PAR_EPOCAS[b] || String(b).replace(/^Pensamiento crítico · /, ""); }
-function parGroupShort(b){ return PAR_EPOCAS[b] || String(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
+function parGroupName(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^Pensamiento crítico · /, ""); }
+function parGroupShort(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
 
 const par = { block: null, pairs: [], sel: null, matched: null, errors: 0, score: 0, streak: 0, t0: 0, tick: null };
 
@@ -59,7 +59,7 @@ function parImportHistFile(file){
     let merged = cur.concat(nuevos); merged.sort((a, b) => (b.ts || 0) - (a.ts || 0));
     while (merged.length > PAR_HIST_MAX) merged.pop();
     store.set(PAR_HIST_KEY, merged);
-    alert("已导入 " + nuevos.length + " 轮。保留最近的 " + PAR_HIST_MAX + " 轮。");
+    alert("已导入 " + nuevos.length + " 轮。只保留最近的 " + PAR_HIST_MAX + " 轮。");
     renderParStart();
   };
   rd.onerror = function(){ alert("无法读取文件。"); };
@@ -92,7 +92,7 @@ function parImportBestFile(file){
     Object.keys(m).forEach(b => { const v = Number(m[b]); if (isFinite(v) && v > (cur[b] || 0)){ cur[b] = v; mejoradas++; } });
     if (!mejoradas){ alert("文件里的成绩没有超过这台设备上的成绩，没有做任何更改。"); return; }
     store.set(PAR_BEST_KEY, cur);
-    alert("已更新 " + mejoradas + " 项成绩（用文件里的成绩更新）。");
+    alert("已用文件中的成绩更新 " + mejoradas + " 项。");
     renderParStart();
   };
   rd.onerror = function(){ alert("无法读取文件。"); };
@@ -132,9 +132,9 @@ function renderParStart(){
         '<input type="file" id="parHistFile" accept="application/json,.json" style="display:none"></div>' +
       '<div class="par-hist-list">' +
         hist.map(r => '<div class="par-hist-item"><span class="par-hist-badge">' + (r.emoji || "🧩") + '</span> ' +
-          '<b>' + escPar((r.blockName || PAR_EPOCAS[r.block] || "Bloque " + (r.block || ""))) + '</b> · ' +
+          '<b>' + escPar((PAR_EPOCAS[r.block] || r.blockName || "模块 " + (r.block || ""))) + '</b> · ' +
           '<span class="par-hist-score">' + (r.score || 0) + ' 分</span> · ' +
-          (r.pairs || PAR_N) + ' 对 · ' + (r.errors || 0) + ((r.errors === 1) ? ' 个错误' : ' 个错误') + ' · ' + (r.secs || 0) + ' s' +
+          (r.pairs || PAR_N) + ' 对 · ' + (r.errors || 0) + ' 个错误' + ' · ' + (r.secs || 0) + ' s' +
           (r.record ? ' · 🎉 新纪录' : '') +
           '<span class="par-hist-date">' + escPar(r.date || "") + '</span></div>').join("") +
       '</div></div>'
@@ -142,7 +142,7 @@ function renderParStart(){
   box.innerHTML = '<div class="par-wrap">' +
     '<p class="howto"><span><b>' + PAR_HOWTO.como + '</b> ' + PAR_HOWTO.txt + '</span></p>' +
     '<div class="par-pick"><span class="flabel">' + (present.some(b => PAR_EPOCAS[b]) ? "时代" : "主题") + '</span>' + picks + '</div>' +
-    '<button class="par-play" id="parPlay"><span>🧩</span><span><b>Jugar</b> · 配对 ' + PAR_N + ' 术语及其定义</span></button>' +
+    '<button class="par-play" id="parPlay"><span>🧩</span><span><b>开始玩</b> · 配对 ' + PAR_N + ' 术语及其定义</span></button>' +
     bestPanel + histPanel +
     '</div>';
   box.querySelectorAll("[data-pblock]").forEach(b => b.addEventListener("click", () => { par.block = b.dataset.pblock; renderParStart(); }));
@@ -239,8 +239,8 @@ function renderParResult(){
     '<div class="par-badge">' + emoji + '</div>' +
     '<div class="par-rank">' + rank + '</div>' +
     '<div class="par-final">' + par.score + '</div>' +
-    '<p class="par-stats">' + par.pairs.length + ' 对 · ' + par.errors + (par.errors === 1 ? ' 个错误' : ' 个错误') + ' · ' + secs + ' s' +
-      ' · ' + (record ? '新的最好成绩！🎉' : '最好：' + Math.max(prev, par.score) + ' 分') + '</p>' +
+    '<p class="par-stats">' + par.pairs.length + ' 对 · ' + par.errors + ' 个错误' + ' · ' + secs + ' s' +
+      ' · ' + (record ? '新的最好成绩！🎉' : '最好成绩：' + Math.max(prev, par.score) + ' 分') + '</p>' +
     '<div class="par-actions"><button class="btn2 primary" id="parAgain">再来一轮</button>' +
       '<button class="btn2" id="parHome">更换板块</button></div>' +
     '</div></div>';

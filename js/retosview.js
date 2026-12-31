@@ -184,7 +184,7 @@ function renderRetoResult(){
       '<div class="retos-badge">' + emoji + '</div>' +
       '<div class="retos-rank">' + rank + '</div>' +
       '<div class="retos-final">' + reto.score + '</div>' +
-      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' aciertos (' + pct + '%) · ' +
+      '<p class="retos-stats">' + '答对 ' + reto.correct + ' / ' + n + ' (' + pct + '%) · ' +
         (record ? '新的最好成绩！🎉' : '最好成绩：' + Math.max(prev, reto.score) + ' 分') + '</p>' +
       '<div class="retos-actions">' +
         '<button class="btn2 primary" id="retoAgain">重做</button>' +

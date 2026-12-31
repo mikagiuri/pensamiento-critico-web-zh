@@ -26,7 +26,7 @@ function quizEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil &
 /* Clasificador de temas: temas de cada materia (en orden) y tema de cada cuestionario.
    Al añadir un cuestionario a QUIZZES, añadir aquí su clave; si falta, sale en «Otros». */
 const QUIZ_TEMAS = {
-  fil: { T1: "什么是哲学？", T2: "人类", T3: "知识与真理", M: "La realidad (Metafísica)", T4: "逻辑与论证", T5: "伦理", T6: "社会生活：政治", T7: "美学：什么是艺术？" },
+  fil: { T1: "什么是哲学？", T2: "人类", T3: "知识与真理", M: "现实（形而上学）", T4: "逻辑与论证", T5: "伦理", T6: "社会生活：政治", T7: "美学：什么是艺术？" },
   hf: { T1: "历史性与普遍性", T2: "哲学的方法", T3: "从神话到逻各斯", T4: "前苏格拉底哲学家", T5: "智者、苏格拉底和阿斯帕西娅", T6: "柏拉图：理念与《理想国》", T7: "古典人类学", T8: "古典伦理学", T9: "古典政治学", T10: "希腊化时期",
     T11: "中世纪哲学与共相", T12: "信仰与理性", T13: "文艺复兴与科学革命", T14: "理性主义与经验主义", T15: "二元论与唯物主义", T16: "社会与权力：社会契约", T17: "功利主义与自由主义",
     T18: "启蒙运动", T19: "康德：批判与形而上学", T20: "幸福伦理学与义务伦理学", T21: "怀疑的哲学家们", T22: "资本主义批判：从马克思到罗尔斯", T23: "尼采与后现代性", T24: "分析哲学", T25: "存在主义", T26: "女性主义", T27: "21世纪的挑战" },

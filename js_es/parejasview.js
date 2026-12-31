@@ -6,7 +6,7 @@
 const PAR_N = 6;                 // parejas por ronda
 /* «Cómo se juega» (29-09): una línea al abrir el juego; cadena entera para que la traduzca ui/<lang>.json */
 const PAR_HOWTO = { como: "Cómo se juega:", txt: "Pulsa un término y luego su definición (o al revés). Seis parejas por ronda, contrarreloj: acierta seguido para sumar racha." };
-const PAR_EPOCAS = { ant: "Antigua", med: "Medieval", mod: "Moderna", ilu: "Ilustración", con: "Contemporánea" };
+const PAR_EPOCAS = { int: "Introducción", ant: "Antigua", med: "Medieval", mod: "Moderna", ilu: "Ilustración", con: "Contemporánea" };
 /* (12-10) grupo de un término de HF = su época (vía gloTema, como el Diccionario); en 1.º/ESO, el tema. */
 function parEpocaOf(g){
   if (g.subject !== "hf") return null;
@@ -17,8 +17,8 @@ function parEpocaOf(g){
   return ({ A: "ant", B: "medmod", C: "con" })[g.bloque] || null;
 }
 function parGroupOf(g){ return (g.subject === "hf" ? parEpocaOf(g) : (g.tema || "")) || ""; }
-function parGroupName(b){ return PAR_EPOCAS[b] || String(b).replace(/^Pensamiento crítico · /, ""); }
-function parGroupShort(b){ return PAR_EPOCAS[b] || String(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
+function parGroupName(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^Pensamiento crítico · /, ""); }
+function parGroupShort(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
 
 const par = { block: null, pairs: [], sel: null, matched: null, errors: 0, score: 0, streak: 0, t0: 0, tick: null };
 
@@ -132,7 +132,7 @@ function renderParStart(){
         '<input type="file" id="parHistFile" accept="application/json,.json" style="display:none"></div>' +
       '<div class="par-hist-list">' +
         hist.map(r => '<div class="par-hist-item"><span class="par-hist-badge">' + (r.emoji || "🧩") + '</span> ' +
-          '<b>' + escPar((r.blockName || PAR_EPOCAS[r.block] || "Bloque " + (r.block || ""))) + '</b> · ' +
+          '<b>' + escPar((PAR_EPOCAS[r.block] || r.blockName || "Bloque " + (r.block || ""))) + '</b> · ' +
           '<span class="par-hist-score">' + (r.score || 0) + ' pts</span> · ' +
           (r.pairs || PAR_N) + ' parejas · ' + (r.errors || 0) + ((r.errors === 1) ? ' error' : ' errores') + ' · ' + (r.secs || 0) + ' s' +
           (r.record ? ' · 🎉 récord' : '') +

@@ -31,3 +31,13 @@
 .idioma-btn:hover { background: #2f6db5; color: #fff; }
 .idioma-btn:focus-visible { outline: 3px solid #f5b400; outline-offset: 2px; }
 @media print { .idioma-btn { display: none !important; } }
+/* (30-12-2026) en el móvil los dos botones flotaban sobre el texto: ahora van en una barra fija al pie, con fondo, y la página deja su sitio */
+@media (max-width: 760px) {
+  body { padding-bottom: calc(58px + env(safe-area-inset-bottom, 0px)); }
+  body::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: calc(56px + env(safe-area-inset-bottom, 0px)); z-index: 8999;
+    background: var(--bg, #fff); border-top: 1px solid var(--line, #ddd); }
+  .tr-fab, .idioma-btn { bottom: calc(7px + env(safe-area-inset-bottom, 0px)); height: 42px; padding-top: 0; padding-bottom: 0; box-shadow: none; }
+  .tr-panel { bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  .to-top { bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { body { padding-bottom: 0; } body::after { display: none; } }
