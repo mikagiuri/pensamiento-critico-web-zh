@@ -23,7 +23,7 @@ const PAU_GRUPOS = [
   { t: "五篇阅读", d: "哪些片段会考，引文出自哪里。", g: [
     ["guia-fragmentos", "片段"], ["guia-bibliografia", "来源"]], mas: ["lecturas", "完整文本及其指南"] },
   { t: "练习：模拟考试", d: "2026年格式的完整试卷。", g: [
-    ["simulacros-intro", "如何使用"], ["simulacro1", "模拟考试"], ["simulacro2", "模拟考试"], ["simulacro3", "模拟考试"], ["simulacro4", "模拟考试"]] }
+    ["simulacros-intro", "如何使用"], ["simulacro1", "模拟考试"], ["simulacro2", "模拟考试"], ["simulacro3", "模拟考试"], ["simulacro4", "模拟考试"], ["simulacro5", "模拟考试"]] }
 ];
 
 function pauEsc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
